@@ -1,43 +1,6 @@
 {
   "gachas": [
     {
-      "id": "wargods_vajiras_2026-11-23",
-      "nombre": "Wargods Vajiras",
-      "fecha_inicio": "2026-11-23",
-      "fecha_fin": "2026-11-27",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "girls_monsters_2026-11-23",
-      "nombre": "Girls & Monsters",
-      "fecha_inicio": "2026-11-23",
-      "fecha_fin": "2026-11-25",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "14_4_7bd783c46154_2026-11-24",
-      "nombre": "14周年エクセレント4セレクション",
-      "fecha_inicio": "2026-11-24",
-      "fecha_fin": "2026-11-26",
-      "caracteristicas": []
-    },
-    {
-      "id": "dragon_emperors_2026-11-25",
-      "nombre": "Dragon Emperors",
-      "fecha_inicio": "2026-11-25",
-      "fecha_fin": "2026-11-27",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
       "id": "14_a04b9ba039b5_2026-11-26",
       "nombre": "超選抜祭 14周年記念ガチャ",
       "fecha_inicio": "2026-11-26",
@@ -55,20 +18,60 @@
       ]
     },
     {
-      "id": "iron_legion_2026-11-27",
-      "nombre": "Iron Legion",
-      "fecha_inicio": "2026-11-27",
-      "fecha_fin": "2026-11-29",
+      "id": "cyber_academy_galaxy_gals_2026-11-29",
+      "nombre": "Cyber Academy Galaxy Gals",
+      "fecha_inicio": "2026-11-29",
+      "fecha_fin": "2026-12-01",
       "caracteristicas": [
         "P",
         "Platinum Shard"
       ]
     },
     {
-      "id": "cyber_academy_galaxy_gals_2026-11-29",
-      "nombre": "Cyber Academy Galaxy Gals",
-      "fecha_inicio": "2026-11-29",
-      "fecha_fin": "2026-12-01",
+      "id": "the_almighties_2026-12-01",
+      "nombre": "The Almighties",
+      "fecha_inicio": "2026-12-01",
+      "fecha_fin": "2026-12-04",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "luga_families_2026-12-01",
+      "nombre": "Luga Families",
+      "fecha_inicio": "2026-12-01",
+      "fecha_fin": "2026-12-04",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "girls_monsters_2026-12-04",
+      "nombre": "Girls & Monsters",
+      "fecha_inicio": "2026-12-04",
+      "fecha_fin": "2026-12-07",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "justice_strikes_back_dark_heroes_2026-12-07",
+      "nombre": "Justice Strikes Back! Dark Heroes",
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-11",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "elemental_pixies_2026-12-07",
+      "nombre": "Elemental Pixies",
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-10",
       "caracteristicas": [
         "P",
         "Platinum Shard"
@@ -262,5 +265,5 @@
       "fecha_fin": "2026-05-01"
     }
   ],
-  "ultima_actualizacion": "2026-11-25T14:12:10Z"
+  "ultima_actualizacion": "2026-11-30T08:38:59Z"
 }
