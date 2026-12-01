@@ -100,73 +100,6 @@
       "reason": "image_not_found"
     },
     {
-      "name": "Li'l Cat Awakens!",
-      "event_ids": [
-        1130
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Tank Awakens!",
-      "event_ids": [
-        1131
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Axe Awakens!",
-      "event_ids": [
-        1132
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Gross Awakens!",
-      "event_ids": [
-        1133
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Cow Awakens!",
-      "event_ids": [
-        1134
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Bird Awakens!",
-      "event_ids": [
-        1135
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Fish Awakens!",
-      "event_ids": [
-        1136
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Lizard Awakens!",
-      "event_ids": [
-        1137
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Titan Awakens!",
-      "event_ids": [
-        1138
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "A Cultured Festival",
-      "reason": "image_not_found"
-    },
-    {
       "name": "Cover of Darkness",
       "event_ids": [
         1287
@@ -175,24 +108,6 @@
     },
     {
       "name": "Night 1: Santa Claws at Work",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Li'l Cat's Trial",
-      "event_ids": [
-        1339
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Machines in Revolt",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Food Stall Cat Awakes!",
-      "event_ids": [
-        1384
-      ],
       "reason": "image_not_found"
     },
     {
@@ -248,21 +163,8 @@
     "Treasure Festival (Future): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "EoC/ItF/CotC Half Energy Cost: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Treasure Festival (Cosmos): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Cat Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Tank Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Axe Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Gross Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Cow Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Bird Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Fish Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Lizard Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Titan Awakens!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "A Cultured Festival: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cover of Darkness: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Li'l Cat's Trial: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Machines in Revolt: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Food Stall Cat Awakes!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "PAC-MAN Appears!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "PAC-MAN & Cat: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Heavenly Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
@@ -286,7 +188,7 @@
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 13,
+  "calendarEvents": 11,
   "missingImages": [
     "Cats Eye Cave",
     "Cats Eye Caverns",

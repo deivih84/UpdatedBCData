@@ -1,6 +1,6 @@
 {
   "sources": {
-    "schedule": "PONOS EN gatya.tsv",
+    "schedule": "https://bc-seek.godfat.org/seek/en/gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
   "changes": [],
@@ -67,7 +67,7 @@
     },
     {
       "name": "Ultra Souls",
-      "gacha_id": 1084,
+      "gacha_id": 1083,
       "reason": "image_not_found"
     },
     {
