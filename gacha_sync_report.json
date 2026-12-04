@@ -6,13 +6,68 @@
   "changes": [],
   "pending": [
     {
+      "name": "Wargods Vajiras",
+      "gacha_id": 1043,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Almighties",
+      "gacha_id": 991,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Dragon Emperors",
+      "gacha_id": 1059,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Iron Legion",
+      "gacha_id": 979,
+      "reason": "image_not_found"
+    },
+    {
       "name": "Luga Families",
       "gacha_id": 986,
       "reason": "image_not_found"
     },
     {
+      "name": "Galaxy Gals",
+      "gacha_id": 1021,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Dark Heroes",
+      "gacha_id": 947,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Elemental Pixies",
+      "gacha_id": 1004,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Spooky Cuties",
+      "gacha_id": 1015,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Dynamites",
+      "gacha_id": 1067,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Uberfest",
+      "gacha_id": 1085,
+      "reason": "image_not_found"
+    },
+    {
       "name": "Colossus Busters",
       "gacha_id": 772,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Ultra Souls",
+      "gacha_id": 1083,
       "reason": "image_not_found"
     },
     {
@@ -29,103 +84,48 @@
       "name": "Metal Busters",
       "gacha_id": 915,
       "reason": "image_not_found"
+    },
+    {
+      "name": "Wave Busters",
+      "gacha_id": 523,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Xmas Gals",
+      "gacha_id": 940,
+      "reason": "image_not_found"
     }
   ],
   "images": [
     {
       "name": "Platinum Capsules (EN #1063)",
       "gacha_id": 1063,
-      "file": "banner_en_1063_9059beea07dbf429.png"
+      "file": "banner_en_1063_5c1f9536793a2f0b.png"
     },
     {
       "name": "Platinum Capsules (EN #1071)",
       "gacha_id": 1071,
-      "file": "banner_en_1071_9059beea07dbf429.png"
+      "file": "banner_en_1071_5c1f9536793a2f0b.png"
     },
     {
       "name": "Legend Capsules (EN #1064)",
       "gacha_id": 1064,
-      "file": "banner_en_1064_56852a33c791480e.png"
+      "file": "banner_en_1064_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (EN #1072)",
       "gacha_id": 1072,
-      "file": "banner_en_1072_56852a33c791480e.png"
-    },
-    {
-      "name": "Wargods Vajiras",
-      "gacha_id": 1043,
-      "file": "banner_en_1043_08db9641309e9821.png"
-    },
-    {
-      "name": "The Almighties",
-      "gacha_id": 991,
-      "file": "banner_en_991_8e8a32d3223f1e59.png"
-    },
-    {
-      "name": "Dragon Emperors",
-      "gacha_id": 1059,
-      "file": "banner_en_1059_b7edacbb5b12bce4.png"
-    },
-    {
-      "name": "Iron Legion",
-      "gacha_id": 979,
-      "file": "banner_en_979_291baef9723541c2.png"
-    },
-    {
-      "name": "Galaxy Gals",
-      "gacha_id": 1021,
-      "file": "banner_en_1021_406024c9b4bf8f1b.png"
-    },
-    {
-      "name": "Dark Heroes",
-      "gacha_id": 947,
-      "file": "banner_en_947_2d2977c78978a95b.png"
-    },
-    {
-      "name": "Elemental Pixies",
-      "gacha_id": 1004,
-      "file": "banner_en_1004_19669a4fb45a1ac4.png"
-    },
-    {
-      "name": "Spooky Cuties",
-      "gacha_id": 1015,
-      "file": "banner_en_1015_7af94a1b89f10e1e.png"
-    },
-    {
-      "name": "The Dynamites",
-      "gacha_id": 1067,
-      "file": "banner_en_1067_f595abb80a6ac49a.png"
+      "file": "banner_en_1072_393feda4d3cc1339.png"
     },
     {
       "name": "Platinum Capsules",
       "gacha_id": 1087,
-      "file": "banner_en_1087_9059beea07dbf429.png"
+      "file": "banner_en_1087_5c1f9536793a2f0b.png"
     },
     {
       "name": "Legend Capsules",
       "gacha_id": 1088,
-      "file": "banner_en_1088_56852a33c791480e.png"
-    },
-    {
-      "name": "Uberfest",
-      "gacha_id": 1085,
-      "file": "banner_en_1085_a399921e16ee0fa3.png"
-    },
-    {
-      "name": "Ultra Souls",
-      "gacha_id": 1083,
-      "file": "banner_en_1083_8de7cbbfbdca7759.png"
-    },
-    {
-      "name": "Wave Busters",
-      "gacha_id": 523,
-      "file": "banner_en_523_c1633bff5ebe406c.png"
-    },
-    {
-      "name": "Xmas Gals",
-      "gacha_id": 940,
-      "file": "banner_en_940_77be6abd483e6b65.png"
+      "file": "banner_en_1088_393feda4d3cc1339.png"
     }
   ],
   "errors": [],
