@@ -273,15 +273,6 @@
   ],
   "eventos": [
     {
-      "id": "arena_of_destiny_2026-11-16",
-      "nombre": "Arena of Destiny",
-      "caracteristicas": [
-        "Introduced in Version 14.3 adds a new gimmick where applying status effects grant more points than killing enemies. More points will be awarded for units with fewer target Traits (not counting those gained from Talents). This rewards for this dojo are Treasure Chests, which contain exclusive Talent Orbs that can grant special abilities to the units that are given them."
-      ],
-      "fecha_inicio": "2026-11-16",
-      "fecha_fin": "2026-12-03"
-    },
-    {
       "id": "pac_man_appears_2026-11-26",
       "nombre": "PAC-MAN Appears!",
       "caracteristicas": [
@@ -372,5 +363,5 @@
       "fecha_fin": "2027-01-02"
     }
   ],
-  "ultima_actualizacion": "2026-12-01T02:28:13Z"
+  "ultima_actualizacion": "2026-12-04T08:01:51Z"
 }
