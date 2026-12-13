@@ -118,14 +118,6 @@
       "reason": "image_not_found"
     },
     {
-      "name": "PAC-MAN Appears!",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "PAC-MAN & Cat",
-      "reason": "image_not_found"
-    },
-    {
       "name": "Heavenly Tower",
       "reason": "image_not_found"
     },
@@ -142,10 +134,6 @@
     },
     {
       "name": "Night 2: Christmas Eve Delivery",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Giant PAC-MAN Strikes!",
       "reason": "image_not_found"
     },
     {
@@ -171,13 +159,10 @@
     "EoC/ItF/CotC Half Energy Cost: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Treasure Festival (Cosmos): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "PAC-MAN Appears!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "PAC-MAN & Cat: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Heavenly Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Infernal Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Arena of Destiny: section_has_no_verified_poster",
     "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Giant PAC-MAN Strikes!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Otherworld Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cats Eye Cave: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cats Eye Caverns: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
@@ -194,7 +179,7 @@
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 9,
+  "calendarEvents": 6,
   "missingImages": [
     "Cats Eye Cave",
     "Cats Eye Caverns",

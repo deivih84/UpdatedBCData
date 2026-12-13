@@ -67,7 +67,7 @@
     },
     "33": {
       "family": "Dragon Emperors",
-      "name": "Dragon Emperors",
+      "name": "Dragon Emperors (JP #33)",
       "fingerprint": "70c0ca423c9cbc4689344f2aebcd36c9c38a92e8e027c4c41155c2019d2f04f2",
       "pool": {
         "rares": [
@@ -232,8 +232,8 @@
       },
       "source": "bc.godfat.org (validated against PONOS)",
       "gameVersion": null,
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-27",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-14",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/4/40/Gatya_bnr945.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr945.png",
@@ -2928,8 +2928,8 @@
       },
       "source": "bc.godfat.org (validated against PONOS)",
       "gameVersion": null,
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-27",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-17",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/3/30/Gatya_bnr943.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr943.png",
@@ -4089,8 +4089,8 @@
       },
       "source": "bc.godfat.org (validated against PONOS)",
       "gameVersion": null,
-      "start_date": "2026-11-24",
-      "end_date": "2026-11-26",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-19",
       "image": {
         "sourceUrl": "https://static.wikia.nocookie.net/battle-cats/images/1/1f/Gatya_bnr1093.png/revision/latest?cb=20261122170558",
         "sourcePage": "https://battle-cats.fandom.com/wiki/File:Gatya_bnr1093.png",
@@ -4281,8 +4281,8 @@
       },
       "source": "bc.godfat.org (validated against PONOS)",
       "gameVersion": null,
-      "start_date": "2026-11-27",
-      "end_date": "2026-12-01",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-19",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/8/81/Gatya_bnr946.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr946.png",

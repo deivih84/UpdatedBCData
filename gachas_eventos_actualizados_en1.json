@@ -273,15 +273,6 @@
   ],
   "eventos": [
     {
-      "id": "pac_man_appears_2026-11-26",
-      "nombre": "PAC-MAN Appears!",
-      "caracteristicas": [
-        "A limited PAC-MAN collaboration map. Clear its stages to earn Power Pellets for the PAC-MAN Collab Capsules."
-      ],
-      "fecha_inicio": "2026-11-26",
-      "fecha_fin": "2026-12-11"
-    },
-    {
       "id": "heavenly_tower_2026-11-30",
       "nombre": "Heavenly Tower",
       "caracteristicas": [
@@ -291,15 +282,6 @@
       "fecha_fin": "2026-12-18"
     },
     {
-      "id": "pac_man_cat_2026-11-30",
-      "nombre": "PAC-MAN & Cat",
-      "caracteristicas": [
-        "The second limited PAC-MAN collaboration map. Earn Power Pellets from timed score rewards."
-      ],
-      "fecha_inicio": "2026-11-30",
-      "fecha_fin": "2026-12-11"
-    },
-    {
       "id": "otherworld_colosseum_2026-12-01",
       "nombre": "Otherworld Colosseum",
       "caracteristicas": [
@@ -307,15 +289,6 @@
       ],
       "fecha_inicio": "2026-12-01",
       "fecha_fin": "2026-12-15"
-    },
-    {
-      "id": "giant_pac_man_strikes_2026-12-03",
-      "nombre": "Giant PAC-MAN Strikes!",
-      "caracteristicas": [
-        "Challenge Giant PAC-MAN in a limited collaboration gauntlet."
-      ],
-      "fecha_inicio": "2026-12-03",
-      "fecha_fin": "2026-12-11"
     },
     {
       "id": "gigahaniwan_strikes_2026-12-14",
@@ -354,5 +327,5 @@
       "fecha_fin": "2027-01-02"
     }
   ],
-  "ultima_actualizacion": "2026-12-08T02:15:11Z"
+  "ultima_actualizacion": "2026-12-13T21:52:54Z"
 }
