@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "16.0.0",
+  "region": "en",
+  "status": "published",
+  "revision": 1,
+  "generatedAt": "2026-12-09T21:29:13.716318+00:00",
+  "needsHumanReview": true,
+  "sourceHashes": {
+    "cats_data.json": "sha256:5f04620af55e4dac36e3cc3f091b31c875a7f7df3823c1c1c3381d13ec0fbbb7",
+    "stages_data.json": "sha256:3f9ce98bbb71dc5c67813d228da9d4a28f242c633a79391dd31ee639ce0a58ab",
+    "enemies_data.json": "sha256:2721c14f8bc8ab93f25b0af0e5dd9e4b4482e4e55b35b3fb4b7cae9e9424e54b",
+    "data_version.json": "sha256:5dc1c62572915aa483a394ca2574fc194641c4953ee5c847265834b56bc8b8a2",
+    "The_Battle_Cats_16.0.0_APKPure.xapk": "sha256:e3a6436d2132cfb3208ee2f8cd41cb7a5fcf561e3fb8688f1de234757b215c1b",
+    "The_Battle_Cats_15.7.0_APKPure.xapk": "sha256:d5d18a7ddda050e67bc70c9b0a49a3ef09760e4c653fc08dfb045b9f84fb40f5"
+  },
+  "sections": [
+    {
+      "type": "new_cats",
+      "title": "New Cats",
+      "items": [
+        {
+          "catId": 857,
+          "name": "Barista Cat",
+          "rarity": "Special"
+        },
+        {
+          "catId": 858,
+          "name": "Squad Leader Cat",
+          "rarity": "Special"
+        },
+        {
+          "catId": 886,
+          "name": "Eternis the Voyager",
+          "rarity": "Uber Rare"
+        }
+      ]
+    },
+    {
+      "type": "summoned_spirits",
+      "title": "Conjured Spirit",
+      "items": [
+        {
+          "name": "Spirit of Eternis"
+        }
+      ]
+    },
+    {
+      "type": "new_forms",
+      "title": "New Ultra Form",
+      "items": [
+        {
+          "catId": 159,
+          "name": "Ultimate Kalisa χ",
+          "forms": [
+            "Ultra Form"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "talents",
+      "title": "Talents",
+      "items": [
+        {
+          "catId": 241,
+          "name": "Frostspirit Kai, type μ",
+          "forms": [
+            "True Form",
+            "Talents"
+          ]
+        },
+        {
+          "catId": 660,
+          "name": "God-Emperor Daliasan",
+          "forms": [
+            "True Form",
+            "Talents"
+          ]
+        },
+        {
+          "catId": 358,
+          "name": "Opulent Verbena",
+          "forms": [
+            "True Form",
+            "Ultra Talents"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "new_enemies",
+      "title": "New Enemies",
+      "items": [
+        {
+          "enemyId": 792,
+          "name": "Mini Perfect Cyclone",
+          "traits": [
+            "Floating"
+          ]
+        },
+        {
+          "enemyId": 775,
+          "name": "Mind-Controlled Silver Ranger",
+          "traits": [
+            "Traitless"
+          ]
+        },
+        {
+          "enemyId": 776,
+          "name": "Mind-Controlled Gold Ranger",
+          "traits": [
+            "Floating"
+          ]
+        },
+        {
+          "enemyId": 777,
+          "name": "Mesmerizing Mage Mimon",
+          "traits": [
+            "Angel",
+            "Villain"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "new_stages",
+      "title": "New Stages",
+      "items": [
+        {
+          "chapterId": "zl",
+          "subChapterId": "zl_37",
+          "name": "Boogie Boroughs",
+          "stageCount": 6
+        },
+        {
+          "chapterId": "towers",
+          "subChapterId": "towers_11",
+          "name": "Temptation's Tower",
+          "stageCount": 30
+        },
+        {
+          "chapterId": "events",
+          "subChapterId": "events_428",
+          "name": "Battle for True Peace",
+          "stageCount": 2
+        },
+        {
+          "chapterId": "colosseum",
+          "subChapterId": "colosseum_29",
+          "name": "Otherworld Colosseum",
+          "stageCount": 1
+        }
+      ]
+    },
+    {
+      "type": "new_difficulties",
+      "title": "New Crowns",
+      "items": [
+        {
+          "chapterId": "zl",
+          "subChapterId": "zl_15",
+          "name": "Cruise Ship Panic",
+          "forms": [
+            "2 crowns"
+          ]
+        },
+        {
+          "chapterId": "zl",
+          "subChapterId": "zl_16",
+          "name": "En Garde Shrine",
+          "forms": [
+            "2 crowns"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cat_combos",
+      "title": "Cat Combos",
+      "items": [
+        {
+          "name": "Gold and Silver Strike"
+        },
+        {
+          "name": "Over Your Head"
+        },
+        {
+          "name": "Love Me To Death"
+        }
+      ]
+    },
+    {
+      "type": "rank_rewards",
+      "title": "User Rank Rewards",
+      "items": [
+        {
+          "name": "User Rank 28,600 — 5 × Catseye [Super Rare]"
+        },
+        {
+          "name": "User Rank 28,700 — 5 × Catseye [Uber Rare]"
+        },
+        {
+          "name": "User Rank 28,800 — 5 × Catseye [Legend]"
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The shared app snapshot already included the Japanese release. Global additions were reviewed against the EN 16.0.0 extraction.",
+    "Names use the official English localization. The summary describes game data and does not assign event availability dates."
+  ],
+  "copy": {
+    "source": "ai_draft",
+    "headline": "Battle Cats Global 16.0",
+    "shortIntro": "Eternis the Voyager and two Nyanko Rangers join the roster. Kalisa gets an Ultra Form, and Zero Legends continues in Boogie Boroughs."
+  }
+}

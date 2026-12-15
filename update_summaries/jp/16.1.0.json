@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "16.1.0",
+  "region": "jp",
+  "status": "published",
+  "revision": 1,
+  "generatedAt": "2026-12-15 10:42:51",
+  "needsHumanReview": true,
+  "sourceHashes": {
+    "cats_data.json": "sha256:50995ad0870fdd3b2a7f2747ee3ce947d5e2670b0f858760f3ffd7bd0443729d",
+    "stages_data.json": "sha256:6c67e44c9453f763717ed4ddce646f5992fb3d49d4c675e9c833c0438330b9f4",
+    "enemies_data.json": "sha256:44b77dfd5ccc7e996d86c535fe460ad0d279a6942feb2aa4753d8c6c1dc6a469",
+    "data_version.json": "sha256:6f71458f5176430d30f0982bedef0ea376df45f1ecfe3c44a362058ddb6f1afd",
+    "16-1-0.xapk": "sha256:66a6f8f15b51105b3cbd8e00b7a8d0922afd34402d6c74f0af516fbc9d87fd23"
+  },
+  "sections": [
+    {
+      "type": "new_cats",
+      "title": "New Cats",
+      "items": [
+        {
+          "catId": 888,
+          "name": "幼獣アル",
+          "rarity": "Uber Rare",
+          "forms": [
+            "神獣アルミス"
+          ]
+        },
+        {
+          "catId": 889,
+          "name": "恋慕の狐娘ヒメユリ",
+          "rarity": "Uber Rare",
+          "forms": [
+            "恋煩いの狐姫ヒメユリ"
+          ]
+        },
+        {
+          "catId": 890,
+          "name": "チョコボックスネコ",
+          "rarity": "Special",
+          "forms": [
+            "チョコボックス金ネコ"
+          ]
+        },
+        {
+          "catId": 891,
+          "name": "ネコ大根",
+          "rarity": "Special",
+          "forms": [
+            "ネコ大根餅"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "new_forms",
+      "title": "New True Form",
+      "items": [
+        {
+          "catId": 451,
+          "name": "巨大神機ビッグバンベンケイ",
+          "rarity": "Legend Rare",
+          "forms": [
+            "True Form"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "talents",
+      "title": "Talents and Ultra Talents",
+      "items": [
+        {
+          "catId": 316,
+          "name": "Almighty Poseidon",
+          "forms": [
+            "True Form",
+            "Ultra Talents"
+          ]
+        },
+        {
+          "catId": 682,
+          "name": "Lady of Deception Vega",
+          "forms": [
+            "True Form",
+            "Talents"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "new_enemies",
+      "title": "New Enemies",
+      "items": [
+        {
+          "enemyId": 800,
+          "name": "リスポーン",
+          "traits": [
+            "Zombie",
+            "Bases"
+          ]
+        },
+        {
+          "enemyId": 801,
+          "name": "未わんこ",
+          "traits": [
+            "Traitless"
+          ]
+        },
+        {
+          "enemyId": 802,
+          "name": "チョコボックスネコ",
+          "traits": [
+            "Metal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "new_stages",
+      "title": "New Stage Maps",
+      "items": [
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_437",
+          "stageCount": 4,
+          "name": "2026年思い出アルバム"
+        },
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_438",
+          "stageCount": 6,
+          "name": "2026年最多出演敵ベスト５！"
+        },
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_439",
+          "stageCount": 1,
+          "name": "にゃんこチョコボックス"
+        },
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_440",
+          "stageCount": 1,
+          "name": "にゃんこ大投票会場"
+        },
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_441",
+          "stageCount": 1,
+          "name": "にゃんこ大投票会場"
+        },
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_442",
+          "stageCount": 1,
+          "name": "にゃんこ大投票会場"
+        },
+        {
+          "chapterId": "events",
+          "chapter": "Event Stages",
+          "subChapterId": "events_443",
+          "stageCount": 5,
+          "name": "お祭りにゃんこ ～春節編～"
+        },
+        {
+          "chapterId": "gauntlets",
+          "chapter": "Gauntlets & Strikes",
+          "subChapterId": "gauntlets_82",
+          "stageCount": 10,
+          "name": "ことよろにゃ強襲！(ΦωΦ)"
+        },
+        {
+          "chapterId": "ranking",
+          "chapter": "Ranking Stages",
+          "subChapterId": "ranking_30",
+          "stageCount": 5,
+          "name": "Sub-chapter 30"
+        },
+        {
+          "chapterId": "ranking",
+          "chapter": "Ranking Stages",
+          "subChapterId": "ranking_31",
+          "stageCount": 5,
+          "name": "Sub-chapter 31"
+        },
+        {
+          "chapterId": "zl",
+          "chapter": "Zero Legends",
+          "subChapterId": "zl_38",
+          "stageCount": 6,
+          "name": "わくわくハードワーク"
+        },
+        {
+          "chapterId": "zl",
+          "chapter": "Zero Legends",
+          "subChapterId": "zl_39",
+          "stageCount": 6,
+          "name": "ブンガク山岳"
+        }
+      ],
+      "summary": "Twelve new maps contain 51 stages. The 2026 Memory Album also includes eight continuation stages across its four routes."
+    },
+    {
+      "type": "new_difficulties",
+      "title": "New Crown Difficulties",
+      "items": [
+        {
+          "chapterId": "zl",
+          "subChapterId": "zl_17",
+          "name": "Forest Playground",
+          "forms": [
+            "2 crowns"
+          ]
+        },
+        {
+          "chapterId": "zl",
+          "subChapterId": "zl_18",
+          "name": "Newtown Trench",
+          "forms": [
+            "2 crowns"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cat_combos",
+      "title": "New Cat Combo",
+      "items": [
+        {
+          "name": "昆虫酒場"
+        }
+      ]
+    },
+    {
+      "type": "rank_rewards",
+      "title": "User Rank Rewards",
+      "items": [
+        {
+          "name": "User Rank 28,900 · 5 × Catseye [Special]"
+        },
+        {
+          "name": "User Rank 29,000 · 1 × Rare Ticket"
+        },
+        {
+          "name": "User Rank 29,100 · 5 × Catseye [Rare]"
+        }
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "New Japanese names use the official JP localization. Enemy 803 (ダミー) is an internal placeholder included in the data catalogue.",
+    "The release facts and linked portraits were checked against the JP 16.1 source and the published data. The AI copy marker is retained."
+  ],
+  "copy": {
+    "source": "ai_draft",
+    "headline": "Battle Cats 16.1 · Japan",
+    "shortIntro": "Four new Cats join the roster, and Ushiwakamaru gains a True Form. Explore two new Zero Legends maps, revisit 2026 in the Memory Album, and earn rewards through User Rank 29,100."
+  }
+}

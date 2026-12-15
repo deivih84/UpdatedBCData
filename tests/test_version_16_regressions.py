@@ -125,6 +125,23 @@ class VersionUpdateTests(unittest.TestCase):
                                                 {36027: 'Same', 36028: 'Same'}, stage_options=options)
             self.assertEqual([sub['id'] for sub in chapter['subChapters']], ['colosseum_27', 'colosseum_28'])
 
+    def test_jp_crown_additions_preserve_shared_stage_data(self):
+        from scripts.data.parse_stages import merge_regional_stages
+        english = {'id': 'zl_17', 'name': 'Forest Playground', 'maxCrowns': 1,
+                   'mult2': 1.5, 'stages': [{'name': 'Bamboocopter Launch'}]}
+        japanese = {'id': 'zl_17', 'name': '遊園森林ガングール', 'maxCrowns': 2,
+                    'mult2': 1.2, 'crownRestrictions': {2: {'maxCost': 600}},
+                    'stages': [{'name': 'JP localization'}]}
+        def region(sub):
+            return {'chapters': [{'id': 'zl', 'subChapters': [sub]}],
+                    'medals': [], 'enemyNames': {}}
+        output = merge_regional_stages(region(english), region(japanese))
+        shared = output['chapters'][0]['subChapters'][0]
+        self.assertEqual(shared['stages'], [{'name': 'Bamboocopter Launch'}])
+        self.assertEqual(shared['name'], 'Forest Playground')
+        self.assertEqual((shared['maxCrowns'], shared['mult2']), (2, 1.2))
+        self.assertEqual(shared['crownRestrictions'], {2: {'maxCost': 600}})
+
     def test_enemy_json_uses_verified_id_duration_without_an_english_name(self):
         from scripts.data import build_enemies_json as builder
         with tempfile.TemporaryDirectory() as tmp:

@@ -157,7 +157,7 @@
 156 	RR 	Dragon League Swordsman 	Dragon League Witch 	Drop - Dragon League Collaboration
 157 	EX 	Nubobo 	Gorubo 	External App - Dragon League Collaboration
 158 	UR 	Uesugi Kenshin 	Wargod Kenshin / Immortal Kenshin / Hellrider Kenshin 	Rare Cat Capsule - Sengoku Wargods Vajiras
-159 	UR 	Kalisa 	Kalisa, type χ / Divine Kalisa χ / Ultimate Kalisa XX 	Rare Cat Capsule - Cyber Academy Galaxy Gals
+159 	UR 	Kalisa 	Kalisa, type χ / Divine Kalisa χ / Ultimate Kalisa χ 	Rare Cat Capsule - Cyber Academy Galaxy Gals
 160 	SR 	Yurinchi 	Phoenix Yurinchi / Gekirinchi 	Rare Cat Capsule - Princess Punt Sweets Collaboration
 161 	UR 	Crazed Princess Punt 	Crazed Princess Punt CC / Manic Princess Punt 	Rare Cat Capsule - Princess Punt Sweets Collaboration
 162 	EX 	Sho Ayanokoji 	Shoyan & Cat 	Serial Code - Kishidan Collaboration
@@ -449,7 +449,7 @@
 448 	LR 	Musashi Miyamoto 	Wargod Miyamoto / Immortal Miyamoto 	Rare Cat Capsule - Sengoku Wargods Vajiras
 449 	LR 	Jeanne 	Jeanne, type ψ / Divine Jeanne ψ 	Rare Cat Capsule - Cyber Academy Galaxy Gals
 450 	LR 	High Lord Babel 	Babel the Darkflame / God-Emperor Babel 	Rare Cat Capsule - Lords of Destruction DRAGON EMPERORS
-451 	LR 	Ushiwakamaru 	Colossal Benkei 	Rare Cat Capsule - Ancient Heroes ULTRA SOULS
+451 	LR 	Ushiwakamaru 	Colossal Benkei / 巨大神機ビッグバンベンケイ 	Rare Cat Capsule - Ancient Heroes ULTRA SOULS
 452 	RR 	Primordial Cat 	Modern Cat / Future Cat 	Drop - Typhoon Nemo
 453 	EX 	Kitarou 	GeGeGe no Kitarou 	External App - Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration
 454 	EX 	Medama-Oyaji 	Bathing Oyaji 	External App- Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration
@@ -856,7 +856,7 @@
 855 	EX 	Summon 20 	N/A 	Spirit of Master of Selection Darvin
 856 	RR 	Nyanko Village Cat 	Nyanko Village Cat CC 	Drop - Puzzle Bonanza! Nyanko Village
 857 	EX 	Barista Cat 	Silver Nyanko Ranger 	Drop - Floor 10 of the Fascinating Fallen Tower
-858 	EX 	Commander Cat 	Gold Nyanko Ranger 	Drop - Floor 20 of the Fascinating Fallen Tower
+858 	EX 	Squad Leader Cat 	Gold Nyanko Ranger 	Drop - Floor 20 of the Fascinating Fallen Tower
 859 	UR 	Lone Moon Lunos 	Lunos the Eclipsed 	Rare Cat Capsule - EPICFEST
 860 	UR 	Summon 21 	N/A 	Spirit of Lone Moon Lunos
 861 	UR 	Vornado 	Tempest King Vornado 	Rare Cat Capsule - Lords of Destruction DRAGON EMPERORS
@@ -875,14 +875,18 @@
 874 	UR 	Ryuichi 	Ryuichi & Ryuji 	Rare Cat Capsules - River City Clash Capsules Black Team
 875 	UR 	Summon 22 	N/A 	Spirit of Divine Pegasa ν
 876 	UR 	756-1 	N/A 	Spirit of Immortal Mitsuhide
-877 	UR	White Rabbit of Inaba	Mega Shark vs White Rabbit / Mega Shark vs White Rabbit	Rare Cat Capsule - Ultra Souls
-878 	UR	Anji Yukyuzan	Anji Yukyuzan CC / Anji Yukyuzan CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
-879 	UR	Sojiro Seta	Sojiro Seta CC / Sojiro Seta CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
-880 	UR	Makoto Shishio	Makoto Shishio CC / Makoto Shishio CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
-881 	LR	Seijuro Hiko	Seijuro Hiko CC / Seijuro Hiko CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
-882 	EX 	Prison Cat 	Jailbreak Cat / Jailbreak Cat 	?
-883 	EX 	Prison Cat Girl 	Jailbreak Cat Girl / Jailbreak Cat Girl 	?
-884 	EX 	Prison Tank Cat 	Jailbreak Wall Cat / Jailbreak Wall Cat 	?
-885 	EX 	Prison Li’l Cat 	Jailbreak Li’l Cat Armor / Jailbreak Li’l Cat Armor 	?
-886 	UR 	Eternis the Eternal Adventurer 	Eternis the Truth Seeker / Eternis the Truth Seeker 	Rare Cat Capsule - Best of the Best
+877 	UR 	Hare of Inaba 	Mega Shark vs. The White Hare 	Rare Cat Capsule - Ultra Souls
+878 	UR	Anji Yukyuzan	Anji Yukyuzan CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
+879 	UR	Sojiro Seta	Sojiro Seta CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
+880 	UR	Makoto Shishio	Makoto Shishio CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
+881 	LR	Seijuro Hiko	Seijuro Hiko CC	Rare Cat Capsule - Rurouni Kenshin Collaboration
+882 	EX 	Prison Cat 	Jailbreak Cat 	?
+883 	EX 	Prison Cat Girl 	Jailbreak Cat Girl 	?
+884 	EX 	Prison Tank Cat 	Jailbreak Wall Cat 	?
+885 	EX 	Prison Li’l Cat 	Jailbreak Li’l Cat Armor 	?
+886 	UR 	Eternis the Voyager 	Eternis the Truthseeker 	Rare Cat Capsule - Best of the Best
 887 	UR 	Spirit of Eternis 	N/A 	?
+888 	UR 	幼獣アル 	神獣アルミス 	?
+889 	UR 	恋慕の狐娘ヒメユリ 	恋煩いの狐姫ヒメユリ 	?
+890 	EX 	チョコボックスネコ 	チョコボックス金ネコ 	?
+891 	EX 	ネコ大根 	ネコ大根餅 	?

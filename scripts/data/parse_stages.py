@@ -11,7 +11,7 @@ Correct file mappings (verified against BCData 15.1.0en):
   - ZL: stageRND + StageName_RND_en.csv + MapStageDataND (maps 34000-34026)
   - Special/Catamin: stageRB + StageName_RB_en.csv + MapStageDataB (maps 14000+)
   - Events: stageRS + StageName_RS_en.csv + MapStageDataS (maps 1000+)
-  - Gauntlets & Strikes: stageRA + StageName_RE_en.csv + MapStageDataRE (maps 24000+)
+  - Gauntlets & Strikes: stageRA + StageName_RA_en.csv + MapStageDataA (maps 24000+)
 
 CRITICAL: Enemy IDs in stage CSV files are offset by +2 from Enemyname.tsv
 indices. The game reserves IDs 0,1 for the cat base.
@@ -750,23 +750,25 @@ def parse_stage_rewards(parts, start_idx=5):
     return rewards
 
 
-def parse_map_bg_id(filepath):
-    """Extract map background ID from a MapStageData file.
-    It's the first value of the first non-empty/non-comment line (マップ番号)."""
+def read_map_header(filepath):
+    """Read the first non-empty, non-comment MapStageData row."""
     if not os.path.exists(filepath):
-        return -1
+        return []
     with open(filepath, "r", encoding="utf-8") as f:
         for line in f:
             stripped = line.strip()
-            if not stripped or stripped.startswith("//"):
-                continue
-            parts = parse_csv_line(stripped)
-            if parts:
-                try:
-                    return int(parts[0])
-                except ValueError:
-                    return -1
-    return -1
+            if stripped and not stripped.startswith("//"):
+                return parse_csv_line(stripped)
+    return []
+
+
+def parse_map_bg_id(filepath):
+    """Extract the background ID from a MapStageData header."""
+    header = read_map_header(filepath)
+    try:
+        return int(header[0])
+    except (ValueError, IndexError):
+        return -1
 
 
 def parse_map_stage_data(filepath):
@@ -938,6 +940,11 @@ def build_r_chapter(chapter_id, chapter_name, base_map_id,
         """Return the deduplication key for a given map_n."""
         real_name = map_names.get(base_map_id + map_n)
         if real_name:
+            if chapter_id == "events":
+                header = read_map_header(os.path.join(DATA_LOCAL, f"MapStageDataS_{map_n:03d}.csv"))
+                if len(header) > 3 and header[3].isdigit():
+                    # The same event can open different score reward tables.
+                    return real_name, int(header[3])
             return real_name
         if fallback_name_from_stage:
             names_for_map = stage_names_data[map_n] if map_n < len(stage_names_data) else []
@@ -1544,7 +1551,7 @@ def build_stage_output(mechanics="en"):
         rc("events", "Event Stages",   1000,     "RS",  "StageName_RS_en.csv",  "S"),
         rc("towers", "Towers",         7000,     "RV",  "StageName_RV_en.csv",  "V"),
         rc("assault", "Assault Stages", 27000,   "RH",  "",  "H"),
-        rc("gauntlets", "Gauntlets & Strikes", 24000, "RA", "StageName_RE_en.csv", "RE",
+        rc("gauntlets", "Gauntlets & Strikes", 24000, "RA", "StageName_RA_en.csv", "A",
            fallback_name_from_stage=True),
         rc("collab", "Collaboration Stages", 2000,   "RC",  "StageName_RC_en.csv",  "C"),
         rc("prison", "Prison", 39000, "RPR", "StageName_RPR_en.csv", "PR"),
@@ -1646,7 +1653,7 @@ def build_stage_output(mechanics="en"):
 
 
 def merge_regional_stages(english, japanese):
-    """Preserve EN stages and append JP-only identities without matching names."""
+    """Keep EN stages and add JP-only maps and newly available crowns."""
     by_chapter = {chapter['id']: chapter for chapter in english['chapters']}
     for chapter in japanese['chapters']:
         existing = by_chapter.get(chapter['id'])
@@ -1654,8 +1661,21 @@ def merge_regional_stages(english, japanese):
             english['chapters'].append(chapter)
             by_chapter[chapter['id']] = chapter
             continue
-        known = {sub['id'] for sub in existing['subChapters']}
-        existing['subChapters'].extend(sub for sub in chapter['subChapters'] if sub['id'] not in known)
+        known = {sub['id']: sub for sub in existing['subChapters']}
+        for sub in chapter['subChapters']:
+            shared = known.get(sub['id'])
+            if shared is None:
+                existing['subChapters'].append(sub)
+                continue
+            en_crowns = shared.get('maxCrowns', 1)
+            jp_crowns = sub.get('maxCrowns', 1)
+            if jp_crowns > en_crowns:
+                shared['maxCrowns'] = jp_crowns
+                for crown in range(en_crowns + 1, jp_crowns + 1):
+                    shared[f'mult{crown}'] = sub[f'mult{crown}']
+                    restrictions = sub.get('crownRestrictions', {}).get(crown)
+                    if restrictions is not None:
+                        shared.setdefault('crownRestrictions', {})[crown] = restrictions
     english['enemyNames'] = {**japanese['enemyNames'], **english['enemyNames']}
     known_medals = {medal['iconIdx'] for medal in english['medals']}
     english['medals'].extend(medal for medal in japanese['medals'] if medal['iconIdx'] not in known_medals)

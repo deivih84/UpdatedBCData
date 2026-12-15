@@ -46,10 +46,22 @@
     },
     {
       "gameVersion": "15.7.1",
+      "region": "en"
+    },
+    {
+      "gameVersion": "15.7.1",
       "region": "jp"
     },
     {
       "gameVersion": "16.0.0",
+      "region": "en"
+    },
+    {
+      "gameVersion": "16.0.0",
+      "region": "jp"
+    },
+    {
+      "gameVersion": "16.1.0",
       "region": "jp"
     }
   ],
@@ -1375,8 +1387,8 @@
       "size": 378226
     },
     "396": {
-      "sha256": "e987051750c8d653105e2e73bbe7fd3df433137e7903ee684989ea14ba3a0fcc",
-      "size": 621698
+      "sha256": "4128fc2ea6241dc19fa878b22729969c23b1e08d9a22d247f52a2569b9993824",
+      "size": 641180
     },
     "397": {
       "sha256": "5e18364909435fa0aeaa166082084ff5031a94f8234728b02664ad14d2f4d838",
@@ -1623,8 +1635,8 @@
       "size": 998365
     },
     "451": {
-      "sha256": "2ba99e59a8d166c3395812c9e2be4da64d560d4034c685a857cfb549551e119f",
-      "size": 727784
+      "sha256": "2b0f287c23fd130c727eeecb42cf01bbe77b93a7cad2d3f63a573a0033c44759",
+      "size": 999095
     },
     "452": {
       "sha256": "8747ed0332279e3743fb3d4ff1e2a26334bc83c29c84c7e15be9407f0cfd742e",
@@ -3558,9 +3570,25 @@
       "sha256": "9e20bf9cf5617b3933451d701be7291ff29b598fbe07402010b6ed6c4b98987b",
       "size": 26820
     },
+    "888": {
+      "sha256": "564d879b4df1bd7ecf72d1234965541c643598602f23544067ac44495d5442b9",
+      "size": 154464
+    },
+    "889": {
+      "sha256": "3d22b31df302eac50857083f39ce2208d6d1d7693516bac8bc484a7b430f731d",
+      "size": 607473
+    },
     "89": {
       "sha256": "bd08d03c763f53c57dc2b7b01645d2d430a2667ec78ce089bd333418639d508f",
       "size": 277195
+    },
+    "890": {
+      "sha256": "9daeccf4cfe643fe8a189521d472f5a1df08873bbb303333fd896873010b94e5",
+      "size": 69945
+    },
+    "891": {
+      "sha256": "2f495753151aca6ce5b038cd5609486d41cc5b805fe00a49624fe33bb82b4b66",
+      "size": 33639
     },
     "9": {
       "sha256": "d756818824e99e73cd501e4ad9a181c3fa3efda7e1a627e2aef4a272e6d8457f",
@@ -3715,42 +3743,12 @@
     "871": [
       "f",
       "c"
-    ],
-    "877": [
-      "s"
-    ],
-    "878": [
-      "s"
-    ],
-    "879": [
-      "s"
-    ],
-    "880": [
-      "s"
-    ],
-    "881": [
-      "s"
-    ],
-    "882": [
-      "s"
-    ],
-    "883": [
-      "s"
-    ],
-    "884": [
-      "s"
-    ],
-    "885": [
-      "s"
-    ],
-    "886": [
-      "s"
     ]
   },
   "latestSource": {
-    "gameVersion": "16.0.0",
+    "gameVersion": "16.1.0",
     "region": "jp"
   },
-  "revision": "sha256:16415dabf24c6879eb7dc768b6685e41d42ec2ad51544b09f2d4d9b45566579d",
+  "revision": "sha256:8c8e36a311959ff03bde19ea74fc730809ef52358efb9a5d0bcbe257c62e48ee",
   "schemaVersion": 1
 }

@@ -21,10 +21,27 @@
       ]
     },
     {
+      "id": "neo_best_of_the_best_2026-12-10",
+      "nombre": "NEO Best of the Best",
+      "fecha_inicio": "2026-12-10",
+      "fecha_fin": "2026-12-16",
+      "caracteristicas": []
+    },
+    {
       "id": "dragon_emperors_2026-12-11",
       "nombre": "Dragon Emperors",
       "fecha_inicio": "2026-12-11",
       "fecha_fin": "2026-12-14",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "xmas_gals_2026-12-14",
+      "nombre": "Xmas Gals",
+      "fecha_inicio": "2026-12-14",
+      "fecha_fin": "2026-12-28",
       "caracteristicas": [
         "P",
         "Platinum Shard"
@@ -245,5 +262,5 @@
       "fecha_fin": "2026-05-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-13T21:53:17Z"
+  "ultima_actualizacion": "2026-12-15T10:18:59Z"
 }
