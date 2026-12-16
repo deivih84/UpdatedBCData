@@ -3,11 +3,50 @@
     "schedule": "PONOS EN gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
-  "changes": [],
+  "changes": [
+    {
+      "name": "Epicfest",
+      "gacha_id": 1086,
+      "created": false,
+      "units": {
+        "ubers": {
+          "added": [
+            877
+          ],
+          "removed": []
+        }
+      },
+      "rates": {}
+    }
+  ],
   "pending": [
+    {
+      "gacha_id": 1089,
+      "event_id": "2026-12-23_1089",
+      "text": "New unit Eternis the Voyager added! New Heroes appear to celebrate 13.5 Years!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1091,
+      "event_id": "2026-12-25_1091",
+      "text": "13.5 Year Celebration: Ultra Selection! ★ Tap banner for info!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "name": "Iron Legion",
+      "gacha_id": 979,
+      "reason": "image_not_found"
+    },
     {
       "name": "Luga Families",
       "gacha_id": 986,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Galaxy Gals",
+      "gacha_id": 1021,
       "reason": "image_not_found"
     },
     {
@@ -19,40 +58,14 @@
       "name": "Xmas Gals",
       "gacha_id": 940,
       "reason": "image_not_found"
+    },
+    {
+      "name": "Epicfest",
+      "gacha_id": 1086,
+      "reason": "image_not_found"
     }
   ],
-  "images": [
-    {
-      "name": "Platinum Capsules (EN #1063)",
-      "gacha_id": 1063,
-      "file": "banner_en_1063_5c1f9536793a2f0b.png"
-    },
-    {
-      "name": "Platinum Capsules (EN #1071)",
-      "gacha_id": 1071,
-      "file": "banner_en_1071_5c1f9536793a2f0b.png"
-    },
-    {
-      "name": "Legend Capsules (EN #1064)",
-      "gacha_id": 1064,
-      "file": "banner_en_1064_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (EN #1072)",
-      "gacha_id": 1072,
-      "file": "banner_en_1072_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Platinum Capsules",
-      "gacha_id": 1087,
-      "file": "banner_en_1087_5c1f9536793a2f0b.png"
-    },
-    {
-      "name": "Legend Capsules",
-      "gacha_id": 1088,
-      "file": "banner_en_1088_393feda4d3cc1339.png"
-    }
-  ],
+  "images": [],
   "errors": [],
   "region": "en",
   "missingImages": []

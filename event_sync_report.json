@@ -1,86 +1,86 @@
 {
   "changes": [
     {
-      "name": "Night 1: Santa Claws at Work",
+      "name": "Cybear's Vengeance",
       "action": "updated",
       "event_ids": [
-        1325
+        1173
       ]
     },
     {
-      "name": "PAC-MAN Appears!",
+      "name": "Wildcat Slots",
       "action": "updated",
       "event_ids": [
-        2271
-      ]
-    },
-    {
-      "name": "PAC-MAN & Cat",
-      "action": "updated",
-      "event_ids": [
-        2272
-      ]
-    },
-    {
-      "name": "Heavenly Tower",
-      "action": "updated",
-      "event_ids": [
-        7000
-      ]
-    },
-    {
-      "name": "Night 2: Christmas Eve Delivery",
-      "action": "updated",
-      "event_ids": [
-        24058
-      ]
-    },
-    {
-      "name": "Giant PAC-MAN Strikes!",
-      "action": "updated",
-      "event_ids": [
-        27027
-      ]
-    },
-    {
-      "name": "Otherworld Colosseum",
-      "action": "updated",
-      "event_ids": [
-        36026
+        18007
       ]
     }
   ],
-  "images": [
-    {
-      "name": "Night 1: Santa Claws at Work",
-      "file": "event_night_1_santa_claws_at_work_819af062c7f41e17.png"
-    },
-    {
-      "name": "PAC-MAN Appears!",
-      "file": "event_pac_man_appears_057b2a57b744ab3d.png"
-    },
-    {
-      "name": "PAC-MAN & Cat",
-      "file": "event_pac_man_cat_057b2a57b744ab3d.png"
-    },
-    {
-      "name": "Heavenly Tower",
-      "file": "event_heavenly_tower_5f6ecc3b66f8bbe9.png"
-    },
-    {
-      "name": "Night 2: Christmas Eve Delivery",
-      "file": "event_night_2_christmas_eve_delivery_819af062c7f41e17.png"
-    },
-    {
-      "name": "Giant PAC-MAN Strikes!",
-      "file": "event_giant_pac_man_strikes_057b2a57b744ab3d.png"
-    },
-    {
-      "name": "Otherworld Colosseum",
-      "file": "event_otherworld_colosseum_4c0fa34c5e220ba6.png"
-    }
-  ],
+  "images": [],
   "pending": [
+    {
+      "event_id": 7011,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9812,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9813,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9814,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9815,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9816,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9817,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9818,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9825,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9826,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9827,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9828,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9829,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9845,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9846,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9847,
+      "reason": "unknown_identity"
+    },
     {
       "event_id": 50001,
       "reason": "unknown_identity"
@@ -114,7 +114,221 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Clionel Ascendant",
+      "event_ids": [
+        1095
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "River Styx",
+      "event_ids": [
+        1117
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "King Wahwah's Revenge",
+      "event_ids": [
+        1158
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Cybear's Vengeance",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Deeply Dreaming",
+      "event_ids": [
+        1177
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Event All-Stars Super Present DX",
+      "event_ids": [
+        1182
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Clionel Dominant",
+      "event_ids": [
+        1196
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "River Acheron",
+      "event_ids": [
+        1199
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "King Wahwah's Return",
+      "event_ids": [
+        1207
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "A Deeper Dream",
+      "event_ids": [
+        1214
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Courts of Torment",
+      "event_ids": [
+        1217
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Wanwan's Glory",
+      "event_ids": [
+        1229
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Z-Onel Rises!",
+      "event_ids": [
+        1231
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "First Errand",
+      "event_ids": [
+        1232
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Angel & The Demon",
+      "event_ids": [
+        1251
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The King & The Maiden",
+      "event_ids": [
+        1253
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Courts of Agony",
+      "event_ids": [
+        1296
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The King & The Angel",
+      "event_ids": [
+        1307
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Night 1: Santa Claws at Work",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "NEO Wanwan's Glory",
+      "event_ids": [
+        1338
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Night 3: Christmas Eve Redelivery",
+      "event_ids": [
+        1364
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "NEO First Errand",
+      "event_ids": [
+        1375
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Mask and the Baby",
+      "event_ids": [
+        1377
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Prince and the Revenant",
+      "event_ids": [
+        1378
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Z-Onel Resurrected!",
+      "event_ids": [
+        1393
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Ep. 1: Heroes of Justice!",
+      "event_ids": [
+        1412
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Birthday Present!",
+      "event_ids": [
+        1417
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Grand XP Harvest (Easy)",
+      "event_ids": [
+        5008
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Grand XP Harvest (Normal)",
+      "event_ids": [
+        5009
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Grand XP Harvest (Hard)",
+      "event_ids": [
+        5010
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Shooting Range",
+      "event_ids": [
+        5014
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Grand XP Harvest (Vet.)",
+      "event_ids": [
+        5015
+      ],
       "reason": "image_not_found"
     },
     {
@@ -133,11 +347,18 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Wildcat Slots",
+      "reason": "image_not_found"
+    },
+    {
       "name": "Night 2: Christmas Eve Delivery",
       "reason": "image_not_found"
     },
     {
-      "name": "Otherworld Colosseum",
+      "name": "Ep. 2: The Face of Evil",
+      "event_ids": [
+        24075
+      ],
       "reason": "image_not_found"
     },
     {
@@ -158,12 +379,44 @@
     "Treasure Festival (Future): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "EoC/ItF/CotC Half Energy Cost: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Treasure Festival (Cosmos): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Clionel Ascendant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "River Styx: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "King Wahwah's Revenge: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Cybear's Vengeance: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Deeply Dreaming: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Event All-Stars Super Present DX: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Clionel Dominant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "River Acheron: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "King Wahwah's Return: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "A Deeper Dream: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Courts of Torment: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Wanwan's Glory: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Z-Onel Rises!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "First Errand: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Angel & The Demon: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The King & The Maiden: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Courts of Agony: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The King & The Angel: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "NEO Wanwan's Glory: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Night 3: Christmas Eve Redelivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "NEO First Errand: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Mask and the Baby: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Prince and the Revenant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Z-Onel Resurrected!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Ep. 1: Heroes of Justice!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Birthday Present!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Grand XP Harvest (Easy): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Grand XP Harvest (Normal): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Grand XP Harvest (Hard): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Shooting Range: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Grand XP Harvest (Vet.): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Heavenly Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Infernal Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Arena of Destiny: section_has_no_verified_poster",
+    "Wildcat Slots: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Otherworld Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Ep. 2: The Face of Evil: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cats Eye Cave: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cats Eye Caverns: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Festival Cats: Lunar New Year's: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
@@ -172,14 +425,14 @@
   "sources": {
     "schedule": {
       "url": "PONOS EN sale.tsv",
-      "sha256": "706050da323d3e7f7b006974d5c58e897cdd2394d3fbce9a157b552f869a1403"
+      "sha256": "6602b2aa3210c0f3e7a9a5bf4619d098827fffdb0dfab991f6a36c47639268a5"
     },
     "names": {
       "version": "15.7.0",
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 6,
+  "calendarEvents": 7,
   "missingImages": [
     "Cats Eye Cave",
     "Cats Eye Caverns",
