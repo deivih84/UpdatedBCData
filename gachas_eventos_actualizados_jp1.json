@@ -1,43 +1,6 @@
 {
   "gachas": [
     {
-      "id": "justice_strikes_back_dark_heroes_2026-12-07",
-      "nombre": "Justice Strikes Back! Dark Heroes",
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-11",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "elemental_pixies_2026-12-07",
-      "nombre": "Elemental Pixies",
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-10",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "neo_best_of_the_best_2026-12-10",
-      "nombre": "NEO Best of the Best",
-      "fecha_inicio": "2026-12-10",
-      "fecha_fin": "2026-12-16",
-      "caracteristicas": []
-    },
-    {
-      "id": "dragon_emperors_2026-12-11",
-      "nombre": "Dragon Emperors",
-      "fecha_inicio": "2026-12-11",
-      "fecha_fin": "2026-12-14",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
       "id": "xmas_gals_2026-12-14",
       "nombre": "Xmas Gals",
       "fecha_inicio": "2026-12-14",
@@ -69,6 +32,36 @@
       "nombre": "Ultra Souls",
       "fecha_inicio": "2026-12-17",
       "fecha_fin": "2026-12-19",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "cyber_academy_galaxy_gals_2026-12-19",
+      "nombre": "Cyber Academy Galaxy Gals",
+      "fecha_inicio": "2026-12-19",
+      "fecha_fin": "2026-12-21",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "the_almighties_2026-12-21",
+      "nombre": "The Almighties",
+      "fecha_inicio": "2026-12-21",
+      "fecha_fin": "2026-12-23",
+      "caracteristicas": [
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "luga_families_2026-12-23",
+      "nombre": "Luga Families",
+      "fecha_inicio": "2026-12-23",
+      "fecha_fin": "2026-12-25",
       "caracteristicas": [
         "P",
         "Platinum Shard"
@@ -262,5 +255,5 @@
       "fecha_fin": "2026-05-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-15T10:18:59Z"
+  "ultima_actualizacion": "2026-12-17T13:22:40Z"
 }
