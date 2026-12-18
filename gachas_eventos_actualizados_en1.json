@@ -65,15 +65,15 @@
       ]
     },
     {
-      "id": "new_unit_eternis_the_voyager_added_new_heroes_appear_to_celebrate_13_5_years_2026-12-23",
-      "nombre": "New unit Eternis the Voyager added! New Heroes appear to celebrate 13.5 Years!",
+      "id": "best_of_the_best_2026-12-23",
+      "nombre": "Best of the Best",
       "fecha_inicio": "2026-12-23",
       "fecha_fin": "2026-12-31",
       "caracteristicas": []
     },
     {
-      "id": "13_5_year_celebration_ultra_selection_2026-12-25",
-      "nombre": "13.5 Year Celebration: Ultra Selection!",
+      "id": "ultra_4_selection_2026-12-25",
+      "nombre": "Ultra 4 Selection",
       "fecha_inicio": "2026-12-25",
       "fecha_fin": "2026-12-31",
       "caracteristicas": []
@@ -158,5 +158,5 @@
       "fecha_fin": "2027-01-05"
     }
   ],
-  "ultima_actualizacion": "2026-12-16T08:41:20Z"
+  "ultima_actualizacion": "2026-12-18T12:58:29Z"
 }

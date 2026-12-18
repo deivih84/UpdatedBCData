@@ -5,39 +5,230 @@
   },
   "changes": [
     {
-      "name": "Epicfest",
-      "gacha_id": 1086,
-      "created": false,
+      "name": "Best of the Best",
+      "gacha_id": 1089,
+      "created": true,
       "units": {
+        "rares": {
+          "added": [
+            37,
+            38,
+            41,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            55,
+            56,
+            58,
+            145,
+            146,
+            147,
+            148,
+            149,
+            197,
+            198,
+            308,
+            325,
+            376,
+            495,
+            523
+          ],
+          "removed": []
+        },
+        "super_rares": {
+          "added": [
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            61,
+            150,
+            151,
+            152,
+            153,
+            199,
+            307,
+            377,
+            520,
+            522
+          ],
+          "removed": []
+        },
         "ubers": {
           "added": [
-            877
+            76,
+            84,
+            170,
+            435,
+            519,
+            569,
+            642,
+            674,
+            698,
+            754,
+            769,
+            824,
+            886
           ],
           "removed": []
         }
       },
-      "rates": {}
+      "rates": {
+        "rareChance": {
+          "old": null,
+          "new": 7000
+        },
+        "supaChance": {
+          "old": null,
+          "new": 2500
+        },
+        "uberChance": {
+          "old": null,
+          "new": 500
+        },
+        "legendChance": {
+          "old": null,
+          "new": 0
+        }
+      }
+    },
+    {
+      "name": "Ultra 4 Selection",
+      "gacha_id": 1091,
+      "created": true,
+      "units": {
+        "rares": {
+          "added": [
+            37,
+            38,
+            41,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            55,
+            56,
+            58,
+            145,
+            146,
+            147,
+            148,
+            149,
+            197,
+            198,
+            308,
+            325,
+            376,
+            495,
+            523
+          ],
+          "removed": []
+        },
+        "super_rares": {
+          "added": [
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            61,
+            150,
+            151,
+            152,
+            153,
+            199,
+            307,
+            377,
+            522,
+            629,
+            636,
+            662
+          ],
+          "removed": []
+        },
+        "ubers": {
+          "added": [
+            336,
+            617,
+            760,
+            830
+          ],
+          "removed": []
+        },
+        "legends": {
+          "added": [
+            451,
+            461,
+            481,
+            544
+          ],
+          "removed": []
+        }
+      },
+      "rates": {
+        "rareChance": {
+          "old": null,
+          "new": 6970
+        },
+        "supaChance": {
+          "old": null,
+          "new": 2500
+        },
+        "uberChance": {
+          "old": null,
+          "new": 500
+        },
+        "legendChance": {
+          "old": null,
+          "new": 30
+        }
+      }
     }
   ],
   "pending": [
     {
-      "gacha_id": 1089,
-      "event_id": "2026-12-23_1089",
-      "text": "New unit Eternis the Voyager added! New Heroes appear to celebrate 13.5 Years!",
-      "reason": "unknown_identity",
-      "candidates": []
+      "name": "Platinum Capsules (EN #1063)",
+      "gacha_id": 1063,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/1/1d/Gatya_bnr174.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
-      "gacha_id": 1091,
-      "event_id": "2026-12-25_1091",
-      "text": "13.5 Year Celebration: Ultra Selection! ★ Tap banner for info!",
-      "reason": "unknown_identity",
-      "candidates": []
+      "name": "Platinum Capsules (EN #1071)",
+      "gacha_id": 1071,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/1/1d/Gatya_bnr174.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+    },
+    {
+      "name": "Legend Capsules (EN #1064)",
+      "gacha_id": 1064,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/f/f9/Gatya_bnr640.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+    },
+    {
+      "name": "Legend Capsules (EN #1072)",
+      "gacha_id": 1072,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/f/f9/Gatya_bnr640.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "name": "Iron Legion",
       "gacha_id": 979,
-      "reason": "image_not_found"
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/4/49/Gatya_bnr949_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "name": "Luga Families",
@@ -47,26 +238,56 @@
     {
       "name": "Galaxy Gals",
       "gacha_id": 1021,
-      "reason": "image_not_found"
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/8/8b/Gatya_bnr944_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "name": "The Dynamites",
       "gacha_id": 1067,
-      "reason": "image_not_found"
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/4/4e/Gatya_bnr942_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+    },
+    {
+      "name": "Platinum Capsules",
+      "gacha_id": 1087,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/1/1d/Gatya_bnr174.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+    },
+    {
+      "name": "Legend Capsules",
+      "gacha_id": 1088,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/f/f9/Gatya_bnr640.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "name": "Xmas Gals",
       "gacha_id": 940,
-      "reason": "image_not_found"
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/b/b7/Gatya_bnr940_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "name": "Epicfest",
       "gacha_id": 1086,
       "reason": "image_not_found"
+    },
+    {
+      "name": "Best of the Best",
+      "gacha_id": 1089,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/e/ec/Gatya_bnr1089_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+    },
+    {
+      "name": "Ultra 4 Selection",
+      "gacha_id": 1091,
+      "reason": "image_unavailable",
+      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/a/a7/Gatya_bnr1091_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
     }
   ],
   "images": [],
   "errors": [],
   "region": "en",
-  "missingImages": []
+  "missingImages": [
+    "Best of the Best",
+    "Ultra 4 Selection"
+  ]
 }
