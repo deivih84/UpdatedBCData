@@ -1,6 +1,6 @@
 {
   "sources": {
-    "schedule": "PONOS EN gatya.tsv",
+    "schedule": "https://bc-seek.godfat.org/seek/en/gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
   "changes": [
@@ -201,34 +201,9 @@
   ],
   "pending": [
     {
-      "name": "Platinum Capsules (EN #1063)",
-      "gacha_id": 1063,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/1/1d/Gatya_bnr174.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
-      "name": "Platinum Capsules (EN #1071)",
-      "gacha_id": 1071,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/1/1d/Gatya_bnr174.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
-      "name": "Legend Capsules (EN #1064)",
-      "gacha_id": 1064,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/f/f9/Gatya_bnr640.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
-      "name": "Legend Capsules (EN #1072)",
-      "gacha_id": 1072,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/f/f9/Gatya_bnr640.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
       "name": "Iron Legion",
       "gacha_id": 979,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/4/49/Gatya_bnr949_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+      "reason": "image_not_found"
     },
     {
       "name": "Luga Families",
@@ -238,32 +213,17 @@
     {
       "name": "Galaxy Gals",
       "gacha_id": 1021,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/8/8b/Gatya_bnr944_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+      "reason": "image_not_found"
     },
     {
       "name": "The Dynamites",
       "gacha_id": 1067,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/4/4e/Gatya_bnr942_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
-      "name": "Platinum Capsules",
-      "gacha_id": 1087,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/1/1d/Gatya_bnr174.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
-      "name": "Legend Capsules",
-      "gacha_id": 1088,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/f/f9/Gatya_bnr640.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+      "reason": "image_not_found"
     },
     {
       "name": "Xmas Gals",
       "gacha_id": 940,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/b/b7/Gatya_bnr940_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+      "reason": "image_not_found"
     },
     {
       "name": "Epicfest",
@@ -273,14 +233,12 @@
     {
       "name": "Best of the Best",
       "gacha_id": 1089,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/e/ec/Gatya_bnr1089_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+      "reason": "image_not_found"
     },
     {
       "name": "Ultra 4 Selection",
       "gacha_id": 1091,
-      "reason": "image_unavailable",
-      "detail": "HTTPSConnectionPool(host='static.wikitide.net', port=443): Max retries exceeded with url: /battlecatswiki/a/a7/Gatya_bnr1091_en.png (Caused by NameResolutionError(\"HTTPSConnection(host='static.wikitide.net', port=443): Failed to resolve 'static.wikitide.net' ([Errno -3] Temporary failure in name resolution)\"))"
+      "reason": "image_not_found"
     }
   ],
   "images": [],
