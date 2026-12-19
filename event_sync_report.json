@@ -332,17 +332,6 @@
       "reason": "image_not_found"
     },
     {
-      "name": "Heavenly Tower",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Infernal Tower",
-      "event_ids": [
-        7006
-      ],
-      "reason": "image_not_found"
-    },
-    {
       "name": "Arena of Destiny",
       "reason": "image_not_found"
     },
@@ -411,8 +400,6 @@
     "Grand XP Harvest (Hard): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Shooting Range: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Vet.): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Heavenly Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Infernal Tower: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Arena of Destiny: section_has_no_verified_poster",
     "Wildcat Slots: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
@@ -424,7 +411,7 @@
   ],
   "sources": {
     "schedule": {
-      "url": "PONOS EN sale.tsv",
+      "url": "https://bc-seek.godfat.org/seek/en/sale.tsv",
       "sha256": "6602b2aa3210c0f3e7a9a5bf4619d098827fffdb0dfab991f6a36c47639268a5"
     },
     "names": {
@@ -432,7 +419,7 @@
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 7,
+  "calendarEvents": 6,
   "missingImages": [
     "Cats Eye Cave",
     "Cats Eye Caverns",
