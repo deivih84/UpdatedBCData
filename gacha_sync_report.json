@@ -3,239 +3,57 @@
     "schedule": "PONOS EN gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
-  "changes": [
-    {
-      "name": "Best of the Best",
-      "gacha_id": 1089,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            150,
-            151,
-            152,
-            153,
-            199,
-            307,
-            377,
-            520,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            76,
-            84,
-            170,
-            435,
-            519,
-            569,
-            642,
-            674,
-            698,
-            754,
-            769,
-            824,
-            886
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 7000
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Ultra 4 Selection",
-      "gacha_id": 1091,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            150,
-            151,
-            152,
-            153,
-            199,
-            307,
-            377,
-            522,
-            629,
-            636,
-            662
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            336,
-            617,
-            760,
-            830
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            451,
-            461,
-            481,
-            544
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6970
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
-    }
-  ],
+  "changes": [],
   "pending": [
-    {
-      "name": "Iron Legion",
-      "gacha_id": 979,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Galaxy Gals",
-      "gacha_id": 1021,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Xmas Gals",
-      "gacha_id": 940,
-      "reason": "image_not_found"
-    },
     {
       "name": "Epicfest",
       "gacha_id": 1086,
       "reason": "image_not_found"
+    }
+  ],
+  "images": [
+    {
+      "name": "Platinum Capsules (EN #1063)",
+      "gacha_id": 1063,
+      "file": "banner_en_1063_9059beea07dbf429.png"
+    },
+    {
+      "name": "Platinum Capsules (EN #1071)",
+      "gacha_id": 1071,
+      "file": "banner_en_1071_9059beea07dbf429.png"
+    },
+    {
+      "name": "Legend Capsules (EN #1064)",
+      "gacha_id": 1064,
+      "file": "banner_en_1064_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (EN #1072)",
+      "gacha_id": 1072,
+      "file": "banner_en_1072_56852a33c791480e.png"
+    },
+    {
+      "name": "Platinum Capsules",
+      "gacha_id": 1087,
+      "file": "banner_en_1087_9059beea07dbf429.png"
+    },
+    {
+      "name": "Legend Capsules",
+      "gacha_id": 1088,
+      "file": "banner_en_1088_56852a33c791480e.png"
     },
     {
       "name": "Best of the Best",
       "gacha_id": 1089,
-      "reason": "image_not_found"
+      "file": "banner_en_1089_f84e95a6e01848d7.png"
     },
     {
       "name": "Ultra 4 Selection",
       "gacha_id": 1091,
-      "reason": "image_not_found"
+      "file": "banner_en_1091_6c289b70918bd8d3.png"
     }
   ],
-  "images": [],
   "errors": [],
   "region": "en",
-  "missingImages": [
-    "Best of the Best",
-    "Ultra 4 Selection"
-  ]
+  "missingImages": []
 }

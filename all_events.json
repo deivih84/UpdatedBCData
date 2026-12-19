@@ -132,7 +132,7 @@
         "Wildcat Slots II",
         "13th Anniversary Wildcat Slots II"
       ],
-      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_wildcat_slots.png",
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_wildcat_slots_d20602fa60b7644a.png",
       "descripcion": "The Wildcat Slots is a free slot machine event accessed from the Cat Base menu during anniversaries and other special campaigns. Players can spin during each appearance for guaranteed Cat Food rewards on the first pull, with later anniversary versions increasing the first-spin payout such as 900 Cat Food for the 9th Anniversary and 1,000 Cat Food for the 10th Anniversary.",
       "url": "https://battlecats.miraheze.org/wiki/Wildcat_Slots",
       "event_ids": [
@@ -623,7 +623,7 @@
       "aliases": [
         "Night 2: Christmas Eve Delivery"
       ],
-      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_night_2_christmas_eve_delivery_819af062c7f41e17.png",
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_night_2_christmas_eve_delivery_fe57c842f2b343f5.png",
       "descripcion": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!",
       "event_ids": [
         24058
@@ -635,10 +635,22 @@
       "aliases": [
         "Night 1: Santa Claws at Work"
       ],
-      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_night_1_santa_claws_at_work_819af062c7f41e17.png",
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_night_1_santa_claws_at_work_fe57c842f2b343f5.png",
       "descripcion": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!",
       "event_ids": [
         1325
+      ],
+      "url": "https://battlecats.miraheze.org/wiki/Santa_Claws_at_Work!"
+    },
+    {
+      "nombre": "Night 3: Christmas Eve Redelivery",
+      "aliases": [
+        "Night 3: Christmas Eve Redelivery"
+      ],
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_night_3_christmas_eve_redelivery_fe57c842f2b343f5.png",
+      "descripcion": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!",
+      "event_ids": [
+        1364
       ],
       "url": "https://battlecats.miraheze.org/wiki/Santa_Claws_at_Work!"
     }

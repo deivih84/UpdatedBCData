@@ -211,21 +211,38 @@
     },
     "Night 2: Christmas Eve Delivery": {
       "image": {
-        "sourceUrl": "https://static.wikitide.net/battlecatswiki/4/4c/Eve_l_130_5_en.png",
-        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_5_en.png",
-        "sha256": "819af062c7f41e17f6df72385e2b76b4cb49bcf75d3027f1787adf48a2a39cbb",
-        "file": "event_night_2_christmas_eve_delivery_819af062c7f41e17.png"
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
+        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
+        "file": "event_night_2_christmas_eve_delivery_fe57c842f2b343f5.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
     "Night 1: Santa Claws at Work": {
       "image": {
-        "sourceUrl": "https://static.wikitide.net/battlecatswiki/4/4c/Eve_l_130_5_en.png",
-        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_5_en.png",
-        "sha256": "819af062c7f41e17f6df72385e2b76b4cb49bcf75d3027f1787adf48a2a39cbb",
-        "file": "event_night_1_santa_claws_at_work_819af062c7f41e17.png"
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
+        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
+        "file": "event_night_1_santa_claws_at_work_fe57c842f2b343f5.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
+    },
+    "Night 3: Christmas Eve Redelivery": {
+      "image": {
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
+        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
+        "file": "event_night_3_christmas_eve_redelivery_fe57c842f2b343f5.png"
+      },
+      "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
+    },
+    "Wildcat Slots": {
+      "image": {
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/0/08/Slot_13th_img01_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Slot_13th_img01_en.png",
+        "sha256": "d20602fa60b7644a39dbd0770eb829e03e58b6b55f98c0bc91eafd6a2e00aa5e",
+        "file": "event_wildcat_slots_d20602fa60b7644a.png"
+      }
     }
   }
 }

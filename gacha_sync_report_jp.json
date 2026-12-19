@@ -3,76 +3,7 @@
     "schedule": "PONOS JP gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
-  "changes": [
-    {
-      "name": "Dragon Emperors",
-      "gacha_id": 33,
-      "created": false,
-      "units": {
-        "rares": {
-          "added": [],
-          "removed": [
-            308,
-            325,
-            376,
-            495,
-            523
-          ]
-        },
-        "super_rares": {
-          "added": [],
-          "removed": [
-            129,
-            131,
-            144,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            443,
-            444,
-            445,
-            446,
-            447,
-            522
-          ]
-        },
-        "ubers": {
-          "added": [],
-          "removed": [
-            396,
-            505,
-            620,
-            660,
-            760,
-            861
-          ]
-        },
-        "legends": {
-          "added": [],
-          "removed": [
-            450
-          ]
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": 6970,
-          "new": 7500
-        },
-        "supaChance": {
-          "old": 2500,
-          "new": 2000
-        },
-        "legendChance": {
-          "old": 30,
-          "new": 0
-        }
-      }
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "gacha_id": 1086,
@@ -93,123 +24,113 @@
       "name": "Shoumetsu Toshi Collab Gacha",
       "gacha_id": 23,
       "reason": "image_not_found"
-    },
-    {
-      "name": "The Almighties",
-      "gacha_id": 991,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Luga Families",
-      "gacha_id": 986,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Ultra Souls",
-      "gacha_id": 1083,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Cyber Academy Galaxy Gals",
-      "gacha_id": 1021,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Xmas Gals",
-      "gacha_id": 940,
-      "reason": "image_not_found"
     }
   ],
   "images": [
     {
+      "name": "Dragon Emperors",
+      "gacha_id": 33,
+      "file": "banner_jp_33_b988100308f82a7b.png"
+    },
+    {
       "name": "Platinum Capsules (JP #1071)",
       "gacha_id": 1071,
-      "file": "banner_jp_1071_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1071_e683f73bf2b01a88.png"
     },
     {
       "name": "Platinum Capsules (JP #1008)",
       "gacha_id": 1008,
-      "file": "banner_jp_1008_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1008_e683f73bf2b01a88.png"
     },
     {
       "name": "Platinum Capsules (JP #1024)",
       "gacha_id": 1024,
-      "file": "banner_jp_1024_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1024_e683f73bf2b01a88.png"
     },
     {
       "name": "Platinum Capsules (JP #1036)",
       "gacha_id": 1036,
-      "file": "banner_jp_1036_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1036_e683f73bf2b01a88.png"
     },
     {
       "name": "Platinum Capsules (JP #1047)",
       "gacha_id": 1047,
-      "file": "banner_jp_1047_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1047_e683f73bf2b01a88.png"
     },
     {
       "name": "Platinum Capsules (JP #1057)",
       "gacha_id": 1057,
-      "file": "banner_jp_1057_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1057_e683f73bf2b01a88.png"
     },
     {
       "name": "Platinum Capsules (JP #1063)",
       "gacha_id": 1063,
-      "file": "banner_jp_1063_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1063_e683f73bf2b01a88.png"
     },
     {
       "name": "Legend Capsules (JP #1072)",
       "gacha_id": 1072,
-      "file": "banner_jp_1072_393feda4d3cc1339.png"
+      "file": "banner_jp_1072_56852a33c791480e.png"
     },
     {
       "name": "Legend Capsules (JP #1009)",
       "gacha_id": 1009,
-      "file": "banner_jp_1009_393feda4d3cc1339.png"
+      "file": "banner_jp_1009_56852a33c791480e.png"
     },
     {
       "name": "Legend Capsules (JP #1025)",
       "gacha_id": 1025,
-      "file": "banner_jp_1025_393feda4d3cc1339.png"
+      "file": "banner_jp_1025_56852a33c791480e.png"
     },
     {
       "name": "Legend Capsules (JP #1035)",
       "gacha_id": 1035,
-      "file": "banner_jp_1035_393feda4d3cc1339.png"
+      "file": "banner_jp_1035_56852a33c791480e.png"
     },
     {
       "name": "Legend Capsules (JP #1048)",
       "gacha_id": 1048,
-      "file": "banner_jp_1048_393feda4d3cc1339.png"
+      "file": "banner_jp_1048_56852a33c791480e.png"
     },
     {
       "name": "Legend Capsules (JP #1058)",
       "gacha_id": 1058,
-      "file": "banner_jp_1058_393feda4d3cc1339.png"
+      "file": "banner_jp_1058_56852a33c791480e.png"
     },
     {
       "name": "Legend Capsules (JP #1064)",
       "gacha_id": 1064,
-      "file": "banner_jp_1064_393feda4d3cc1339.png"
+      "file": "banner_jp_1064_56852a33c791480e.png"
     },
     {
       "name": "Platinum Capsules",
       "gacha_id": 1087,
-      "file": "banner_jp_1087_3852e5fdc99f34b5.png"
+      "file": "banner_jp_1087_e683f73bf2b01a88.png"
     },
     {
       "name": "Legend Capsules",
       "gacha_id": 1088,
-      "file": "banner_jp_1088_393feda4d3cc1339.png"
+      "file": "banner_jp_1088_56852a33c791480e.png"
     },
     {
       "name": "14周年エクセレント4セレクション",
       "gacha_id": 1093,
-      "file": "banner_jp_1093_009d472b09159360.png"
+      "file": "banner_jp_1093_01c5a19d44d70944.png"
     },
     {
-      "name": "NEO Best of the Best",
-      "gacha_id": 1090,
-      "file": "banner_jp_1090_8e64436c7f4640f1.png"
+      "name": "Ultra Souls",
+      "gacha_id": 1083,
+      "file": "banner_jp_1083_1b5dc5cdd719b9c5.png"
+    },
+    {
+      "name": "Cyber Academy Galaxy Gals",
+      "gacha_id": 1021,
+      "file": "banner_jp_1021_1f7baeed2e0aae14.png"
+    },
+    {
+      "name": "Xmas Gals",
+      "gacha_id": 940,
+      "file": "banner_jp_940_b42e0716320c05e7.png"
     }
   ],
   "errors": [],

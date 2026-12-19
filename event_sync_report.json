@@ -1,10 +1,17 @@
 {
   "changes": [
     {
-      "name": "Cybear's Vengeance",
+      "name": "Night 1: Santa Claws at Work",
       "action": "updated",
       "event_ids": [
-        1173
+        1325
+      ]
+    },
+    {
+      "name": "Night 3: Christmas Eve Redelivery",
+      "action": "created",
+      "event_ids": [
+        1364
       ]
     },
     {
@@ -13,9 +20,33 @@
       "event_ids": [
         18007
       ]
+    },
+    {
+      "name": "Night 2: Christmas Eve Delivery",
+      "action": "updated",
+      "event_ids": [
+        24058
+      ]
     }
   ],
-  "images": [],
+  "images": [
+    {
+      "name": "Night 1: Santa Claws at Work",
+      "file": "event_night_1_santa_claws_at_work_fe57c842f2b343f5.png"
+    },
+    {
+      "name": "Night 3: Christmas Eve Redelivery",
+      "file": "event_night_3_christmas_eve_redelivery_fe57c842f2b343f5.png"
+    },
+    {
+      "name": "Wildcat Slots",
+      "file": "event_wildcat_slots_d20602fa60b7644a.png"
+    },
+    {
+      "name": "Night 2: Christmas Eve Delivery",
+      "file": "event_night_2_christmas_eve_delivery_fe57c842f2b343f5.png"
+    }
+  ],
   "pending": [
     {
       "event_id": 7011,
@@ -237,20 +268,9 @@
       "reason": "image_not_found"
     },
     {
-      "name": "Night 1: Santa Claws at Work",
-      "reason": "image_not_found"
-    },
-    {
       "name": "NEO Wanwan's Glory",
       "event_ids": [
         1338
-      ],
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Night 3: Christmas Eve Redelivery",
-      "event_ids": [
-        1364
       ],
       "reason": "image_not_found"
     },
@@ -336,14 +356,6 @@
       "reason": "image_not_found"
     },
     {
-      "name": "Wildcat Slots",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Night 2: Christmas Eve Delivery",
-      "reason": "image_not_found"
-    },
-    {
       "name": "Ep. 2: The Face of Evil",
       "event_ids": [
         24075
@@ -364,49 +376,7 @@
     }
   ],
   "warnings": [
-    "Treasure Festival (Empire): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Treasure Festival (Future): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "EoC/ItF/CotC Half Energy Cost: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Treasure Festival (Cosmos): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Clionel Ascendant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "River Styx: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "King Wahwah's Revenge: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Cybear's Vengeance: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Deeply Dreaming: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Event All-Stars Super Present DX: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Clionel Dominant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "River Acheron: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "King Wahwah's Return: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "A Deeper Dream: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Courts of Torment: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Wanwan's Glory: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Z-Onel Rises!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "First Errand: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "The Angel & The Demon: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "The King & The Maiden: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Courts of Agony: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "The King & The Angel: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "NEO Wanwan's Glory: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Night 3: Christmas Eve Redelivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "NEO First Errand: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "The Mask and the Baby: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "The Prince and the Revenant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Z-Onel Resurrected!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Ep. 1: Heroes of Justice!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Birthday Present!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Grand XP Harvest (Easy): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Grand XP Harvest (Normal): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Grand XP Harvest (Hard): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Shooting Range: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Grand XP Harvest (Vet.): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Arena of Destiny: section_has_no_verified_poster",
-    "Wildcat Slots: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Ep. 2: The Face of Evil: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Cats Eye Cave: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Cats Eye Caverns: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Festival Cats: Lunar New Year's: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "remote_name_index_older_than_saved: 14.7.0"
   ],
   "sources": {
@@ -419,7 +389,7 @@
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 6,
+  "calendarEvents": 7,
   "missingImages": [
     "Cats Eye Cave",
     "Cats Eye Caverns",
