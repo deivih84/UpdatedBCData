@@ -6,8 +6,33 @@
   "changes": [],
   "pending": [
     {
+      "name": "Iron Legion",
+      "gacha_id": 979,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Galaxy Gals",
+      "gacha_id": 1021,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Xmas Gals",
+      "gacha_id": 940,
+      "reason": "image_not_found"
+    },
+    {
       "name": "Epicfest",
       "gacha_id": 1086,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Best of the Best",
+      "gacha_id": 1089,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Ultra 4 Selection",
+      "gacha_id": 1091,
       "reason": "image_not_found"
     }
   ],
@@ -15,42 +40,32 @@
     {
       "name": "Platinum Capsules (EN #1063)",
       "gacha_id": 1063,
-      "file": "banner_en_1063_9059beea07dbf429.png"
+      "file": "banner_en_1063_5c1f9536793a2f0b.png"
     },
     {
       "name": "Platinum Capsules (EN #1071)",
       "gacha_id": 1071,
-      "file": "banner_en_1071_9059beea07dbf429.png"
+      "file": "banner_en_1071_5c1f9536793a2f0b.png"
     },
     {
       "name": "Legend Capsules (EN #1064)",
       "gacha_id": 1064,
-      "file": "banner_en_1064_56852a33c791480e.png"
+      "file": "banner_en_1064_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (EN #1072)",
       "gacha_id": 1072,
-      "file": "banner_en_1072_56852a33c791480e.png"
+      "file": "banner_en_1072_393feda4d3cc1339.png"
     },
     {
       "name": "Platinum Capsules",
       "gacha_id": 1087,
-      "file": "banner_en_1087_9059beea07dbf429.png"
+      "file": "banner_en_1087_5c1f9536793a2f0b.png"
     },
     {
       "name": "Legend Capsules",
       "gacha_id": 1088,
-      "file": "banner_en_1088_56852a33c791480e.png"
-    },
-    {
-      "name": "Best of the Best",
-      "gacha_id": 1089,
-      "file": "banner_en_1089_f84e95a6e01848d7.png"
-    },
-    {
-      "name": "Ultra 4 Selection",
-      "gacha_id": 1091,
-      "file": "banner_en_1091_6c289b70918bd8d3.png"
+      "file": "banner_en_1088_393feda4d3cc1339.png"
     }
   ],
   "errors": [],
