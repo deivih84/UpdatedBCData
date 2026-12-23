@@ -431,7 +431,7 @@
   ],
   "sources": {
     "schedule": {
-      "url": "PONOS EN sale.tsv",
+      "url": "https://bc-seek.godfat.org/seek/en/sale.tsv",
       "sha256": "8a9063351cbbe84875f044601cf50753da5782416814b71e0965e663df4f1bdc"
     },
     "names": {
