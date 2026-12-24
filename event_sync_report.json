@@ -346,6 +346,13 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Shooting Range",
+      "event_ids": [
+        5014
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Grand XP Harvest (Vet.)",
       "event_ids": [
         5015
@@ -419,6 +426,7 @@
     "Grand XP Harvest (Easy): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Normal): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Hard): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Shooting Range: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Vet.): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Arena of Destiny: section_has_no_verified_poster",
     "Wildcat Slots: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
@@ -432,7 +440,7 @@
   "sources": {
     "schedule": {
       "url": "PONOS EN sale.tsv",
-      "sha256": "8a9063351cbbe84875f044601cf50753da5782416814b71e0965e663df4f1bdc"
+      "sha256": "7544848a8468abed5b60b28815ab8d225b3c45f7a414652c18964f59c1ee36f7"
     },
     "names": {
       "version": "15.7.0",

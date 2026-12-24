@@ -6,53 +6,10 @@
       "fecha_inicio": "2026-12-14",
       "fecha_fin": "2026-12-28",
       "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "wargods_vajiras_2026-12-14",
-      "nombre": "Wargods Vajiras",
-      "fecha_inicio": "2026-12-14",
-      "fecha_fin": "2026-12-17",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "14_4_7bd783c46154_2026-12-16",
-      "nombre": "14周年エクセレント4セレクション",
-      "fecha_inicio": "2026-12-16",
-      "fecha_fin": "2026-12-19",
-      "caracteristicas": []
-    },
-    {
-      "id": "ultra_souls_2026-12-17",
-      "nombre": "Ultra Souls",
-      "fecha_inicio": "2026-12-17",
-      "fecha_fin": "2026-12-19",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "cyber_academy_galaxy_gals_2026-12-19",
-      "nombre": "Cyber Academy Galaxy Gals",
-      "fecha_inicio": "2026-12-19",
-      "fecha_fin": "2026-12-21",
-      "caracteristicas": [
-        "P",
-        "Platinum Shard"
-      ]
-    },
-    {
-      "id": "the_almighties_2026-12-21",
-      "nombre": "The Almighties",
-      "fecha_inicio": "2026-12-21",
-      "fecha_fin": "2026-12-23",
-      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket",
         "P",
         "Platinum Shard"
       ]
@@ -65,6 +22,160 @@
       "caracteristicas": [
         "P",
         "Platinum Shard"
+      ]
+    },
+    {
+      "id": "iron_legion_2026-12-25",
+      "nombre": "Iron Legion",
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2026-12-28",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "red_busters_2026-12-28",
+      "nombre": "Red Busters",
+      "fecha_inicio": "2026-12-28",
+      "fecha_fin": "2026-12-30",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "S",
+        "Step-Up"
+      ]
+    },
+    {
+      "id": "girls_monsters_2026-12-28",
+      "nombre": "Girls & Monsters",
+      "fecha_inicio": "2026-12-28",
+      "fecha_fin": "2026-12-30",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "metal_busters_2027-01-01",
+      "nombre": "Metal Busters",
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-03",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "S",
+        "Step-Up"
+      ]
+    },
+    {
+      "id": "justice_strikes_back_dark_heroes_2027-01-01",
+      "nombre": "Justice Strikes Back! Dark Heroes",
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-03",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "wave_busters_2027-01-03",
+      "nombre": "Wave Busters",
+      "fecha_inicio": "2027-01-03",
+      "fecha_fin": "2027-01-05",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "S",
+        "Step-Up"
+      ]
+    },
+    {
+      "id": "elemental_pixies_2027-01-03",
+      "nombre": "Elemental Pixies",
+      "fecha_inicio": "2027-01-03",
+      "fecha_fin": "2027-01-05",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "colossus_busters_2027-01-05",
+      "nombre": "Colossus Busters",
+      "fecha_inicio": "2027-01-05",
+      "fecha_fin": "2027-01-08",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "S",
+        "Step-Up"
+      ]
+    },
+    {
+      "id": "ultra_souls_2027-01-05",
+      "nombre": "Ultra Souls",
+      "fecha_inicio": "2027-01-05",
+      "fecha_fin": "2027-01-08",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "royalfest_2027-01-08",
+      "nombre": "RoyalFest",
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-11",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "dragon_emperors_jp_1059_2027-01-11",
+      "nombre": "Dragon Emperors (JP #1059)",
+      "fecha_inicio": "2027-01-11",
+      "fecha_fin": "2027-01-13",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "wargods_vajiras_2027-01-13",
+      "nombre": "Wargods Vajiras",
+      "fecha_inicio": "2027-01-13",
+      "fecha_fin": "2027-01-15",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "girls_monsters_2027-01-13",
+      "nombre": "Girls & Monsters",
+      "fecha_inicio": "2027-01-13",
+      "fecha_fin": "2027-01-15",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
       ]
     },
     {
@@ -255,5 +366,5 @@
       "fecha_fin": "2026-05-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-17T13:22:40Z"
+  "ultima_actualizacion": "2026-12-24T06:19:48Z"
 }

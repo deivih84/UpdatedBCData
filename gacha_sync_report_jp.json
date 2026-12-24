@@ -3,12 +3,474 @@
     "schedule": "PONOS JP gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
-  "changes": [],
+  "changes": [
+    {
+      "name": "Red Busters",
+      "gacha_id": 696,
+      "created": true,
+      "units": {
+        "rares": {
+          "added": [
+            37,
+            38,
+            41,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            55,
+            56,
+            58,
+            145,
+            146,
+            147,
+            148,
+            149,
+            197,
+            198,
+            308,
+            325,
+            376,
+            495,
+            523
+          ],
+          "removed": []
+        },
+        "super_rares": {
+          "added": [
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            61,
+            129,
+            131,
+            144,
+            150,
+            151,
+            152,
+            153,
+            199,
+            200,
+            237,
+            238,
+            239,
+            307,
+            377,
+            522
+          ],
+          "removed": []
+        },
+        "ubers": {
+          "added": [
+            42,
+            43,
+            76,
+            86,
+            87,
+            105,
+            124,
+            136,
+            212,
+            283,
+            305,
+            533,
+            620
+          ],
+          "removed": []
+        }
+      },
+      "rates": {
+        "rareChance": {
+          "old": null,
+          "new": 7000
+        },
+        "supaChance": {
+          "old": null,
+          "new": 2500
+        },
+        "uberChance": {
+          "old": null,
+          "new": 500
+        },
+        "legendChance": {
+          "old": null,
+          "new": 0
+        }
+      }
+    },
+    {
+      "name": "Metal Busters",
+      "gacha_id": 906,
+      "created": true,
+      "units": {
+        "rares": {
+          "added": [
+            37,
+            38,
+            41,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            55,
+            56,
+            58,
+            145,
+            146,
+            147,
+            148,
+            149,
+            197,
+            198,
+            308,
+            325,
+            376,
+            495,
+            523
+          ],
+          "removed": []
+        },
+        "super_rares": {
+          "added": [
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            61,
+            129,
+            131,
+            144,
+            150,
+            151,
+            152,
+            153,
+            199,
+            200,
+            228,
+            237,
+            238,
+            239,
+            276,
+            307,
+            314,
+            332,
+            377,
+            522,
+            589
+          ],
+          "removed": []
+        },
+        "ubers": {
+          "added": [
+            57,
+            138,
+            170,
+            261,
+            316,
+            358,
+            397,
+            715
+          ],
+          "removed": []
+        }
+      },
+      "rates": {
+        "rareChance": {
+          "old": null,
+          "new": 7000
+        },
+        "supaChance": {
+          "old": null,
+          "new": 2500
+        },
+        "uberChance": {
+          "old": null,
+          "new": 500
+        },
+        "legendChance": {
+          "old": null,
+          "new": 0
+        }
+      }
+    },
+    {
+      "name": "Wave Busters",
+      "gacha_id": 523,
+      "created": true,
+      "units": {
+        "rares": {
+          "added": [
+            37,
+            38,
+            41,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            55,
+            56,
+            58,
+            145,
+            146,
+            147,
+            148,
+            149,
+            197,
+            198,
+            308,
+            325,
+            376,
+            495,
+            523
+          ],
+          "removed": []
+        },
+        "super_rares": {
+          "added": [
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            61,
+            129,
+            131,
+            144,
+            150,
+            151,
+            152,
+            153,
+            199,
+            200,
+            237,
+            238,
+            239,
+            307,
+            377,
+            522
+          ],
+          "removed": []
+        },
+        "ubers": {
+          "added": [
+            43,
+            72,
+            194,
+            240,
+            258,
+            436,
+            519,
+            559
+          ],
+          "removed": []
+        }
+      },
+      "rates": {
+        "rareChance": {
+          "old": null,
+          "new": 7000
+        },
+        "supaChance": {
+          "old": null,
+          "new": 2500
+        },
+        "uberChance": {
+          "old": null,
+          "new": 500
+        },
+        "legendChance": {
+          "old": null,
+          "new": 0
+        }
+      }
+    },
+    {
+      "name": "Colossus Busters",
+      "gacha_id": 772,
+      "created": true,
+      "units": {
+        "rares": {
+          "added": [
+            37,
+            38,
+            41,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            55,
+            56,
+            58,
+            145,
+            146,
+            147,
+            148,
+            149,
+            197,
+            198,
+            308,
+            325,
+            376,
+            495,
+            523
+          ],
+          "removed": []
+        },
+        "super_rares": {
+          "added": [
+            30,
+            31,
+            32,
+            33,
+            35,
+            36,
+            39,
+            40,
+            61,
+            129,
+            131,
+            144,
+            150,
+            151,
+            152,
+            153,
+            199,
+            200,
+            237,
+            238,
+            239,
+            307,
+            377,
+            522
+          ],
+          "removed": []
+        },
+        "ubers": {
+          "added": [
+            647,
+            649,
+            655,
+            660,
+            668,
+            674,
+            682,
+            686
+          ],
+          "removed": []
+        }
+      },
+      "rates": {
+        "rareChance": {
+          "old": null,
+          "new": 7000
+        },
+        "supaChance": {
+          "old": null,
+          "new": 2500
+        },
+        "uberChance": {
+          "old": null,
+          "new": 500
+        },
+        "legendChance": {
+          "old": null,
+          "new": 0
+        }
+      }
+    }
+  ],
   "pending": [
     {
       "gacha_id": 1086,
       "event_id": "2026-12-19_1086",
       "text": "限定超激レアキャラクター「孤月の騎士ルーノス」登場！★詳細はバナーをタップ!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1078,
+      "event_id": "2026-12-28_1078",
+      "text": "季節キャラクターが一堂に集結!!★超激レア出現率アップの「超国王祭」!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 452,
+      "event_id": "2026-12-30_452",
+      "text": "浮いてる敵に対して強力効果の「エアバスターズ」！★おまけアップイベント開催中!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1067,
+      "event_id": "2026-12-30_1067",
+      "text": "赤と黒の攻撃をたまに無効化する「鉄腕！東雲寺あかね」登場！★詳細はバナーをタップ!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1095,
+      "event_id": "2027-01-01_1095",
+      "text": "限定超激レアキャラクター「幼獣アル」参戦！★詳細はバナーをタップ!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1096,
+      "event_id": "2027-01-01_1096",
+      "text": "超激レア以上のキャラクターが必ず１体手に入る「レジェンドガチャ」！",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1097,
+      "event_id": "2027-01-01_1097",
+      "text": "超激レアのキャラクターが必ず１体手に入る「プラチナガチャ」！",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1098,
+      "event_id": "2027-01-08_1098",
+      "text": "期間限定キャラも登場する、特別仕様の新年ガチャ！★詳細はバナーをタップ!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1067,
+      "event_id": "2027-01-11_1067",
+      "text": "赤と黒の攻撃をたまに無効化する「鉄腕！東雲寺あかね」登場！★詳細はバナーをタップ!!",
+      "reason": "unknown_identity",
+      "candidates": []
+    },
+    {
+      "gacha_id": 1098,
+      "event_id": "2027-01-11_1098",
+      "text": "期間限定キャラも登場する、特別仕様の新年ガチャ！★詳細はバナーをタップ!!",
       "reason": "unknown_identity",
       "candidates": []
     },
@@ -26,13 +488,43 @@
       "reason": "image_not_found"
     },
     {
-      "name": "The Almighties",
-      "gacha_id": 991,
+      "name": "Dragon Emperors (JP #1059)",
+      "gacha_id": 1059,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Elemental Pixies",
+      "gacha_id": 1004,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Wargods Vajiras",
+      "gacha_id": 1043,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Iron Legion",
+      "gacha_id": 979,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Girls & Monsters",
+      "gacha_id": 1015,
       "reason": "image_not_found"
     },
     {
       "name": "Luga Families",
       "gacha_id": 986,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Justice Strikes Back! Dark Heroes",
+      "gacha_id": 947,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Ultra Souls",
+      "gacha_id": 1083,
       "reason": "image_not_found"
     },
     {
@@ -43,89 +535,24 @@
   ],
   "images": [
     {
-      "name": "Dragon Emperors",
-      "gacha_id": 33,
-      "file": "banner_jp_33_54eb3268af033765.png"
+      "name": "Red Busters",
+      "gacha_id": 696,
+      "file": "banner_jp_696_900676c005ed56b4.png"
     },
     {
-      "name": "Platinum Capsules (JP #1071)",
-      "gacha_id": 1071,
-      "file": "banner_jp_1071_3852e5fdc99f34b5.png"
+      "name": "Metal Busters",
+      "gacha_id": 906,
+      "file": "banner_jp_906_1069b66116c52eec.png"
     },
     {
-      "name": "Platinum Capsules (JP #1008)",
-      "gacha_id": 1008,
-      "file": "banner_jp_1008_3852e5fdc99f34b5.png"
+      "name": "Wave Busters",
+      "gacha_id": 523,
+      "file": "banner_jp_523_de69c044cfa62a27.png"
     },
     {
-      "name": "Platinum Capsules (JP #1024)",
-      "gacha_id": 1024,
-      "file": "banner_jp_1024_3852e5fdc99f34b5.png"
-    },
-    {
-      "name": "Platinum Capsules (JP #1036)",
-      "gacha_id": 1036,
-      "file": "banner_jp_1036_3852e5fdc99f34b5.png"
-    },
-    {
-      "name": "Platinum Capsules (JP #1047)",
-      "gacha_id": 1047,
-      "file": "banner_jp_1047_3852e5fdc99f34b5.png"
-    },
-    {
-      "name": "Platinum Capsules (JP #1057)",
-      "gacha_id": 1057,
-      "file": "banner_jp_1057_3852e5fdc99f34b5.png"
-    },
-    {
-      "name": "Platinum Capsules (JP #1063)",
-      "gacha_id": 1063,
-      "file": "banner_jp_1063_3852e5fdc99f34b5.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1072)",
-      "gacha_id": 1072,
-      "file": "banner_jp_1072_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1009)",
-      "gacha_id": 1009,
-      "file": "banner_jp_1009_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1025)",
-      "gacha_id": 1025,
-      "file": "banner_jp_1025_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1035)",
-      "gacha_id": 1035,
-      "file": "banner_jp_1035_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1048)",
-      "gacha_id": 1048,
-      "file": "banner_jp_1048_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1058)",
-      "gacha_id": 1058,
-      "file": "banner_jp_1058_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Legend Capsules (JP #1064)",
-      "gacha_id": 1064,
-      "file": "banner_jp_1064_393feda4d3cc1339.png"
-    },
-    {
-      "name": "Platinum Capsules",
-      "gacha_id": 1087,
-      "file": "banner_jp_1087_3852e5fdc99f34b5.png"
-    },
-    {
-      "name": "Legend Capsules",
-      "gacha_id": 1088,
-      "file": "banner_jp_1088_393feda4d3cc1339.png"
+      "name": "Colossus Busters",
+      "gacha_id": 772,
+      "file": "banner_jp_772_c02acdfac57bae70.png"
     }
   ],
   "errors": [],
