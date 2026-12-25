@@ -1,5 +1,7 @@
 """Regression fixtures for source-backed forms, JP additions and attack timing."""
+from contextlib import redirect_stdout
 import copy
+import io
 import json
 import tempfile
 import unittest
@@ -17,7 +19,7 @@ class VersionUpdateTests(unittest.TestCase):
             row = ['0'] * 49
             row[26], row[38] = '60', '2000000'
             (root / 'unitbuy.csv').write_text(','.join(row) + '\n')
-            (root / 'Unit_Explanation1_ja.csv').write_text('基本,desc\n進化,desc\n真,desc\n究極,desc\n')
+            (root / 'Unit_Explanation1_ja.csv').write_text('基本,desc\n進化,desc\n真,desc\n究極,desc\n', encoding='utf-8')
             original = ['0\tUR\tLocal base\tLocal evolved / Local true\tCurated unlock']
             actual = supplement_ultra_form_names(original, root, root)
             fields = actual[0].split('\t')
@@ -64,7 +66,8 @@ class VersionUpdateTests(unittest.TestCase):
             current.write_text('0,1,2\n')
             current_names.write_text('Curated base\n')
             with patch.object(combos, 'buscar_rutas_maestras', return_value=(str(source), str(names))), \
-                 patch.object(combos, 'PATH_COMBOS', str(current)), patch.object(combos, 'PATH_NAMES', str(current_names)):
+                 patch.object(combos, 'PATH_COMBOS', str(current)), patch.object(combos, 'PATH_NAMES', str(current_names)), \
+                 redirect_stdout(io.StringIO()):
                 combos.sincronizar_todo()
                 self.assertEqual(current_names.read_text().splitlines(), ['Curated base', 'First new', 'Second new'])
                 before = current.read_bytes(), current_names.read_bytes()
@@ -79,8 +82,9 @@ class VersionUpdateTests(unittest.TestCase):
             source.write_text('0,1\n1,2\n'); names.write_text('Old\n')
             current.write_text('0,1\n'); current_names.write_text('Curated\n')
             with patch.object(combos, 'buscar_rutas_maestras', return_value=(str(source), str(names))), \
-                 patch.object(combos, 'PATH_COMBOS', str(current)), patch.object(combos, 'PATH_NAMES', str(current_names)):
-                with self.assertRaises(ValueError):
+                 patch.object(combos, 'PATH_COMBOS', str(current)), patch.object(combos, 'PATH_NAMES', str(current_names)), \
+                 redirect_stdout(io.StringIO()):
+                with self.assertRaisesRegex(ValueError, 'Missing source name for combo row 1'):
                     combos.sincronizar_todo()
             self.assertEqual(current.read_text(), '0,1\n')
             self.assertEqual(current_names.read_text(), 'Curated\n')
@@ -90,8 +94,8 @@ class VersionUpdateTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp); en = root / 'en'; jp = root / 'jp'
             en.mkdir(); (jp / 'resLocal').mkdir(parents=True)
-            (en / 'StageName_RND_en.csv').write_text('English||＠\n')
-            (jp / 'resLocal/StageName_RND_ja.csv').write_text('日本語,補完,＠\n新章,第二,＠\n')
+            (en / 'StageName_RND_en.csv').write_text('English||＠\n', encoding='utf-8')
+            (jp / 'resLocal/StageName_RND_ja.csv').write_text('日本語,補完,＠\n新章,第二,＠\n', encoding='utf-8')
             with patch.object(stages, 'RES_LOCAL', str(en)), patch.object(stages, 'JP_DIR', str(jp)):
                 self.assertEqual(stages.load_stage_names_file('StageName_RND_en.csv'),
                                  [['English', '補完'], ['新章', '第二']])

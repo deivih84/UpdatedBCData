@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class PcCatsTests(unittest.TestCase):
     def test_natsu_uses_published_level_30_totals_for_both_forms(self):
         for path in ('data/inputs/pc_cats.json', 'pc_cats.json', 'cats_data.json'):
-            catalog = json.loads((ROOT / path).read_text())['pc_catalog']
+            catalog = json.loads((ROOT / path).read_text(encoding='utf-8'))['pc_catalog']
             for form in catalog['100916']['forms']:
                 stats = {m['field']: m for m in form['measurements']}
                 for field, value in (('health', 30000), ('damage', 35700)):
@@ -58,8 +58,8 @@ class PcCatsTests(unittest.TestCase):
             convert_form(100911, 'f', source, png)
 
     def test_public_catalog_archives_and_manifest_agree_for_every_form(self):
-        catalog = json.loads((ROOT / 'pc_cats.json').read_text())['pc_catalog']
-        manifest = json.loads((ROOT / 'cats_pc/manifest.json').read_text())
+        catalog = json.loads((ROOT / 'pc_cats.json').read_text(encoding='utf-8'))['pc_catalog']
+        manifest = json.loads((ROOT / 'cats_pc/manifest.json').read_text(encoding='utf-8'))
         self.assertEqual(17, len(catalog))
         self.assertEqual(35, sum(len(u['forms']) for u in catalog.values()))
         self.assertEqual(set(catalog), set(manifest['archives']))
@@ -79,7 +79,7 @@ class PcCatsTests(unittest.TestCase):
         # Explicitly retain source omissions instead of borrowing another form.
         self.assertTrue(any('100911/f' in w for w in manifest['warnings']))
         self.assertIsNone(catalog['100914']['forms'][0]['backswing'])
-        mobile = json.loads((ROOT / 'cats_data.json').read_text())
+        mobile = json.loads((ROOT / 'cats_data.json').read_text(encoding='utf-8'))
         self.assertEqual(catalog, mobile['pc_catalog'])
 
 

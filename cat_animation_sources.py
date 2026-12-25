@@ -99,9 +99,14 @@ def find_aapt(explicit: Optional[Path] = None) -> Path:
                 Path(value).glob("build-tools/*/aapt.exe")
             )
             candidates.extend(Path(value).glob("build-tools/*/aapt"))
-    # Standard per-user Android Studio SDK location on Linux/macOS.
-    candidates.extend((Path.home() / 'Android/Sdk/build-tools').glob('*/aapt'))
-    candidates.extend((Path.home() / 'Library/Android/sdk/build-tools').glob('*/aapt'))
+    # A runner with no user profile can still have an explicitly configured SDK.
+    try:
+        home = Path.home()
+    except RuntimeError:
+        home = None
+    if home is not None:
+        candidates.extend((home / 'Android/Sdk/build-tools').glob('*/aapt'))
+        candidates.extend((home / 'Library/Android/sdk/build-tools').glob('*/aapt'))
     native_aapt = shutil.which("aapt")
     if native_aapt:
         candidates.append(Path(native_aapt))
