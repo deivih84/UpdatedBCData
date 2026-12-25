@@ -1,52 +1,50 @@
 {
   "changes": [
     {
-      "name": "Night 1: Santa Claws at Work",
+      "name": "Cats Eye Caverns",
       "action": "updated",
       "event_ids": [
-        1325
+        5011
       ]
     },
     {
-      "name": "Night 3: Christmas Eve Redelivery",
-      "action": "created",
+      "name": "Arena of Destiny",
+      "action": "updated",
       "event_ids": [
-        1364
+        11030,
+        11033
       ]
     },
     {
-      "name": "Wildcat Slots",
+      "name": "Arena of Honor",
       "action": "updated",
       "event_ids": [
-        18007
+        11039
       ]
     },
     {
-      "name": "Night 2: Christmas Eve Delivery",
+      "name": "Big Peng Z Strikes",
       "action": "updated",
       "event_ids": [
-        24058
+        24038
+      ]
+    },
+    {
+      "name": "Attack of the Omens",
+      "action": "updated",
+      "event_ids": [
+        24061
+      ]
+    },
+    {
+      "name": "Otherworld Colosseum",
+      "action": "updated",
+      "event_ids": [
+        36027
       ]
     }
   ],
-  "images": [
-    {
-      "name": "Night 1: Santa Claws at Work",
-      "file": "event_night_1_santa_claws_at_work_fe57c842f2b343f5.png"
-    },
-    {
-      "name": "Night 3: Christmas Eve Redelivery",
-      "file": "event_night_3_christmas_eve_redelivery_fe57c842f2b343f5.png"
-    },
-    {
-      "name": "Wildcat Slots",
-      "file": "event_wildcat_slots_d20602fa60b7644a.png"
-    },
-    {
-      "name": "Night 2: Christmas Eve Delivery",
-      "file": "event_night_2_christmas_eve_delivery_fe57c842f2b343f5.png"
-    }
-  ],
+  "images": [],
   "pending": [
     {
       "event_id": 7011,
@@ -81,6 +79,30 @@
       "reason": "unknown_identity"
     },
     {
+      "event_id": 9819,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9820,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9821,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9822,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9823,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9824,
+      "reason": "unknown_identity"
+    },
+    {
       "event_id": 9825,
       "reason": "unknown_identity"
     },
@@ -98,6 +120,66 @@
     },
     {
       "event_id": 9829,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9830,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9831,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9832,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9833,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9834,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9835,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9836,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9837,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9838,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9839,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9840,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9841,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9842,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9843,
+      "reason": "unknown_identity"
+    },
+    {
+      "event_id": 9844,
       "reason": "unknown_identity"
     },
     {
@@ -145,6 +227,55 @@
       "reason": "image_not_found"
     },
     {
+      "name": "XP Stage",
+      "event_ids": [
+        1028
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Monthly Event All-Stars Special Celebration!",
+      "event_ids": [
+        1033
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Monthly Event All-Stars Ultra Celebration!",
+      "event_ids": [
+        1034
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Monthly Event All-Stars Miracle Celebration!",
+      "event_ids": [
+        1035
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "XP Megablitz!",
+      "event_ids": [
+        1059
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Monthly Event All-Stars Wonderful Celebration!",
+      "event_ids": [
+        1070
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Event All-Stars Excellent Celebration!",
+      "event_ids": [
+        1079
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Clionel Ascendant",
       "event_ids": [
         1095
@@ -155,6 +286,48 @@
       "name": "River Styx",
       "event_ids": [
         1117
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Queen's Coronation",
+      "event_ids": [
+        1119
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "XP Colosseum",
+      "event_ids": [
+        1124
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Cats in the Snow",
+      "event_ids": [
+        1125
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Dead on Debut",
+      "event_ids": [
+        1128
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Event All-Stars Grand Jubilee!",
+      "event_ids": [
+        1146
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Merciless XP!",
+      "event_ids": [
+        1155
       ],
       "reason": "image_not_found"
     },
@@ -198,6 +371,20 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Queen's Condemnation",
+      "event_ids": [
+        1201
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Dead by Encore",
+      "event_ids": [
+        1205
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "King Wahwah's Return",
       "event_ids": [
         1207
@@ -212,9 +399,30 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Blue Impact",
+      "event_ids": [
+        1215
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Courts of Torment",
       "event_ids": [
         1217
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Papuu's Paradise",
+      "event_ids": [
+        1219
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Old Queen",
+      "event_ids": [
+        1220
       ],
       "reason": "image_not_found"
     },
@@ -247,6 +455,13 @@
       "reason": "image_not_found"
     },
     {
+      "name": "The Queen & The Dead",
+      "event_ids": [
+        1252
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "The King & The Maiden",
       "event_ids": [
         1253
@@ -261,9 +476,30 @@
       "reason": "image_not_found"
     },
     {
+      "name": "The Dead & The Bloated",
+      "event_ids": [
+        1305
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Queen & The Maiden",
+      "event_ids": [
+        1306
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "The King & The Angel",
       "event_ids": [
         1307
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "XP Bonanza!",
+      "event_ids": [
+        1319
       ],
       "reason": "image_not_found"
     },
@@ -304,6 +540,27 @@
       "reason": "image_not_found"
     },
     {
+      "name": "The Queen and the Saint",
+      "event_ids": [
+        1379
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Papuu's Paradox",
+      "event_ids": [
+        1381
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Eldest Queen",
+      "event_ids": [
+        1383
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Z-Onel Resurrected!",
       "event_ids": [
         1393
@@ -318,9 +575,23 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Ep. 6: An Encroaching Darkness",
+      "event_ids": [
+        1415
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Birthday Present!",
       "event_ids": [
         1417
+      ],
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Azure Annihilation",
+      "event_ids": [
+        1433
       ],
       "reason": "image_not_found"
     },
@@ -346,6 +617,10 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Cats Eye Caverns",
+      "reason": "image_not_found"
+    },
+    {
       "name": "Shooting Range",
       "event_ids": [
         5014
@@ -364,11 +639,30 @@
       "reason": "image_not_found"
     },
     {
+      "name": "Arena of Honor",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Legend Quest",
+      "reason": "image_not_found"
+    },
+    {
       "name": "Wildcat Slots",
       "reason": "image_not_found"
     },
     {
+      "name": "Monthly Event All-Stars Grateful Gathering",
+      "event_ids": [
+        24049
+      ],
+      "reason": "image_not_found"
+    },
+    {
       "name": "Night 2: Christmas Eve Delivery",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Attack of the Omens",
       "reason": "image_not_found"
     },
     {
@@ -379,11 +673,18 @@
       "reason": "image_not_found"
     },
     {
-      "name": "Cats Eye Cave",
+      "name": "Underground Labyrinth: The Grand Deep",
+      "event_ids": [
+        33000
+      ],
       "reason": "image_not_found"
     },
     {
-      "name": "Cats Eye Caverns",
+      "name": "Otherworld Colosseum",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Cats Eye Cave",
       "reason": "image_not_found"
     },
     {
@@ -396,58 +697,91 @@
     "Treasure Festival (Future): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "EoC/ItF/CotC Half Energy Cost: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Treasure Festival (Cosmos): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "XP Stage: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Monthly Event All-Stars Special Celebration!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Monthly Event All-Stars Ultra Celebration!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Monthly Event All-Stars Miracle Celebration!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "XP Megablitz!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Monthly Event All-Stars Wonderful Celebration!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Event All-Stars Excellent Celebration!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Clionel Ascendant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "River Styx: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Queen's Coronation: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "XP Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Cats in the Snow: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Dead on Debut: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Event All-Stars Grand Jubilee!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Merciless XP!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "King Wahwah's Revenge: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cybear's Vengeance: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Deeply Dreaming: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Event All-Stars Super Present DX: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Clionel Dominant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "River Acheron: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Queen's Condemnation: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Dead by Encore: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "King Wahwah's Return: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "A Deeper Dream: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Blue Impact: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Courts of Torment: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Papuu's Paradise: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Old Queen: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Wanwan's Glory: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Z-Onel Rises!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "First Errand: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "The Angel & The Demon: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Queen & The Dead: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "The King & The Maiden: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Courts of Agony: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Dead & The Bloated: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Queen & The Maiden: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "The King & The Angel: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "XP Bonanza!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "NEO Wanwan's Glory: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 3: Christmas Eve Redelivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "NEO First Errand: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "The Mask and the Baby: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "The Prince and the Revenant: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Queen and the Saint: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Papuu's Paradox: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Eldest Queen: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Z-Onel Resurrected!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Ep. 1: Heroes of Justice!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Ep. 6: An Encroaching Darkness: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Birthday Present!: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Azure Annihilation: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Easy): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Normal): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Hard): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Cats Eye Caverns: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Shooting Range: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Grand XP Harvest (Vet.): wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Arena of Destiny: section_has_no_verified_poster",
+    "Arena of Honor: section_has_no_verified_poster",
+    "Legend Quest: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Wildcat Slots: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Monthly Event All-Stars Grateful Gathering: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Attack of the Omens: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Ep. 2: The Face of Evil: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Underground Labyrinth: The Grand Deep: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Otherworld Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Cats Eye Cave: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Cats Eye Caverns: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Festival Cats: Lunar New Year's: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "remote_name_index_older_than_saved: 14.7.0"
+    "name_index_unavailable; saved index retained"
   ],
   "sources": {
     "schedule": {
       "url": "PONOS EN sale.tsv",
-      "sha256": "7544848a8468abed5b60b28815ab8d225b3c45f7a414652c18964f59c1ee36f7"
+      "sha256": "fdf0e526eaf0cd336115c491c9d523e387fff6d7ae3b54221852f539cc67d65a"
     },
     "names": {
       "version": "15.7.0",
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 6,
+  "calendarEvents": 17,
   "missingImages": [
     "Cats Eye Cave",
     "Cats Eye Caverns",
