@@ -432,7 +432,8 @@ FESTIVAL_RATE_SIGNATURES = {
     "Epicfest": (2600, 900, 30),
 }
 SPECIAL_FESTIVAL_TEXT = "special capsules featuring powerful limited units"
-AMBIGUOUS_CAPSULE_NAMES = {"limited capsules"}
+SHARED_CAPSULE_HEADLINES = {"13.5 year celebration: ultra selection!"}
+AMBIGUOUS_CAPSULE_NAMES = {"limited capsules"} | SHARED_CAPSULE_HEADLINES
 HIDDEN_EN_CAPSULE_NAMES = {"cats eye capsules", "cat's eye capsules", "catseye capsules", "special capsules", "catfruit capsules"}
 
 
@@ -469,7 +470,8 @@ def _resolve_gacha_name(entry, by_id, alias_db, *, region="en"):
             canonical = "Cats Eye Capsules"
         elif "catfruit" in full_lower:
             canonical = "Catfruit Capsules"
-    if canonical is None and full_lower in AMBIGUOUS_CAPSULE_NAMES:
+    if canonical is None and (full_lower in AMBIGUOUS_CAPSULE_NAMES
+                              or entry.get("tsv_name", "").lower() in SHARED_CAPSULE_HEADLINES):
         return None
 
     if canonical is None:

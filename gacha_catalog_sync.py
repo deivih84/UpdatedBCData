@@ -13,6 +13,7 @@ import unicodedata
 
 import requests
 
+from fetch_bc_schedule import SHARED_CAPSULE_HEADLINES
 from gacha_sources import POOL_FIELDS, RATE_FIELDS
 
 
@@ -101,7 +102,11 @@ def plan_catalog(catalog, cache, state, events, game, series_names, metadata, *,
         configured = series_names.get(str(option.get("seriesID")))
         if configured:
             candidates.add(configured)
-        for name in (() if region == "jp" else (ev.get("tsv_full", ""), ev.get("tsv_name", ""))):
+        headline = ev.get("tsv_name", "")
+        promotion = ()
+        if region == "en" and headline.lower() not in SHARED_CAPSULE_HEADLINES:
+            promotion = (ev.get("tsv_full", ""), headline)
+        for name in promotion:
             for candidate in aliases.get(label_key(name), set()):
                 candidates.add(family_of(candidate))
         meta = metadata.get(gid, {})
@@ -115,7 +120,7 @@ def plan_catalog(catalog, cache, state, events, game, series_names, metadata, *,
                                       "candidates": sorted(candidates)})
             continue
         family = candidates.pop()
-        groups.setdefault(family, []).append((ev, pool, option, meta))
+        groups.setdefault(family, []).append((ev, pool, option, meta, promotion))
     for family, rows in groups.items():
         # Prefer the most recently started active pool; otherwise the nearest future one.
         active = [row for row in rows if row[0]["start_date"] <= today.isoformat()]
@@ -124,7 +129,7 @@ def plan_catalog(catalog, cache, state, events, game, series_names, metadata, *,
         # The active canonical entry owns shared aliases regardless of input order.
         rows = sorted(rows, key=lambda row: (fingerprint(row[0], row[1]) != primary_hash,
                                             row[0]["start_date"], row[0]["gacha_id"]))
-        for ev, pool, option, meta in rows:
+        for ev, pool, option, meta, promotion in rows:
             gid = ev["gacha_id"]
             content_hash = fingerprint(ev, pool)
             name = family if content_hash == primary_hash else f"{family} ({region.upper()} #{gid})"
@@ -141,7 +146,7 @@ def plan_catalog(catalog, cache, state, events, game, series_names, metadata, *,
                 b[field] = list(pool[field])
             for field in RATE_FIELDS:
                 b[field] = ev[field]
-            for alias in ((meta.get("name"),) if region == "jp" else (ev.get("tsv_full"), ev.get("tsv_name"), meta.get("name"))):
+            for alias in (*promotion, meta.get("name")):
                 if not alias:
                     continue
                 owners = aliases.get(label_key(alias), set())

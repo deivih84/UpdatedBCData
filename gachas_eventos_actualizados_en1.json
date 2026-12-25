@@ -11,8 +11,8 @@
       ]
     },
     {
-      "id": "13_5_year_celebration_limited_capsules_until_1_22_2026-12-18",
-      "nombre": "13.5-Year Celebration Limited Capsules until 1/22!",
+      "id": "nyanko_rangers_event_capsules_2026-12-18",
+      "nombre": "Nyanko Rangers Event Capsules",
       "fecha_inicio": "2026-12-18",
       "fecha_fin": "2027-01-22",
       "caracteristicas": []
@@ -46,6 +46,26 @@
       "nombre": "Ultra 4 Selection",
       "fecha_inicio": "2026-12-25",
       "fecha_fin": "2026-12-31",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "miracle_4_selection_gacha_2027-01-08",
+      "nombre": "Miracle 4 Selection Gacha",
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-11",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "excellent_selection_gacha_2027-01-11",
+      "nombre": "Excellent Selection Gacha",
+      "fecha_inicio": "2027-01-11",
+      "fecha_fin": "2027-01-15",
       "caracteristicas": []
     },
     {
@@ -119,5 +139,5 @@
       "fecha_fin": "2026-12-28"
     }
   ],
-  "ultima_actualizacion": "2026-12-22T14:17:21Z"
+  "ultima_actualizacion": "2026-12-25T14:21:39Z"
 }

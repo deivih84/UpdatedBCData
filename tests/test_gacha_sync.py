@@ -74,6 +74,25 @@ class CatalogPlanningTests(unittest.TestCase):
         self.assertEqual(cache, {"100": "Epicfest"})
         self.assertEqual(report["pending"][0]["reason"], "identity_conflict")
 
+    def test_shared_anniversary_headline_does_not_identify_or_add_aliases(self):
+        headline = "13.5 Year Celebration: Ultra Selection!"
+        full = headline + " ★ Tap banner for info!"
+        ultra = banner("Ultra 4 Selection Gacha")
+        ultra["aliases"].append(full)
+        excellent = banner("Excellent Selection Gacha")
+        first = event(text=full)
+        second = event(101, text=full)
+        first["tsv_name"] = second["tsv_name"] = headline
+        data = game()
+        data["options"] = {}
+        catalog, cache, _, report = sync.plan_catalog(
+            {"gachas": [ultra, excellent]}, {"100": ultra["nombre"], "101": excellent["nombre"]},
+            {}, [first, second], data, {}, {}, today=date(2026, 10, 6))
+        self.assertEqual(report["pending"], [])
+        self.assertEqual(cache["101"], excellent["nombre"])
+        self.assertEqual(catalog["gachas"][1]["aliases"], [excellent["nombre"]])
+        self.assertNotIn(headline, catalog["gachas"][0]["aliases"])
+
     def test_recorded_id_does_not_hide_a_new_conflicting_exact_alias(self):
         initial = self.plan()
         initial[0]["gachas"].append(banner("Epicfest"))

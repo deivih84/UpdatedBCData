@@ -2389,9 +2389,12 @@
     {
       "nombre": "Miracle 4 Selection Gacha",
       "aliases": [
-        "Miracle 4 Selection Gacha"
+        "Miracle 4 Selection Gacha",
+        "13.5 Year Celebration: Miracle Selection! ★ Tap banner for info!",
+        "13.5 Year Celebration: Miracle Selection!",
+        "Miracle 4 Selection"
       ],
-      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/banner_gatcha_miracle4_selection.png",
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/banner_en_1092_5acaecbe0cc25cf3.png",
       "rareChance": 6970,
       "supaChance": 2500,
       "uberChance": 500,
@@ -2446,24 +2449,25 @@
         30
       ],
       "ubers": [
-        71,
-        534,
-        655,
-        660
+        137,
+        158,
+        811,
+        715
       ],
       "legends": [
-        448,
         463,
-        481,
-        493
+        450,
+        449,
+        455
       ]
     },
     {
       "nombre": "Excellent Selection Gacha",
       "aliases": [
-        "Excellent Selection Gacha"
+        "Excellent Selection Gacha",
+        "Excellent 4 Selection"
       ],
-      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/banner_gatcha_excellent4_selection.png",
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/banner_en_1093_f655300c2110336f.png",
       "rareChance": 6970,
       "supaChance": 2500,
       "uberChance": 500,
@@ -2518,15 +2522,15 @@
         30
       ],
       "ubers": [
-        44,
-        134,
-        305,
-        357
+        106,
+        431,
+        850,
+        496
       ],
       "legends": [
-        450,
-        455,
-        461
+        478,
+        448,
+        493
       ]
     },
     {
@@ -5851,9 +5855,7 @@
     {
       "nombre": "Ultra 4 Selection",
       "aliases": [
-        "Ultra 4 Selection",
-        "13.5 Year Celebration: Ultra Selection! ★ Tap banner for info!",
-        "13.5 Year Celebration: Ultra Selection!"
+        "Ultra 4 Selection"
       ],
       "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/banner_en_1091_6c289b70918bd8d3.png",
       "rares": [
@@ -5921,6 +5923,29 @@
       "supaChance": 2500,
       "uberChance": 500,
       "legendChance": 30
+    },
+    {
+      "nombre": "Nyanko Rangers Event Capsules",
+      "aliases": [
+        "Nyanko Rangers Event Capsules",
+        "13.5-Year Celebration Limited Capsules until 1/22!"
+      ],
+      "gacha_type": 4,
+      "gacha_id": 49,
+      "imagen_url": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/banner_event_en_49_e81ad6c7b0173704.png",
+      "gatos_ids": [
+        213,
+        726,
+        831
+      ],
+      "rareChance": 0,
+      "supaChance": 0,
+      "uberChance": 0,
+      "legendChance": 0,
+      "rares": [],
+      "super_rares": [],
+      "ubers": [],
+      "legends": []
     }
   ]
 }

@@ -131,6 +131,13 @@ Cat (867) e Inky Cat (868) se verifican en `GatyaDataSetE1.csv`. En
 inglés de E52](https://battlecats.miraheze.org/wiki/File:Gatya_e_bnr52_en.png)
 es específico de estas cápsulas.
 
+En EN 16.0.0, E49 identifica Nyanko Rangers Event Capsules. El calendario de
+PONOS las anuncia como «13.5-Year Celebration Limited Capsules until 1/22!».
+`GatyaDataSetE1.csv` registra los gatos 213, 726 y 831.
+`GatyaData_Option_SetE.tsv` registra el ticket 248 (Justice Hearts). El
+[cartel inglés de E49](https://battlecats.miraheze.org/wiki/File:Gatya_e_bnr49_en.png)
+confirma el nombre y el ticket.
+
 Un error de descarga de pools o de validación detiene la publicación del catálogo.
 Un error de imagen queda pendiente y permite aplicar los pools validados.
 La publicación usa reemplazos atómicos y rollback si falla una escritura.

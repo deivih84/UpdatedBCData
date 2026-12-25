@@ -226,6 +226,15 @@ class EventCapsuleResolutionTests(unittest.TestCase):
         self.assertIsNone(schedule._resolve_gacha_name(entry, {}, {"limited capsules": "Summer Break Cats Paradise"}))
         self.assertIsNone(schedule._resolve_gacha_name(entry, {}, {"special limited capsules": "Wrong Event"}))
 
+    def test_anniversary_headline_uses_pool_id_instead_of_shared_text(self):
+        headline = "13.5 Year Celebration: Ultra Selection!"
+        full = headline + " ★ Tap banner for info!"
+        entry = {"gacha_id": 1093, "tsv_name": headline, "tsv_full": full}
+        aliases = {full.lower(): "Ultra 4 Selection Gacha"}
+        self.assertIsNone(schedule._resolve_gacha_name(entry, {}, aliases))
+        self.assertEqual(schedule._resolve_gacha_name(entry, {1093: "Excellent Selection Gacha"}, aliases),
+                         "Excellent Selection Gacha")
+
     def test_normal_item_capsules_do_not_use_rare_ids_or_summer_alias(self):
         for gid, full, expected in [(65, "★ Limited Capsules ★ Pick up extra Catseyes in this special Capsule set!", "Cats Eye Capsules"),
                                     (3, "Limited Capsules ★ Collect Catfruit by drawing from this set!", "Catfruit Capsules")]:
