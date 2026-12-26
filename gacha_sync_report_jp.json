@@ -3,25 +3,7 @@
     "schedule": "PONOS JP gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
-  "changes": [
-    {
-      "name": "Superfest",
-      "gacha_id": 1095,
-      "created": false,
-      "units": {
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33
-          ],
-          "removed": []
-        }
-      },
-      "rates": {}
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "gacha_id": 23,
@@ -30,198 +12,198 @@
     {
       "gacha_id": 33,
       "reason": "starter_pool_not_available_online"
+    },
+    {
+      "name": "Dragon Emperors (JP #1059)",
+      "gacha_id": 1059,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Elemental Pixies",
+      "gacha_id": 1004,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Wargods Vajiras",
+      "gacha_id": 1043,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Iron Legion",
+      "gacha_id": 979,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Girls & Monsters",
+      "gacha_id": 1015,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Ultra Souls",
+      "gacha_id": 1083,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Xmas Gals",
+      "gacha_id": 940,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Air Busters",
+      "gacha_id": 452,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Dynamites",
+      "gacha_id": 1067,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Dark Heroes",
+      "gacha_id": 947,
+      "reason": "image_not_found"
     }
   ],
   "images": [
     {
       "name": "Shoumetsu Toshi Collab Gacha",
       "gacha_id": 23,
-      "file": "banner_jp_23_62d10c91e28ea33e.png"
+      "file": "banner_jp_23_12ec6aacb62d1c05.png"
     },
     {
       "name": "Dragon Emperors",
       "gacha_id": 33,
-      "file": "banner_jp_33_b988100308f82a7b.png"
-    },
-    {
-      "name": "Dragon Emperors (JP #1059)",
-      "gacha_id": 1059,
-      "file": "banner_jp_1059_0f339a803daead2a.png"
+      "file": "banner_jp_33_54eb3268af033765.png"
     },
     {
       "name": "Platinum Capsules (JP #1071)",
       "gacha_id": 1071,
-      "file": "banner_jp_1071_e683f73bf2b01a88.png"
+      "file": "banner_jp_1071_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1008)",
       "gacha_id": 1008,
-      "file": "banner_jp_1008_e683f73bf2b01a88.png"
+      "file": "banner_jp_1008_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1024)",
       "gacha_id": 1024,
-      "file": "banner_jp_1024_e683f73bf2b01a88.png"
+      "file": "banner_jp_1024_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1036)",
       "gacha_id": 1036,
-      "file": "banner_jp_1036_e683f73bf2b01a88.png"
+      "file": "banner_jp_1036_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1047)",
       "gacha_id": 1047,
-      "file": "banner_jp_1047_e683f73bf2b01a88.png"
+      "file": "banner_jp_1047_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1057)",
       "gacha_id": 1057,
-      "file": "banner_jp_1057_e683f73bf2b01a88.png"
+      "file": "banner_jp_1057_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1063)",
       "gacha_id": 1063,
-      "file": "banner_jp_1063_e683f73bf2b01a88.png"
+      "file": "banner_jp_1063_3852e5fdc99f34b5.png"
     },
     {
       "name": "Legend Capsules (JP #1072)",
       "gacha_id": 1072,
-      "file": "banner_jp_1072_56852a33c791480e.png"
+      "file": "banner_jp_1072_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1009)",
       "gacha_id": 1009,
-      "file": "banner_jp_1009_56852a33c791480e.png"
+      "file": "banner_jp_1009_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1025)",
       "gacha_id": 1025,
-      "file": "banner_jp_1025_56852a33c791480e.png"
+      "file": "banner_jp_1025_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1035)",
       "gacha_id": 1035,
-      "file": "banner_jp_1035_56852a33c791480e.png"
+      "file": "banner_jp_1035_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1048)",
       "gacha_id": 1048,
-      "file": "banner_jp_1048_56852a33c791480e.png"
+      "file": "banner_jp_1048_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1058)",
       "gacha_id": 1058,
-      "file": "banner_jp_1058_56852a33c791480e.png"
+      "file": "banner_jp_1058_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1064)",
       "gacha_id": 1064,
-      "file": "banner_jp_1064_56852a33c791480e.png"
-    },
-    {
-      "name": "Elemental Pixies",
-      "gacha_id": 1004,
-      "file": "banner_jp_1004_4840e29e606a353d.png"
-    },
-    {
-      "name": "Wargods Vajiras",
-      "gacha_id": 1043,
-      "file": "banner_jp_1043_dcc4878d115bfeb0.png"
-    },
-    {
-      "name": "Iron Legion",
-      "gacha_id": 979,
-      "file": "banner_jp_979_42c1c12873088b2a.png"
-    },
-    {
-      "name": "Girls & Monsters",
-      "gacha_id": 1015,
-      "file": "banner_jp_1015_d36c58b50a924085.png"
+      "file": "banner_jp_1064_393feda4d3cc1339.png"
     },
     {
       "name": "RoyalFest",
       "gacha_id": 861,
-      "file": "banner_jp_861_6015cc8b2ff49d3a.png"
+      "file": "banner_jp_861_672efdcd43439bab.png"
     },
     {
       "name": "Platinum Capsules",
       "gacha_id": 1087,
-      "file": "banner_jp_1087_e683f73bf2b01a88.png"
+      "file": "banner_jp_1087_3852e5fdc99f34b5.png"
     },
     {
       "name": "Legend Capsules",
       "gacha_id": 1088,
-      "file": "banner_jp_1088_56852a33c791480e.png"
-    },
-    {
-      "name": "Ultra Souls",
-      "gacha_id": 1083,
-      "file": "banner_jp_1083_1b5dc5cdd719b9c5.png"
-    },
-    {
-      "name": "Xmas Gals",
-      "gacha_id": 940,
-      "file": "banner_jp_940_b42e0716320c05e7.png"
+      "file": "banner_jp_1088_393feda4d3cc1339.png"
     },
     {
       "name": "Platinum Capsules (JP #1097)",
       "gacha_id": 1097,
-      "file": "banner_jp_1097_e683f73bf2b01a88.png"
+      "file": "banner_jp_1097_3852e5fdc99f34b5.png"
     },
     {
       "name": "Legend Capsules (JP #1096)",
       "gacha_id": 1096,
-      "file": "banner_jp_1096_56852a33c791480e.png"
+      "file": "banner_jp_1096_393feda4d3cc1339.png"
     },
     {
       "name": "Red Busters",
       "gacha_id": 696,
-      "file": "banner_jp_696_5e90ae553dd5c936.png"
+      "file": "banner_jp_696_900676c005ed56b4.png"
     },
     {
       "name": "Dynastyfest",
       "gacha_id": 1078,
-      "file": "banner_jp_1078_2a8401bda67a4481.png"
-    },
-    {
-      "name": "Air Busters",
-      "gacha_id": 452,
-      "file": "banner_jp_452_e715857511ef6b71.png"
-    },
-    {
-      "name": "The Dynamites",
-      "gacha_id": 1067,
-      "file": "banner_jp_1067_afe58829daff3a78.png"
+      "file": "banner_jp_1078_90c413b421ce1d67.png"
     },
     {
       "name": "Metal Busters",
       "gacha_id": 906,
-      "file": "banner_jp_906_aeab7001a8f06e89.png"
-    },
-    {
-      "name": "Dark Heroes",
-      "gacha_id": 947,
-      "file": "banner_jp_947_51859f3ace0c3850.png"
+      "file": "banner_jp_906_1069b66116c52eec.png"
     },
     {
       "name": "Superfest",
       "gacha_id": 1095,
-      "file": "banner_jp_1095_325b1e8840bc976f.png"
+      "file": "banner_jp_1095_a49c51b9b117f44b.png"
     },
     {
       "name": "Wave Busters",
       "gacha_id": 523,
-      "file": "banner_jp_523_24988cf6a64c4cba.png"
+      "file": "banner_jp_523_de69c044cfa62a27.png"
     },
     {
       "name": "Colossus Busters",
       "gacha_id": 772,
-      "file": "banner_jp_772_4bae609f726c558b.png"
+      "file": "banner_jp_772_c02acdfac57bae70.png"
     },
     {
       "name": "Welcome to 2027",
       "gacha_id": 1098,
-      "file": "banner_jp_1098_5af7e18da39d9961.png"
+      "file": "banner_jp_1098_452c75bf54d5da5b.png"
     }
   ],
   "errors": [],

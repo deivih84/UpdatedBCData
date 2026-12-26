@@ -82,6 +82,34 @@
   ],
   "pending": [
     {
+      "name": "Cats in the Snow",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Night 1: Santa Claws at Work",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Night 3: Christmas Eve Redelivery",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Night 2: Christmas Eve Delivery",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Attack of the Omens",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Grand Deep",
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Otherworld Colosseum",
+      "reason": "image_not_found"
+    },
+    {
       "name": "Cats Eye Cave",
       "reason": "image_not_found"
     },
@@ -91,6 +119,15 @@
     }
   ],
   "warnings": [
+    "Cats in the Snow: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Night 3: Christmas Eve Redelivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Attack of the Omens: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "The Grand Deep: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Otherworld Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Cats Eye Cave: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
+    "Festival Cats: Lunar New Year's: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "remote_name_index_older_than_saved: 14.7.0"
   ],
   "sources": {
