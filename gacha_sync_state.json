@@ -156,15 +156,15 @@
         "seriesID": 21,
         "imgID": 970
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-07-24",
       "end_date": "2030-01-01",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/1/1d/Gatya_bnr174.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr174.png",
-        "sha256": "c2963afc863c70db41ee922dfc44581240cf8f5d0007c12f7db868fefcc490fc",
-        "file": "banner_en_1063_c2963afc863c70db.png"
+        "sha256": "9059beea07dbf42954ec54e8cb3df9b6e82f5331103cd68d4e095051992c0bce",
+        "file": "banner_en_1063_9059beea07dbf429.png"
       }
     },
     "1071": {
@@ -323,15 +323,15 @@
         "seriesID": 21,
         "imgID": 970
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-10-16",
       "end_date": "2030-01-01",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/1/1d/Gatya_bnr174.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr174.png",
-        "sha256": "c2963afc863c70db41ee922dfc44581240cf8f5d0007c12f7db868fefcc490fc",
-        "file": "banner_en_1071_c2963afc863c70db.png"
+        "sha256": "9059beea07dbf42954ec54e8cb3df9b6e82f5331103cd68d4e095051992c0bce",
+        "file": "banner_en_1071_9059beea07dbf429.png"
       }
     },
     "1064": {
@@ -503,15 +503,15 @@
         "seriesID": 46,
         "imgID": 971
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-07-24",
       "end_date": "2030-01-01",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/f/f9/Gatya_bnr640.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr640.png",
-        "sha256": "81322acf784f5ebd72cfe8e85893d7a47a9518f7107dfc8e07d48e8032beadda",
-        "file": "banner_en_1064_81322acf784f5ebd.png"
+        "sha256": "56852a33c791480e7e3d9a1b066d78269825cea4e21bb6d173d6e968acc9df1b",
+        "file": "banner_en_1064_56852a33c791480e.png"
       }
     },
     "1072": {
@@ -684,15 +684,15 @@
         "seriesID": 46,
         "imgID": 971
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-10-16",
       "end_date": "2030-01-01",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/f/f9/Gatya_bnr640.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr640.png",
-        "sha256": "81322acf784f5ebd72cfe8e85893d7a47a9518f7107dfc8e07d48e8032beadda",
-        "file": "banner_en_1072_81322acf784f5ebd.png"
+        "sha256": "56852a33c791480e7e3d9a1b066d78269825cea4e21bb6d173d6e968acc9df1b",
+        "file": "banner_en_1072_56852a33c791480e.png"
       }
     },
     "942": {
@@ -1289,15 +1289,15 @@
         "seriesID": 2,
         "imgID": 943
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-22",
       "end_date": "2027-01-25",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/6/68/Gatya_bnr943_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr943_en.png",
-        "sha256": "a5e75da0564a99059cf687f626afcc14afab0f1f2bc8616c7ef75ac1e2fee184",
-        "file": "banner_en_1043_a5e75da0564a9905.png"
+        "sha256": "08db9641309e9821203c774eed0d06d80631e802c58a0a89127d0d1b49261da1",
+        "file": "banner_en_1043_08db9641309e9821.png"
       }
     },
     "1078": {
@@ -1418,15 +1418,15 @@
         "seriesID": 47,
         "imgID": 973
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-25",
       "end_date": "2027-01-29",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/3/30/Gatya_bnr582.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr582.png",
-        "sha256": "f9e9462a10441de0d39adbc06b1a69fdcfbb21ed723c672b03eb60dc722100aa",
-        "file": "banner_en_1078_f9e9462a10441de0.png"
+        "sha256": "2a8401bda67a44810b101caac34291e2a586f56fe126e9bbeb9dc14a89cf0f48",
+        "file": "banner_en_1078_2a8401bda67a4481.png"
       }
     },
     "946": {
@@ -1620,15 +1620,15 @@
         "seriesID": 18,
         "imgID": 948
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-11",
       "end_date": "2027-01-15",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/b/b9/Gatya_bnr948_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr948_en.png",
-        "sha256": "00042afff40031664495f8d911f10afd57b02558a31a26d549edb6b0e0a9f055",
-        "file": "banner_en_991_00042afff4003166.png"
+        "sha256": "8e8a32d3223f1e596f16e45752de605953e5155e5db38997f59804f8c282f05e",
+        "file": "banner_en_991_8e8a32d3223f1e59.png"
       }
     },
     "1059": {
@@ -1722,15 +1722,15 @@
         "seriesID": 4,
         "imgID": 945
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-08",
       "end_date": "2027-01-11",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/0/0d/Gatya_bnr945_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr945_en.png",
-        "sha256": "8f3a719d1a1632a0248b5cbdcdb7165c472e95eea07374a5337eba61c2258edb",
-        "file": "banner_en_1059_8f3a719d1a1632a0.png"
+        "sha256": "b7edacbb5b12bce4edda6a4702fc5e3e6780fe7979b6d38c65148b9545c75d7e",
+        "file": "banner_en_1059_b7edacbb5b12bce4.png"
       }
     },
     "979": {
@@ -1822,15 +1822,15 @@
         "seriesID": 24,
         "imgID": 949
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-20",
       "end_date": "2027-01-22",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/4/49/Gatya_bnr949_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr949_en.png",
-        "sha256": "37f544f2805e00d693a67b7bc80e7f306cff967da40e3eeefb9fae93595ca560",
-        "file": "banner_en_979_37f544f2805e00d6.png"
+        "sha256": "291baef9723541c2663f85b6776182516432043bce45576ca081a9dfd922b706",
+        "file": "banner_en_979_291baef9723541c2.png"
       }
     },
     "986": {
@@ -1923,15 +1923,15 @@
         "seriesID": 0,
         "imgID": 986
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-18",
       "end_date": "2027-01-20",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/3/39/Gatya_bnr962_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr962_en.png",
-        "sha256": "2c9a19ffd2036a395b561cc1028b073aa2e637d0fc2668495f3b4d866f1b737b",
-        "file": "banner_en_986_2c9a19ffd2036a39.png"
+        "sha256": "702b05e6925d9bd7a36488887ca33a93b971fb610bb1cf500ebc80b0d450194d",
+        "file": "banner_en_986_702b05e6925d9bd7.png"
       }
     },
     "1021": {
@@ -2025,15 +2025,15 @@
         "seriesID": 3,
         "imgID": 944
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-22",
       "end_date": "2027-01-25",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/8/8b/Gatya_bnr944_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr944_en.png",
-        "sha256": "100bc7eba35da861450febc0eb6fc251eb3134c91c5f9f6cdde3b1a5fb21ef3e",
-        "file": "banner_en_1021_100bc7eba35da861.png"
+        "sha256": "406024c9b4bf8f1bd032f55883a475329547b73c2349d62154ee1a5ab545be39",
+        "file": "banner_en_1021_406024c9b4bf8f1b.png"
       }
     },
     "947": {
@@ -2126,15 +2126,15 @@
         "seriesID": 7,
         "imgID": 947
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-25",
       "end_date": "2027-01-29",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/6/66/Gatya_bnr947_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr947_en.png",
-        "sha256": "7df0d67e0c3fd5c8804da0268fa584ed69484d666a64bd7f31f61b83df89d79d",
-        "file": "banner_en_947_7df0d67e0c3fd5c8.png"
+        "sha256": "2d2977c78978a95be3011c85dab86549afe8994891d84a93d165e660f163d0fe",
+        "file": "banner_en_947_2d2977c78978a95b.png"
       }
     },
     "1004": {
@@ -2225,15 +2225,15 @@
         "seriesID": 33,
         "imgID": 951
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-22",
       "end_date": "2027-01-25",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/4/4a/Gatya_bnr951_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr951_en.png",
-        "sha256": "d345e8d665fd1794ab641a60cf1152d6591903a1a1d06a311ae092f2d56abf29",
-        "file": "banner_en_1004_d345e8d665fd1794.png"
+        "sha256": "19669a4fb45a1ac40299700be28b05df10fdb67085902b604a5480e2a0e55b62",
+        "file": "banner_en_1004_19669a4fb45a1ac4.png"
       }
     },
     "1070": {
@@ -2513,15 +2513,15 @@
         "seriesID": 28,
         "imgID": 950
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-25",
       "end_date": "2027-01-29",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/7/7e/Gatya_bnr950_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr950_en.png",
-        "sha256": "18794e7b6f994d37fe721dad9521c26eb4c06280dd649420321d61f53f246920",
-        "file": "banner_en_1015_18794e7b6f994d37.png"
+        "sha256": "7af94a1b89f10e1e087c80c80a2983689ace899a113262d1c609bcd778664cb6",
+        "file": "banner_en_1015_7af94a1b89f10e1e.png"
       }
     },
     "1069": {
@@ -2894,15 +2894,15 @@
         "seriesID": 1,
         "imgID": 942
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-15",
       "end_date": "2027-01-18",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/4/4e/Gatya_bnr942_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr942_en.png",
-        "sha256": "57ebb70a63f618ad941eb61166b32ebb0cacbd4ba9a49a557e155b9dcfc95ff6",
-        "file": "banner_en_1067_57ebb70a63f618ad.png"
+        "sha256": "f595abb80a6ac49a871d98212e01e925959475e6b6a30366fd6670358d72e2e3",
+        "file": "banner_en_1067_f595abb80a6ac49a.png"
       }
     },
     "1079": {
@@ -3232,15 +3232,15 @@
         "seriesID": 21,
         "imgID": 970
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-11-27",
       "end_date": "2030-01-01",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/1/1d/Gatya_bnr174.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr174.png",
-        "sha256": "c2963afc863c70db41ee922dfc44581240cf8f5d0007c12f7db868fefcc490fc",
-        "file": "banner_en_1087_c2963afc863c70db.png"
+        "sha256": "9059beea07dbf42954ec54e8cb3df9b6e82f5331103cd68d4e095051992c0bce",
+        "file": "banner_en_1087_9059beea07dbf429.png"
       }
     },
     "1088": {
@@ -3414,15 +3414,15 @@
         "seriesID": 46,
         "imgID": 971
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-11-27",
       "end_date": "2030-01-01",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/f/f9/Gatya_bnr640.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr640.png",
-        "sha256": "81322acf784f5ebd72cfe8e85893d7a47a9518f7107dfc8e07d48e8032beadda",
-        "file": "banner_en_1088_81322acf784f5ebd.png"
+        "sha256": "56852a33c791480e7e3d9a1b066d78269825cea4e21bb6d173d6e968acc9df1b",
+        "file": "banner_en_1088_56852a33c791480e.png"
       }
     },
     "1084": {
@@ -3618,15 +3618,15 @@
         "seriesID": 6,
         "imgID": 946
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-04",
       "end_date": "2027-01-08",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/b/bb/Gatya_bnr946_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr946_en.png",
-        "sha256": "621d6780f5a1a002b1470ef34ca79e336d2cf7393b8f95e424a0b42dace345e2",
-        "file": "banner_en_1083_621d6780f5a1a002.png"
+        "sha256": "8de7cbbfbdca77594982537f28db52d2dea67bc0939bd1c92f74fbaea2b915a8",
+        "file": "banner_en_1083_8de7cbbfbdca7759.png"
       }
     },
     "1085": {
@@ -3817,15 +3817,15 @@
         "seriesID": 19,
         "imgID": 1033
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-01",
       "end_date": "2027-01-08",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/1/19/Gatya_bnr1033_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1033_en.png",
-        "sha256": "20e1f7a553d8295703f01512c882175f967e013bad29c5291f5e52138a412c38",
-        "file": "banner_en_1085_20e1f7a553d82957.png"
+        "sha256": "a399921e16ee0fa3b45a9493a040054a7c912bfa3d5bebdcce3850144e40a7a7",
+        "file": "banner_en_1085_a399921e16ee0fa3.png"
       }
     },
     "523": {
@@ -4080,15 +4080,15 @@
         "seriesID": 9,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-12-23",
       "end_date": "2026-12-28",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/b/b7/Gatya_bnr940_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr940_en.png",
-        "sha256": "f1f0078f51407bd13d40f0de289e152d4259e5646fc5a2b780ad87778a4a6a95",
-        "file": "banner_en_940_f1f0078f51407bd1.png"
+        "sha256": "77be6abd483e6b65f09e87cd80dc9441fb4557d6f22c866ae8d44cca6cea22da",
+        "file": "banner_en_940_77be6abd483e6b65.png"
       }
     },
     "452": {
@@ -4435,15 +4435,15 @@
         "seriesID": 66,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-12-28",
       "end_date": "2026-12-31",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a7/Gatya_bnr1091_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1091_en.png",
-        "sha256": "0aeaacf941f95f30f1baacaf2fe43f74e62f16929ca2ebec3a10ace8e3994bb3",
-        "file": "banner_en_1091_0aeaacf941f95f30.png"
+        "sha256": "6c289b70918bd8d33815e7eb484f3721aa13d02e70c90645a70892503fea67b5",
+        "file": "banner_en_1091_6c289b70918bd8d3.png"
       }
     },
     "1092": {
@@ -4523,15 +4523,15 @@
         "seriesID": 67,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-08",
       "end_date": "2027-01-11",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/3/37/Gatya_bnr1092_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1092_en.png",
-        "sha256": "5acaecbe0cc25cf3db7c746caef5599bef2f3e29cf01151be55790a34db07cfc",
-        "file": "banner_en_1092_5acaecbe0cc25cf3.png"
+        "sha256": "6eaed1dfdd31b95de150891f85ac412da8e6d249174421ea33b11170a22444d4",
+        "file": "banner_en_1092_6eaed1dfdd31b95d.png"
       }
     },
     "1093": {
@@ -4610,15 +4610,15 @@
         "seriesID": 68,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-11",
       "end_date": "2027-01-15",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/3/3a/Gatya_bnr1093_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1093_en.png",
-        "sha256": "f655300c2110336fe6e6b85f9f4f8c256c46fe78758e3e3b21714b8d6a6ce744",
-        "file": "banner_en_1093_f655300c2110336f.png"
+        "sha256": "b3b7d149f18a25f8ccb34a3992faf78b16b47a6db570ad31563326eeec76a114",
+        "file": "banner_en_1093_b3b7d149f18a25f8.png"
       }
     },
     "1086": {
@@ -4809,15 +4809,15 @@
         "seriesID": 27,
         "imgID": 1056
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-15",
       "end_date": "2027-01-22",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/7/7f/Gatya_bnr1056_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1056_en.png",
-        "sha256": "3abd53f7462828150240499dd50bd038eb5efd5e3c4871f157da2c7c2cf41b61",
-        "file": "banner_en_1086_3abd53f746282815.png"
+        "sha256": "510baa80ac5e94596af82df0260eb855f94f23053a12342098a3aacb7d6b0eec",
+        "file": "banner_en_1086_510baa80ac5e9459.png"
       }
     },
     "1089": {
@@ -4899,15 +4899,15 @@
         "seriesID": 35,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2026-12-28",
       "end_date": "2026-12-31",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/e/ec/Gatya_bnr1089_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1089_en.png",
-        "sha256": "e34e62baa83e9ffb13c251c24cebc17bb8d94b528ca19fe3564a77ea2f0b1509",
-        "file": "banner_en_1089_e34e62baa83e9ffb.png"
+        "sha256": "f84e95a6e01848d7b6647a97f77a68d82a5d4ef44006b3a7951021d2a66e0687",
+        "file": "banner_en_1089_f84e95a6e01848d7.png"
       }
     },
     "1090": {
@@ -4989,15 +4989,15 @@
         "seriesID": 39,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-11",
       "end_date": "2027-01-15",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/7/7a/Gatya_bnr1090_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr1090_en.png",
-        "sha256": "3e2b76928d958c9e6f15acd4a6ef07add69aca7300a81cd6758f3ad9598b4188",
-        "file": "banner_en_1090_3e2b76928d958c9e.png"
+        "sha256": "c2033d3f0da7d6b14d1d58040e07e5bd8de35139ee910a2cd4aabe5c696a1a87",
+        "file": "banner_en_1090_c2033d3f0da7d6b1.png"
       }
     },
     "939": {
@@ -5118,15 +5118,15 @@
         "seriesID": 59,
         "imgID": -1
       },
-      "source": "BCData EN 16.0.0",
-      "gameVersion": "16.0.0",
+      "source": "bc.godfat.org (validated against PONOS)",
+      "gameVersion": null,
       "start_date": "2027-01-15",
       "end_date": "2027-01-22",
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a0/Gatya_bnr939_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Gatya_bnr939_en.png",
-        "sha256": "7b13c675e3c32c2a154467a30238e6f4eb1283b81d91aacdcfe0b329c9b19bf1",
-        "file": "banner_en_939_7b13c675e3c32c2a.png"
+        "sha256": "c66cbe13c9f0c68d07d76596d0fa534f52b78d626ec89a8a05628c8074b4ac90",
+        "file": "banner_en_939_c66cbe13c9f0c68d.png"
       }
     },
     "861": {

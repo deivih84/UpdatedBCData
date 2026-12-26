@@ -1,1845 +1,227 @@
 {
   "sources": {
     "schedule": "PONOS JP gatya.tsv",
-    "pools": "BCData JP 16.1.0"
+    "pools": "bc.godfat.org (validated against PONOS)"
   },
   "changes": [
     {
-      "name": "Platinum Capsules (JP #1097)",
-      "gacha_id": 1097,
-      "created": true,
-      "units": {
-        "ubers": {
-          "added": [
-            34,
-            42,
-            43,
-            44,
-            57,
-            59,
-            71,
-            72,
-            73,
-            75,
-            76,
-            83,
-            84,
-            85,
-            86,
-            87,
-            105,
-            106,
-            107,
-            124,
-            125,
-            134,
-            135,
-            136,
-            137,
-            138,
-            143,
-            158,
-            159,
-            168,
-            169,
-            170,
-            171,
-            177,
-            194,
-            195,
-            196,
-            203,
-            212,
-            226,
-            240,
-            257,
-            258,
-            259,
-            261,
-            269,
-            271,
-            272,
-            283,
-            286,
-            304,
-            305,
-            306,
-            316,
-            318,
-            322,
-            333,
-            338,
-            351,
-            355,
-            359,
-            360,
-            361,
-            378,
-            380,
-            396,
-            397,
-            401,
-            417,
-            427,
-            431,
-            436,
-            439,
-            441,
-            496,
-            502,
-            505,
-            519,
-            525,
-            529,
-            533,
-            534,
-            543,
-            546,
-            559,
-            569,
-            585,
-            594,
-            609,
-            612,
-            617,
-            618,
-            619,
-            620,
-            625,
-            631,
-            632,
-            633,
-            634,
-            641,
-            642,
-            647,
-            649,
-            655,
-            657,
-            660,
-            668,
-            674,
-            686,
-            690,
-            692,
-            698,
-            705,
-            712,
-            715,
-            719,
-            723,
-            733,
-            754,
-            760,
-            763,
-            769,
-            774,
-            779,
-            781,
-            787,
-            799,
-            811,
-            817,
-            830,
-            837,
-            850,
-            859,
-            861,
-            869,
-            877,
-            888
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 0
-        },
-        "supaChance": {
-          "old": null,
-          "new": 0
-        },
-        "uberChance": {
-          "old": null,
-          "new": 10000
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Legend Capsules (JP #1096)",
-      "gacha_id": 1096,
-      "created": true,
-      "units": {
-        "ubers": {
-          "added": [
-            34,
-            42,
-            43,
-            44,
-            57,
-            59,
-            71,
-            72,
-            73,
-            75,
-            76,
-            83,
-            84,
-            85,
-            86,
-            87,
-            105,
-            106,
-            107,
-            124,
-            125,
-            134,
-            135,
-            136,
-            137,
-            138,
-            143,
-            158,
-            159,
-            168,
-            169,
-            170,
-            171,
-            177,
-            194,
-            195,
-            196,
-            203,
-            212,
-            226,
-            240,
-            257,
-            258,
-            259,
-            261,
-            269,
-            271,
-            272,
-            283,
-            286,
-            304,
-            305,
-            306,
-            316,
-            318,
-            322,
-            333,
-            338,
-            351,
-            355,
-            359,
-            360,
-            361,
-            378,
-            380,
-            396,
-            397,
-            401,
-            417,
-            427,
-            431,
-            436,
-            439,
-            441,
-            496,
-            502,
-            505,
-            519,
-            525,
-            529,
-            533,
-            534,
-            543,
-            546,
-            559,
-            569,
-            585,
-            594,
-            609,
-            612,
-            617,
-            618,
-            619,
-            620,
-            625,
-            631,
-            632,
-            633,
-            634,
-            641,
-            642,
-            647,
-            649,
-            655,
-            657,
-            660,
-            668,
-            674,
-            686,
-            690,
-            692,
-            698,
-            705,
-            712,
-            715,
-            719,
-            723,
-            733,
-            754,
-            760,
-            763,
-            769,
-            774,
-            779,
-            781,
-            787,
-            799,
-            811,
-            817,
-            830,
-            837,
-            850,
-            859,
-            861,
-            869,
-            877,
-            888
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            448,
-            449,
-            450,
-            451,
-            455,
-            461,
-            463,
-            478,
-            481,
-            493,
-            586,
-            731,
-            738
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 0
-        },
-        "supaChance": {
-          "old": null,
-          "new": 0
-        },
-        "uberChance": {
-          "old": null,
-          "new": 9500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 500
-        }
-      }
-    },
-    {
-      "name": "Epicfest",
-      "gacha_id": 1086,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            150,
-            151,
-            152,
-            153,
-            199,
-            307,
-            377,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            34,
-            42,
-            43,
-            44,
-            57,
-            59,
-            71,
-            72,
-            73,
-            75,
-            76,
-            83,
-            84,
-            85,
-            86,
-            87,
-            105,
-            106,
-            107,
-            124,
-            125,
-            134,
-            135,
-            136,
-            137,
-            138,
-            143,
-            158,
-            159,
-            168,
-            169,
-            170,
-            171,
-            177,
-            194,
-            195,
-            196,
-            203,
-            212,
-            226,
-            240,
-            257,
-            258,
-            259,
-            261,
-            271,
-            272,
-            304,
-            305,
-            306,
-            316,
-            322,
-            333,
-            338,
-            351,
-            355,
-            359,
-            360,
-            361,
-            378,
-            396,
-            401,
-            417,
-            427,
-            431,
-            436,
-            439,
-            441,
-            496,
-            502,
-            505,
-            519,
-            525,
-            533,
-            534,
-            543,
-            546,
-            569,
-            594,
-            609,
-            617,
-            618,
-            619,
-            620,
-            625,
-            631,
-            632,
-            633,
-            634,
-            642,
-            647,
-            649,
-            655,
-            657,
-            660,
-            668,
-            674,
-            692,
-            698,
-            705,
-            712,
-            715,
-            719,
-            723,
-            733,
-            754,
-            760,
-            763,
-            769,
-            774,
-            781,
-            787,
-            799,
-            811,
-            817,
-            830,
-            850,
-            859,
-            861,
-            869,
-            877
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            738
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6470
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2600
-        },
-        "uberChance": {
-          "old": null,
-          "new": 900
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
-    },
-    {
-      "name": "Red Busters",
-      "gacha_id": 696,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            42,
-            43,
-            76,
-            86,
-            87,
-            105,
-            124,
-            136,
-            212,
-            283,
-            305,
-            533,
-            620
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 7000
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Dynastyfest",
-      "gacha_id": 1078,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            150,
-            151,
-            152,
-            153,
-            199,
-            228,
-            276,
-            307,
-            314,
-            332,
-            377,
-            522,
-            565,
-            566,
-            589,
-            773
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            229,
-            230,
-            241,
-            242,
-            243,
-            274,
-            275,
-            302,
-            310,
-            330,
-            331,
-            354,
-            438,
-            494,
-            526,
-            563,
-            564,
-            570,
-            584,
-            587,
-            588,
-            595,
-            614,
-            644,
-            648,
-            661,
-            666,
-            683,
-            687,
-            693,
-            699,
-            711,
-            714,
-            736,
-            737,
-            756,
-            759,
-            772,
-            777,
-            786,
-            820,
-            862,
-            872
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            586
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6770
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 700
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
-    },
-    {
-      "name": "Air Busters",
-      "gacha_id": 452,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            59,
-            75,
-            83,
-            84,
-            106,
-            107,
-            135,
-            143,
-            196,
-            286
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 7000
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "The Dynamites",
-      "gacha_id": 1067,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            443,
-            444,
-            445,
-            446,
-            447,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            42,
-            43,
-            44,
-            57,
-            59,
-            143,
-            427,
-            519,
-            617,
-            668,
-            763,
-            869
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            455
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6970
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
-    },
-    {
-      "name": "Metal Busters",
-      "gacha_id": 906,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            228,
-            237,
-            238,
-            239,
-            276,
-            307,
-            314,
-            332,
-            377,
-            522,
-            589
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            57,
-            138,
-            170,
-            261,
-            316,
-            358,
-            397,
-            715
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 7000
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Dark Heroes",
-      "gacha_id": 947,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            443,
-            444,
-            445,
-            446,
-            447,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            194,
-            195,
-            196,
-            212,
-            226,
-            261,
-            431,
-            533,
-            634,
-            698,
-            774
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            481
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6970
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
-    },
-    {
       "name": "Superfest",
       "gacha_id": 1095,
-      "created": true,
+      "created": false,
       "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            35,
-            36,
-            39,
-            40,
-            61,
-            150,
-            151,
-            152,
-            153,
-            199,
-            307,
-            377,
-            520,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            34,
-            42,
-            43,
-            44,
-            57,
-            59,
-            71,
-            72,
-            73,
-            75,
-            76,
-            83,
-            84,
-            85,
-            86,
-            87,
-            105,
-            106,
-            107,
-            124,
-            125,
-            134,
-            135,
-            136,
-            137,
-            138,
-            143,
-            158,
-            159,
-            168,
-            169,
-            170,
-            171,
-            177,
-            194,
-            195,
-            196,
-            203,
-            212,
-            226,
-            240,
-            257,
-            258,
-            259,
-            261,
-            269,
-            271,
-            272,
-            304,
-            305,
-            306,
-            316,
-            318,
-            322,
-            333,
-            338,
-            351,
-            355,
-            359,
-            360,
-            361,
-            378,
-            380,
-            396,
-            401,
-            417,
-            427,
-            431,
-            435,
-            436,
-            439,
-            441,
-            484,
-            496,
-            502,
-            505,
-            519,
-            525,
-            529,
-            533,
-            534,
-            543,
-            546,
-            569,
-            585,
-            594,
-            609,
-            617,
-            618,
-            619,
-            620,
-            625,
-            631,
-            632,
-            633,
-            634,
-            641,
-            642,
-            647,
-            649,
-            655,
-            657,
-            660,
-            668,
-            674,
-            690,
-            692,
-            698,
-            705,
-            712,
-            715,
-            719,
-            723,
-            733,
-            754,
-            758,
-            760,
-            763,
-            769,
-            774,
-            779,
-            781,
-            787,
-            799,
-            810,
-            811,
-            817,
-            830,
-            837,
-            850,
-            859,
-            861,
-            869,
-            877,
-            886,
-            888
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            731,
-            738
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6470
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 1000
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
-    },
-    {
-      "name": "Wave Busters",
-      "gacha_id": 523,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
         "super_rares": {
           "added": [
             30,
             31,
             32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            43,
-            72,
-            194,
-            240,
-            258,
-            436,
-            519,
-            559
+            33
           ],
           "removed": []
         }
       },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 7000
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Colossus Busters",
-      "gacha_id": 772,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            129,
-            131,
-            144,
-            150,
-            151,
-            152,
-            153,
-            199,
-            200,
-            237,
-            238,
-            239,
-            307,
-            377,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            647,
-            649,
-            655,
-            660,
-            668,
-            674,
-            682,
-            686
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 7000
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Welcome to 2027",
-      "gacha_id": 1098,
-      "created": true,
-      "units": {
-        "rares": {
-          "added": [
-            37,
-            38,
-            41,
-            46,
-            47,
-            48,
-            49,
-            50,
-            51,
-            52,
-            55,
-            56,
-            58,
-            145,
-            146,
-            147,
-            148,
-            149,
-            197,
-            198,
-            308,
-            325,
-            376,
-            495,
-            523
-          ],
-          "removed": []
-        },
-        "super_rares": {
-          "added": [
-            30,
-            31,
-            32,
-            33,
-            35,
-            36,
-            39,
-            40,
-            61,
-            150,
-            151,
-            152,
-            153,
-            199,
-            307,
-            314,
-            377,
-            522
-          ],
-          "removed": []
-        },
-        "ubers": {
-          "added": [
-            159,
-            196,
-            401,
-            417,
-            439,
-            496,
-            625,
-            660,
-            725,
-            869,
-            877
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            449,
-            451,
-            455
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 6970
-        },
-        "supaChance": {
-          "old": null,
-          "new": 2500
-        },
-        "uberChance": {
-          "old": null,
-          "new": 500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 30
-        }
-      }
+      "rates": {}
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "gacha_id": 23,
+      "reason": "starter_pool_not_available_online"
+    },
+    {
+      "gacha_id": 33,
+      "reason": "starter_pool_not_available_online"
+    }
+  ],
   "images": [
     {
       "name": "Shoumetsu Toshi Collab Gacha",
       "gacha_id": 23,
-      "file": "banner_jp_23_17350ce1a13a918f.png"
+      "file": "banner_jp_23_62d10c91e28ea33e.png"
+    },
+    {
+      "name": "Dragon Emperors",
+      "gacha_id": 33,
+      "file": "banner_jp_33_b988100308f82a7b.png"
     },
     {
       "name": "Dragon Emperors (JP #1059)",
       "gacha_id": 1059,
-      "file": "banner_jp_1059_8c81718c96931b39.png"
+      "file": "banner_jp_1059_0f339a803daead2a.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1071)",
+      "gacha_id": 1071,
+      "file": "banner_jp_1071_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1008)",
+      "gacha_id": 1008,
+      "file": "banner_jp_1008_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1024)",
+      "gacha_id": 1024,
+      "file": "banner_jp_1024_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1036)",
+      "gacha_id": 1036,
+      "file": "banner_jp_1036_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1047)",
+      "gacha_id": 1047,
+      "file": "banner_jp_1047_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1057)",
+      "gacha_id": 1057,
+      "file": "banner_jp_1057_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Platinum Capsules (JP #1063)",
+      "gacha_id": 1063,
+      "file": "banner_jp_1063_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1072)",
+      "gacha_id": 1072,
+      "file": "banner_jp_1072_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1009)",
+      "gacha_id": 1009,
+      "file": "banner_jp_1009_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1025)",
+      "gacha_id": 1025,
+      "file": "banner_jp_1025_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1035)",
+      "gacha_id": 1035,
+      "file": "banner_jp_1035_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1048)",
+      "gacha_id": 1048,
+      "file": "banner_jp_1048_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1058)",
+      "gacha_id": 1058,
+      "file": "banner_jp_1058_56852a33c791480e.png"
+    },
+    {
+      "name": "Legend Capsules (JP #1064)",
+      "gacha_id": 1064,
+      "file": "banner_jp_1064_56852a33c791480e.png"
     },
     {
       "name": "Elemental Pixies",
       "gacha_id": 1004,
-      "file": "banner_jp_1004_d1d9f18e71055860.png"
+      "file": "banner_jp_1004_4840e29e606a353d.png"
     },
     {
-      "name": "Luga Families",
-      "gacha_id": 986,
-      "file": "banner_jp_986_72f6b1bfa6d9191f.png"
+      "name": "Wargods Vajiras",
+      "gacha_id": 1043,
+      "file": "banner_jp_1043_dcc4878d115bfeb0.png"
+    },
+    {
+      "name": "Iron Legion",
+      "gacha_id": 979,
+      "file": "banner_jp_979_42c1c12873088b2a.png"
+    },
+    {
+      "name": "Girls & Monsters",
+      "gacha_id": 1015,
+      "file": "banner_jp_1015_d36c58b50a924085.png"
     },
     {
       "name": "RoyalFest",
       "gacha_id": 861,
-      "file": "banner_jp_861_c0aef8fad597412f.png"
+      "file": "banner_jp_861_6015cc8b2ff49d3a.png"
+    },
+    {
+      "name": "Platinum Capsules",
+      "gacha_id": 1087,
+      "file": "banner_jp_1087_e683f73bf2b01a88.png"
+    },
+    {
+      "name": "Legend Capsules",
+      "gacha_id": 1088,
+      "file": "banner_jp_1088_56852a33c791480e.png"
+    },
+    {
+      "name": "Ultra Souls",
+      "gacha_id": 1083,
+      "file": "banner_jp_1083_1b5dc5cdd719b9c5.png"
+    },
+    {
+      "name": "Xmas Gals",
+      "gacha_id": 940,
+      "file": "banner_jp_940_b42e0716320c05e7.png"
     },
     {
       "name": "Platinum Capsules (JP #1097)",
       "gacha_id": 1097,
-      "file": "banner_jp_1097_65b03e8cd05f2cb3.png"
+      "file": "banner_jp_1097_e683f73bf2b01a88.png"
     },
     {
       "name": "Legend Capsules (JP #1096)",
       "gacha_id": 1096,
-      "file": "banner_jp_1096_81322acf784f5ebd.png"
-    },
-    {
-      "name": "Epicfest",
-      "gacha_id": 1086,
-      "file": "banner_jp_1086_ee9faeda94720d01.png"
+      "file": "banner_jp_1096_56852a33c791480e.png"
     },
     {
       "name": "Red Busters",
       "gacha_id": 696,
-      "file": "banner_jp_696_186234eceaec2ca8.png"
+      "file": "banner_jp_696_5e90ae553dd5c936.png"
     },
     {
       "name": "Dynastyfest",
       "gacha_id": 1078,
-      "file": "banner_jp_1078_f9e9462a10441de0.png"
+      "file": "banner_jp_1078_2a8401bda67a4481.png"
     },
     {
       "name": "Air Busters",
       "gacha_id": 452,
-      "file": "banner_jp_452_a5a7728d14a4bad0.png"
+      "file": "banner_jp_452_e715857511ef6b71.png"
     },
     {
       "name": "The Dynamites",
       "gacha_id": 1067,
-      "file": "banner_jp_1067_713a578d78db0f99.png"
+      "file": "banner_jp_1067_afe58829daff3a78.png"
     },
     {
       "name": "Metal Busters",
       "gacha_id": 906,
-      "file": "banner_jp_906_753db9255f6c5535.png"
+      "file": "banner_jp_906_aeab7001a8f06e89.png"
     },
     {
       "name": "Dark Heroes",
       "gacha_id": 947,
-      "file": "banner_jp_947_3a6baade46eda73f.png"
+      "file": "banner_jp_947_51859f3ace0c3850.png"
     },
     {
       "name": "Superfest",
       "gacha_id": 1095,
-      "file": "banner_jp_1095_186ad73987f75db6.png"
+      "file": "banner_jp_1095_325b1e8840bc976f.png"
     },
     {
       "name": "Wave Busters",
       "gacha_id": 523,
-      "file": "banner_jp_523_8706b725aea16701.png"
+      "file": "banner_jp_523_24988cf6a64c4cba.png"
     },
     {
       "name": "Colossus Busters",
       "gacha_id": 772,
-      "file": "banner_jp_772_c2cd0581c3478f55.png"
+      "file": "banner_jp_772_4bae609f726c558b.png"
     },
     {
       "name": "Welcome to 2027",
       "gacha_id": 1098,
-      "file": "banner_jp_1098_4f17da2ff9127a1b.png"
+      "file": "banner_jp_1098_5af7e18da39d9961.png"
     }
   ],
   "errors": [],

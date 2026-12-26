@@ -48,8 +48,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/8/87/Eve_l_162_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_162_en.png",
-        "sha256": "d2370972c1e9c9f408afd2945d700183d011e178d1c9d58c2ea254d7a069b0ac",
-        "file": "event_otherworld_colosseum_d2370972c1e9c9f4.png"
+        "sha256": "4c0fa34c5e220ba62bbac05bc4ecd4793346e4d433c73b034849df7e5db764a9",
+        "file": "event_otherworld_colosseum_4c0fa34c5e220ba6.png"
       }
     },
     "Big Peng Z Strikes": {
@@ -189,8 +189,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
-        "sha256": "77ebdf332f3690e963469751b080d688b36d2b63036879e526cee35d3183ec72",
-        "file": "event_night_1_santa_claws_at_work_77ebdf332f3690e9.png"
+        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
+        "file": "event_night_1_santa_claws_at_work_fe57c842f2b343f5.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
@@ -222,8 +222,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
-        "sha256": "77ebdf332f3690e963469751b080d688b36d2b63036879e526cee35d3183ec72",
-        "file": "event_night_2_christmas_eve_delivery_77ebdf332f3690e9.png"
+        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
+        "file": "event_night_2_christmas_eve_delivery_fe57c842f2b343f5.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
@@ -366,8 +366,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/0/00/Eve_l_045_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_045_en.png",
-        "sha256": "c42d46d54b52779a29adea6521907d93a18d5983e3011bee61211d3a9f8bc025",
-        "file": "event_cats_in_the_snow_c42d46d54b52779a.png"
+        "sha256": "1ee1debd78c142ee1d6fa9fd374004cd82ac69504a2e81b2d749f657994ae5fc",
+        "file": "event_cats_in_the_snow_1ee1debd78c142ee.png"
       },
       "description": "Brave the big chill and get ready for the limited event Cats in the Snow!"
     },
@@ -636,8 +636,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
-        "sha256": "77ebdf332f3690e963469751b080d688b36d2b63036879e526cee35d3183ec72",
-        "file": "event_night_3_christmas_eve_redelivery_77ebdf332f3690e9.png"
+        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
+        "file": "event_night_3_christmas_eve_redelivery_fe57c842f2b343f5.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
@@ -888,8 +888,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/5/51/Eve_l_136_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_136_en.png",
-        "sha256": "5f9371e16ba5eb5f29ca6b7ec860efd9b387f666f5fc17ac854e55d41dd03784",
-        "file": "event_attack_of_the_omens_5f9371e16ba5eb5f.png"
+        "sha256": "cac80adbcae694da8bb12f4e730a0f796db168a4731a5bfdd2753d34101bfa2f",
+        "file": "event_attack_of_the_omens_cac80adbcae694da.png"
       }
     },
     "Ep. 2: The Face of Evil": {
@@ -914,8 +914,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/c/ca/Eve_l_132_1_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_132_1_en.png",
-        "sha256": "d18f40fb1b006552f337ef982d711ed8d68c8b69b36114dda34327a8bb78f120",
-        "file": "event_the_grand_deep_d18f40fb1b006552.png"
+        "sha256": "a003e2b9215c51ccd5ddea3dd8f7a66dd4ab386927cb23a51b71bccad0bb8cfd",
+        "file": "event_the_grand_deep_a003e2b9215c51cc.png"
       }
     }
   }
