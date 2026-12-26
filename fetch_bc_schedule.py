@@ -582,6 +582,29 @@ def _build_entry(name, start, end, characteristics):
     }
 
 
+def _regular_periods(entries):
+    """Later rows with the same end date supersede earlier roll conditions."""
+    campaigns = {}
+    for entry in entries:
+        key = (entry["nombre"], entry["fecha_fin"])
+        starts = campaigns.setdefault(key, {})
+        starts.setdefault(entry["fecha_inicio"], set()).update(entry["caracteristicas"])
+
+    periods = []
+    for (name, end), starts in campaigns.items():
+        previous = None
+        for start, flags in sorted(starts.items()):
+            if previous is not None:
+                if previous["caracteristicas"] == sorted(flags):
+                    continue
+                # As elsewhere in the calendar, a daytime changeover is
+                # the end date of one period and the start of the next.
+                previous["fecha_fin"] = start
+            previous = _build_entry(name, start, end, sorted(flags))
+            periods.append(previous)
+    return periods
+
+
 def _renewable_capsule_family(name, region):
     # This is the catalogue's exact regional variant format, not fuzzy matching.
     variant = re.fullmatch(rf"(.+) \({region.upper()} #\d+\)", name)
@@ -691,30 +714,11 @@ def main(argv=None):
                                     or _renewable_capsule_family(canonical, region)) else gachas
             target.append(_build_entry(canonical, row["start_date"], row["end_date"], characteristics))
 
-    # 5. Sort + deduplicate regular banners
-    gachas.sort(key=lambda x: x["fecha_inicio"])
-
-    # Primary dedup: for the same (nombre, fecha_fin), keep only the entry with
-    # the earliest fecha_inicio. This collapses TSV sub-period rows (which all share
-    # the same end date) into a single canonical entry per banner campaign.
-    # Also merge characteristics from all sub-period rows.
-    best       = {}   # (nombre, fecha_fin) -> entry
-    best_chars = {}   # (nombre, fecha_fin) -> set of characteristic strings
-
-    for g in gachas:
-        key = (g["nombre"], g["fecha_fin"])
-        chars = set(g["caracteristicas"])
-        if key not in best or g["fecha_inicio"] < best[key]["fecha_inicio"]:
-            best[key] = g
-        best_chars.setdefault(key, set()).update(chars)
-
-    # Apply merged characteristics
-    for key, g in best.items():
-        g["caracteristicas"] = sorted(best_chars[key])
+    best = _regular_periods(gachas)
 
     # Secondary dedup: drop exact id duplicates
     seen_ids, unique = set(), []
-    for g in sorted(best.values(), key=lambda x: x["fecha_inicio"]):
+    for g in sorted(best, key=lambda x: x["fecha_inicio"]):
         if g["id"] not in seen_ids:
             seen_ids.add(g["id"])
             unique.append(g)

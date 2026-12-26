@@ -171,3 +171,7 @@ desde la pestaña Actions después de publicarlo. Ninguna tarea de ChatGPT es ne
 
 JP utiliza el mismo motor con `--region jp`, datos separados y carteles propios.
 Ver [gacha-sync-jp.md](gacha-sync-jp.md).
+
+Cuando varias filas de una campaña tienen la misma fecha final, el calendario
+separa los tramos si cambian las condiciones de la tirada. En un relevo diurno
+la fecha de fin del tramo anterior coincide con la de inicio del siguiente.

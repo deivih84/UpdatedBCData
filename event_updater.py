@@ -82,12 +82,23 @@ def merge_calendar(current, previous, catalog, pending, today):
     return result
 
 
+def poster_overrides(config, today):
+    """Keep campaign artwork from permanently overriding returning events."""
+    selected = dict(config.get('imageOverrides', {}))
+    for campaign in config.get('campaignPosters', []):
+        if date.fromisoformat(campaign['start']) <= today <= date.fromisoformat(campaign['end']):
+            for filename, names in campaign['posters'].items():
+                for name in names:
+                    selected.setdefault(name, filename)
+    return selected
+
+
 def run(args):
     import fetch_bc_events as events
     repo = args.repo.resolve()
     config = read_json(repo / 'event_sync_config.json')
     catalog = read_json(repo / 'all_events.json')
-    image_overrides = config.get('imageOverrides', {})
+    image_overrides = poster_overrides(config, args.today)
     state = read_json(repo / 'event_sync_state.json', {})
     previous_index = read_json(repo / 'event_name_index.json', {})
     source = EventWikiSource()

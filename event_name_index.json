@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "15.7.0",
+  "version": "16.0.0",
   "source": "BCData EN resources",
   "names": {
     "0": {
@@ -748,6 +748,11 @@
       "source": "DailyLoginEventText",
       "calendar": true
     },
+    "981": {
+      "name": "Login Stamp No. 1!",
+      "source": "DailyLoginEventText",
+      "calendar": true
+    },
     "982": {
       "name": "You got limited collab unit",
       "source": "DailyLoginEventText",
@@ -764,27 +769,27 @@
       "calendar": true
     },
     "995": {
-      "name": "Only 7 days until 2026!",
+      "name": "Only 7 days until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
     "996": {
-      "name": "Only 6 days until 2026!",
+      "name": "Only 6 days until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
     "997": {
-      "name": "Only 5 days until 2026!",
+      "name": "Only 5 days until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
     "998": {
-      "name": "Only 4 days until 2026!",
+      "name": "Only 4 days until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
     "999": {
-      "name": "Only 3 days until 2026!",
+      "name": "Only 3 days until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
@@ -834,7 +839,7 @@
       "calendar": false
     },
     "1009": {
-      "name": "Loving Labour",
+      "name": "Loving Labor",
       "source": "All_day_event",
       "calendar": true
     },
@@ -2909,9 +2914,9 @@
       "calendar": true
     },
     "1428": {
-      "name": "Defeat \"\" at a Level 1 Stories of Legend stage!",
-      "source": "Mission_Name",
-      "calendar": false
+      "name": "Battle for True Peace",
+      "source": "All_day_event",
+      "calendar": true
     },
     "1429": {
       "name": "Defeat \"\" at a Level 1 Stories of Legend stage!",
@@ -2919,19 +2924,19 @@
       "calendar": false
     },
     "1430": {
-      "name": "Defeat \"\" at a Level 1 Stories of Legend stage!",
-      "source": "Mission_Name",
-      "calendar": false
+      "name": "Ep. 4: Secret Training",
+      "source": "All_day_event",
+      "calendar": true
     },
     "1431": {
-      "name": "Defeat \"\" at a Level 1 Stories of Legend stage!",
-      "source": "Mission_Name",
-      "calendar": false
+      "name": "Ep. 5: The Archrivals' Return",
+      "source": "All_day_event",
+      "calendar": true
     },
     "1432": {
-      "name": "Defeat \"\" at a Level 1 Stories of Legend stage!",
-      "source": "Mission_Name",
-      "calendar": false
+      "name": "Finale: Evil's Last Stand",
+      "source": "All_day_event",
+      "calendar": true
     },
     "1433": {
       "name": "Azure Annihilation",
@@ -5623,6 +5628,11 @@
       "source": "All_day_event",
       "calendar": true
     },
+    "7011": {
+      "name": "Temptation's Tower",
+      "source": "All_day_event",
+      "calendar": true
+    },
     "8000": {
       "name": "Clear Cat Ticket reward stages times! (Check applicable stages in Mission details: of )",
       "source": "Mission_Name",
@@ -7299,7 +7309,7 @@
       "calendar": false
     },
     "9382": {
-      "name": "【River City Cat Clash】②: Clear River City Cat Clash collab stages. All collab stages count for this mission. ( of )",
+      "name": "【River City Cat Clash】③: Clear River City Cat Clash collab stages. All collab stages count for this mission. ( of )",
       "source": "Mission_Name",
       "calendar": false
     },
@@ -8454,7 +8464,7 @@
       "calendar": false
     },
     "9646": {
-      "name": "13th Anniv. Missions [Round 2]: Recruit Hat Cat! *Check in-game info for how to unlock this unit!",
+      "name": "13th Anniv. Missions [Round 2]: Recruit Fedora Cat! *Check in-game info for how to unlock this unit!",
       "source": "Mission_Name",
       "calendar": false
     },
@@ -8889,42 +8899,42 @@
       "calendar": false
     },
     "9756": {
-      "name": "SBC: Revival, Wk. 1 ①: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival, Wk. 1 ①: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9757": {
-      "name": "SBC: Revival, Wk. 1 ② : Clear stages Clears from any stage will count! (/)",
+      "name": "Revival, Wk. 1 ② : Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9758": {
-      "name": "SBC: Revival, Wk. 1 ③: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 1 ③: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9759": {
-      "name": "SBC: Revival, Wk. 1 ④: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 1 ④: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9760": {
-      "name": "SBC: Revival, Wk. 2 ①: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 2 ①: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9761": {
-      "name": "SBC: Revival, Wk. 2 ②: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 2 ②: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9762": {
-      "name": "SBC: Revival, Wk. 2 ③: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 2 ③: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9763": {
-      "name": "Summer Returns, Wk. 2 ④: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 2 ④: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
@@ -8939,22 +8949,22 @@
       "calendar": false
     },
     "9766": {
-      "name": "SBC: Revival, Wk. 3 ①: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 3 ①: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9767": {
-      "name": "SBC: Revival, Wk. 3 ②: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 3 ②: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9768": {
-      "name": "SBC: Revival, Wk. 3 ③: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 3 ③: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
     "9769": {
-      "name": "SBC: Revival, Wk. 3 ④: Clear stages Clears from any stage will count! (/)",
+      "name": "Revival Wk. 3 ④: Clear stages Clears from any stage will count! (/)",
       "source": "Mission_Name",
       "calendar": false
     },
@@ -9050,6 +9060,196 @@
     },
     "9788": {
       "name": "【River City Cat Clash】⑥: Clear \"River City Three-Leg Race\" times using only 2 Special Cats.",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9792": {
+      "name": "Friend Invite Mission: Clear stages Clears from any stage will count! (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9802": {
+      "name": "Friend Invite Mission: Clear stages Clears from any stage will count! (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9812": {
+      "name": "13.5 Secret Missions: Clear 13.5 Priority Missions ① through ③!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9813": {
+      "name": "13.5 Secret Mission: Recruit 5 Nyanko Rangers! * Excludes Rangers collected from Temptation's Tower.",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9814": {
+      "name": "13.5 Priority Mission ①: Unlock Scarf Cat! * Check in-game notices for unlock hints!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9815": {
+      "name": "13.5 Priority Mission ①: Clear \"Urgent Deployment!\" times! * Appears in cleared \"Ep. 1: Heroes of Justice!\" stages!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9816": {
+      "name": "13.5 Priority Mission ②: Unlock Fedora Cat! * Check in-game notices for unlock hints!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9817": {
+      "name": "13.5 Priority Mission ②: Clear \"Ep. 2: The Face of Evil\" times!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9818": {
+      "name": "13.5 Priority Mission ③: Clear \"Ep. 3: Lady of Darkness\" times!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9819": {
+      "name": "13.5 Priority Mission ④: Clear \"Ep. 4: Secret Training\" times!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9820": {
+      "name": "13.5 Priority Mission ⑤: Unlock Goggles Cat! * Check in-game notices for unlock hints!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9821": {
+      "name": "13.5 Priority Mission ⑤: Clear \"Ep. 5: The Archrivals' Return\" times!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9822": {
+      "name": "13.5 Priority Mission ⑥: Unlock Ribbon Cat * Check in-game notices for unlock hints!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9823": {
+      "name": "13.5 Priority Mission ⑥: Clear \"Ep. 6: An Encroaching Darkness\" times!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9824": {
+      "name": "13.5 Priority Mission ⑥: Clear \"Finale: Evil's Last Stand\" times!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9825": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9826": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9827": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9828": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9829": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9830": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9831": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9832": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9833": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9834": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9835": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9836": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9837": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9838": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9839": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9840": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9841": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9842": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9843": {
+      "name": "13.5 Fundraising Mission: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9844": {
+      "name": "13.5 Final Fundraising: Clear Rangers stages in the \"Ep. 1\" through \"Finale\" event maps (/)",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9845": {
+      "name": "13.5 Priority Mission ①: Clear \"Temptation's Tower\" times! * Unlocks after clearing Stage 1 of \"Ep. 1: Heroes of Justice!\"",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9846": {
+      "name": "13.5 Secret Mission: Clear all missions from 13.5 Priority Missions ① through ③!",
+      "source": "Mission_Name",
+      "calendar": false
+    },
+    "9847": {
+      "name": "13.5 Secret Mission: Clear all missions from 13.5 Priority Missions ① through ⑥!",
       "source": "Mission_Name",
       "calendar": false
     },
@@ -9244,7 +9444,7 @@
       "calendar": true
     },
     "11039": {
-      "name": "Arena of Honor (Lucky Thirteen)",
+      "name": "Arena of Honor (Officially Teenage!)",
       "source": "All_day_event",
       "calendar": true
     },
@@ -10305,8 +10505,8 @@
     },
     "24080": {
       "name": "Ep. 3: Lady of Darkness",
-      "source": "Map_Name",
-      "calendar": false
+      "source": "All_day_event",
+      "calendar": true
     },
     "24081": {
       "name": "Billionaire's Bidding",
@@ -11028,13 +11228,18 @@
       "source": "Map_Name",
       "calendar": false
     },
+    "34037": {
+      "name": "Boogie Boroughs",
+      "source": "Map_Name",
+      "calendar": false
+    },
     "35000": {
-      "name": "Only 2 days until 2026!",
+      "name": "Only 2 days until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
     "35001": {
-      "name": "Only 1 day until 2026!",
+      "name": "Only 1 day until 2027!",
       "source": "DailyLoginEventText",
       "calendar": true
     },
@@ -11413,6 +11618,11 @@
       "source": "All_day_event",
       "calendar": true
     },
+    "36029": {
+      "name": "Otherworld Colosseum",
+      "source": "All_day_event",
+      "calendar": true
+    },
     "37000": {
       "name": "Catclaw Championships Rank 1",
       "source": "Map_Name",
@@ -11482,6 +11692,16 @@
       "name": "Koneko Takes the Stage",
       "source": "All_day_event",
       "calendar": true
+    },
+    "50000": {
+      "name": "Friend Invite Mission: Clear stages Clears from any stage will count! (/)",
+      "source": "Mission_designation",
+      "calendar": false
+    },
+    "50001": {
+      "name": "Friend Invite Mission: Clear stages Clears from any stage will count! (/)",
+      "source": "Mission_designation",
+      "calendar": false
     }
   }
 }

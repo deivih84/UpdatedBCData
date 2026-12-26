@@ -8,7 +8,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-from event_updater import run, merge_calendar
+from event_updater import run, merge_calendar, poster_overrides
 from event_sources import load_event_index
 
 
@@ -18,6 +18,14 @@ def occurrence(name, start='2026-10-05', end='2026-10-29'):
 
 
 class CalendarMergeTests(unittest.TestCase):
+    def test_campaign_artwork_expires_and_respects_curated_posters(self):
+        config = {'imageOverrides': {'Seal': 'seal.png'}, 'campaignPosters': [{
+            'start': '2026-12-18', 'end': '2027-01-22',
+            'posters': {'anniversary.png': ['Seal', 'Slots']}}]}
+        self.assertEqual(poster_overrides(config, date(2026, 12, 18)),
+                         {'Seal': 'seal.png', 'Slots': 'anniversary.png'})
+        self.assertEqual(poster_overrides(config, date(2027, 1, 23)), {'Seal': 'seal.png'})
+
     def test_new_numbered_campaign_supersedes_only_stale_overlapping_calendar(self):
         current = [occurrence('120M Download Celebration!')]
         old = [occurrence('111M Download Celebration!'), occurrence('Heavenly Tower')]

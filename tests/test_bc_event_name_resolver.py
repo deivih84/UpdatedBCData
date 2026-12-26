@@ -43,7 +43,10 @@ class BCEventNameResolverTests(unittest.TestCase):
                 encoding="utf-8",
             )
 
+            (data / "Mission_designation.csv").write_text("9641,50001\n", encoding="utf-8")
             resolver = BCEventNameResolver(root)
+            self.assertEqual(resolver.best_name(50001), resolver.best_name(9641))
+            self.assertFalse(resolver.is_calendar_hit(resolver.best_hit(50001)))
 
             self.assertEqual(resolver.best_name(1417), "Birthday Present!")
             self.assertEqual(resolver.best_name(9641), "13th Anniv. Special Mission 1: Complete all missions up to [Round 3]!")

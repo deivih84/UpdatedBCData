@@ -22,6 +22,21 @@ def festival_entry(gacha_id, text, super_chance, uber_chance, legend_chance=30):
 
 
 class GachaEntryParsingTests(unittest.TestCase):
+    def test_guarantee_starts_only_in_the_later_period(self):
+        def row(day, flags):
+            return schedule._build_entry("New Year", f"2027-01-{day:02}", "2027-01-15", flags)
+
+        early = row(8, ["L"])
+        late = row(11, ["G", "L"])
+        periods = schedule._regular_periods([late, row(9, ["L"]), early, late])
+        self.assertEqual(periods, [dict(early, fecha_fin="2027-01-11"), late])
+
+    def test_lucky_ticket_can_end_before_campaign(self):
+        first = schedule._build_entry("NEO", "2027-01-08", "2027-01-15", ["L"])
+        last = schedule._build_entry("NEO", "2027-01-11", "2027-01-15", [])
+        self.assertEqual(schedule._regular_periods([first, last]),
+                         [dict(first, fecha_fin="2027-01-11"), last])
+
     def test_pac_man_item_guarantee_does_not_advertise_guaranteed_uber(self):
         cols = ["20261126", "1100", "20261212", "0", "150700", "999999", "0", "0",
                 "4", "1", "52", "0", "0", "0", "1300", "0", "5000", "0",

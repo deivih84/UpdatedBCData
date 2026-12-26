@@ -4,15 +4,18 @@
       "id": "xmas_gals_2026-12-14",
       "nombre": "Xmas Gals",
       "fecha_inicio": "2026-12-14",
-      "fecha_fin": "2026-12-28",
+      "fecha_fin": "2026-12-25",
       "caracteristicas": [
-        "G",
-        "Guaranteed",
-        "L",
-        "Lucky Ticket",
         "P",
         "Platinum Shard"
       ]
+    },
+    {
+      "id": "epicfest_2026-12-19",
+      "nombre": "Epicfest",
+      "fecha_inicio": "2026-12-19",
+      "fecha_fin": "2026-12-25",
+      "caracteristicas": []
     },
     {
       "id": "luga_families_2026-12-23",
@@ -25,6 +28,18 @@
       ]
     },
     {
+      "id": "xmas_gals_2026-12-25",
+      "nombre": "Xmas Gals",
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2026-12-28",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
       "id": "iron_legion_2026-12-25",
       "nombre": "Iron Legion",
       "fecha_inicio": "2026-12-25",
@@ -32,6 +47,16 @@
       "caracteristicas": [
         "G",
         "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "dynastyfest_2026-12-28",
+      "nombre": "Dynastyfest",
+      "fecha_inicio": "2026-12-28",
+      "fecha_fin": "2026-12-31",
+      "caracteristicas": [
         "L",
         "Lucky Ticket"
       ]
@@ -61,6 +86,40 @@
       ]
     },
     {
+      "id": "air_busters_2026-12-30",
+      "nombre": "Air Busters",
+      "fecha_inicio": "2026-12-30",
+      "fecha_fin": "2026-12-31",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "S",
+        "Step-Up"
+      ]
+    },
+    {
+      "id": "the_dynamites_2026-12-30",
+      "nombre": "The Dynamites",
+      "fecha_inicio": "2026-12-30",
+      "fecha_fin": "2026-12-31",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket",
+        "P",
+        "Platinum Shard"
+      ]
+    },
+    {
+      "id": "superfest_2027-01-01",
+      "nombre": "Superfest",
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-11",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
       "id": "metal_busters_2027-01-01",
       "nombre": "Metal Busters",
       "fecha_inicio": "2027-01-01",
@@ -73,8 +132,8 @@
       ]
     },
     {
-      "id": "justice_strikes_back_dark_heroes_2027-01-01",
-      "nombre": "Justice Strikes Back! Dark Heroes",
+      "id": "dark_heroes_2027-01-01",
+      "nombre": "Dark Heroes",
       "fecha_inicio": "2027-01-01",
       "fecha_fin": "2027-01-03",
       "caracteristicas": [
@@ -133,6 +192,16 @@
       ]
     },
     {
+      "id": "welcome_to_2027_2027-01-08",
+      "nombre": "Welcome to 2027",
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-11",
+      "caracteristicas": [
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
       "id": "royalfest_2027-01-08",
       "nombre": "RoyalFest",
       "fecha_inicio": "2027-01-08",
@@ -143,8 +212,32 @@
       ]
     },
     {
+      "id": "welcome_to_2027_2027-01-11",
+      "nombre": "Welcome to 2027",
+      "fecha_inicio": "2027-01-11",
+      "fecha_fin": "2027-01-15",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
       "id": "dragon_emperors_jp_1059_2027-01-11",
       "nombre": "Dragon Emperors (JP #1059)",
+      "fecha_inicio": "2027-01-11",
+      "fecha_fin": "2027-01-13",
+      "caracteristicas": [
+        "G",
+        "Guaranteed",
+        "L",
+        "Lucky Ticket"
+      ]
+    },
+    {
+      "id": "the_dynamites_2027-01-11",
+      "nombre": "The Dynamites",
       "fecha_inicio": "2027-01-11",
       "fecha_fin": "2027-01-13",
       "caracteristicas": [
@@ -179,9 +272,23 @@
       ]
     },
     {
+      "id": "platinum_capsules_jp_1097_2027-01-01",
+      "nombre": "Platinum Capsules (JP #1097)",
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2029-12-31",
+      "caracteristicas": []
+    },
+    {
       "id": "platinum_capsules_2026-11-08",
       "nombre": "Platinum Capsules",
       "fecha_inicio": "2026-11-08",
+      "fecha_fin": "2026-12-31",
+      "caracteristicas": []
+    },
+    {
+      "id": "legend_capsules_jp_1096_2027-01-01",
+      "nombre": "Legend Capsules (JP #1096)",
+      "fecha_inicio": "2027-01-01",
       "fecha_fin": "2029-12-31",
       "caracteristicas": []
     },
@@ -189,7 +296,7 @@
       "id": "legend_capsules_2026-11-08",
       "nombre": "Legend Capsules",
       "fecha_inicio": "2026-11-08",
-      "fecha_fin": "2029-12-31",
+      "fecha_fin": "2026-12-31",
       "caracteristicas": []
     }
   ],
@@ -366,5 +473,5 @@
       "fecha_fin": "2026-05-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-24T06:19:48Z"
+  "ultima_actualizacion": "2026-12-25T19:39:47Z"
 }

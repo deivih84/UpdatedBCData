@@ -95,6 +95,7 @@ class BCEventNameResolver:
             self._load_all_day_events()
             self._load_pipe_csv("Map_Name.csv", source="Map_Name", priority=30)
             self._load_pipe_csv("Mission_Name.csv", source="Mission_Name", priority=60)
+            self._load_mission_designations()
             self._load_daily_login_texts()
             self._load_gamatoto_events()
 
@@ -148,6 +149,21 @@ class BCEventNameResolver:
             except ValueError:
                 continue
             self._add_hit(event_id, name.split("|", 1)[0], source, priority)
+
+    def _load_mission_designations(self):
+        # sale.tsv also schedules mission designations, not just playable maps.
+        for line in _iter_text_lines(self.data_dir / "Mission_designation.csv"):
+            fields = line.split(",")
+            if len(fields) != 2:
+                continue
+            try:
+                mission_id, designation_id = map(int, fields)
+            except ValueError:
+                continue
+            for hit in self.hits(mission_id):
+                if hit.source == "Mission_Name":
+                    self._add_hit(designation_id, hit.name, "Mission_designation", 70)
+                    break
 
     def _load_daily_login_texts(self):
         pattern = re.compile(r"DailyLoginEventText_(\d+)_en\.tsv$", re.IGNORECASE)

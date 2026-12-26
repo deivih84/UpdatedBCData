@@ -48,8 +48,8 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/8/87/Eve_l_162_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_162_en.png",
-        "sha256": "4c0fa34c5e220ba62bbac05bc4ecd4793346e4d433c73b034849df7e5db764a9",
-        "file": "event_otherworld_colosseum_4c0fa34c5e220ba6.png"
+        "sha256": "d2370972c1e9c9f408afd2945d700183d011e178d1c9d58c2ea254d7a069b0ac",
+        "file": "event_otherworld_colosseum_d2370972c1e9c9f4.png"
       }
     },
     "Big Peng Z Strikes": {
@@ -185,13 +185,14 @@
       },
       "description": "Time to live it up and join in on the Battle Cats' Culture Festival!"
     },
-    "PAC-MAN & Cat": {
+    "Night 1: Santa Claws at Work": {
       "image": {
-        "sourceUrl": "https://static.wikitide.net/battlecatswiki/e/e3/Clb_l_021_1_en.png",
-        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Clb_l_021_1_en.png",
-        "sha256": "057b2a57b744ab3df013486a1ac0602b0f011a972d17640162262b89b443393f",
-        "file": "event_pac_man_cat_057b2a57b744ab3d.png"
-      }
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
+        "sha256": "77ebdf332f3690e963469751b080d688b36d2b63036879e526cee35d3183ec72",
+        "file": "event_night_1_santa_claws_at_work_77ebdf332f3690e9.png"
+      },
+      "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
     "PAC-MAN Appears!": {
       "image": {
@@ -199,6 +200,14 @@
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Clb_l_021_1_en.png",
         "sha256": "057b2a57b744ab3df013486a1ac0602b0f011a972d17640162262b89b443393f",
         "file": "event_pac_man_appears_057b2a57b744ab3d.png"
+      }
+    },
+    "PAC-MAN & Cat": {
+      "image": {
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/e/e3/Clb_l_021_1_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Clb_l_021_1_en.png",
+        "sha256": "057b2a57b744ab3df013486a1ac0602b0f011a972d17640162262b89b443393f",
+        "file": "event_pac_man_cat_057b2a57b744ab3d.png"
       }
     },
     "Giant PAC-MAN Strikes!": {
@@ -213,35 +222,700 @@
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
-        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
-        "file": "event_night_2_christmas_eve_delivery_fe57c842f2b343f5.png"
+        "sha256": "77ebdf332f3690e963469751b080d688b36d2b63036879e526cee35d3183ec72",
+        "file": "event_night_2_christmas_eve_delivery_77ebdf332f3690e9.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
-    "Night 1: Santa Claws at Work": {
+    "Treasure Festival (Empire)": {
       "image": {
-        "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
-        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
-        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
-        "file": "event_night_1_santa_claws_at_work_fe57c842f2b343f5.png"
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_treasure_festival.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "9e59206edd0a21320dec5fb595c1cb681b06598b316a013334f9f51472a52310",
+        "file": "event_treasure_festival.png"
+      }
+    },
+    "Treasure Festival (Future)": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_treasure_festival.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "9e59206edd0a21320dec5fb595c1cb681b06598b316a013334f9f51472a52310",
+        "file": "event_treasure_festival.png"
+      }
+    },
+    "EoC/ItF/CotC Half Energy Cost": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Treasure Festival (Cosmos)": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_treasure_festival.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "9e59206edd0a21320dec5fb595c1cb681b06598b316a013334f9f51472a52310",
+        "file": "event_treasure_festival.png"
+      }
+    },
+    "XP Stage": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_experience_festival_021373e26ae3ec68.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "021373e26ae3ec68bfc64eda3a9cf7e277fcb419e7411552b339deaf11be0a42",
+        "file": "event_experience_festival_021373e26ae3ec68.png"
+      }
+    },
+    "Monthly Event All-Stars Special Celebration!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Monthly Event All-Stars Ultra Celebration!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Monthly Event All-Stars Miracle Celebration!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "XP Megablitz!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_experience_festival_021373e26ae3ec68.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "021373e26ae3ec68bfc64eda3a9cf7e277fcb419e7411552b339deaf11be0a42",
+        "file": "event_experience_festival_021373e26ae3ec68.png"
+      }
+    },
+    "Monthly Event All-Stars Wonderful Celebration!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Event All-Stars Excellent Celebration!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Clionel Ascendant": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "River Styx": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Queen's Coronation": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "XP Colosseum": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_experience_festival_021373e26ae3ec68.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "021373e26ae3ec68bfc64eda3a9cf7e277fcb419e7411552b339deaf11be0a42",
+        "file": "event_experience_festival_021373e26ae3ec68.png"
+      }
+    },
+    "Cats in the Snow": {
+      "image": {
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/0/00/Eve_l_045_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_045_en.png",
+        "sha256": "c42d46d54b52779a29adea6521907d93a18d5983e3011bee61211d3a9f8bc025",
+        "file": "event_cats_in_the_snow_c42d46d54b52779a.png"
       },
-      "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
+      "description": "Brave the big chill and get ready for the limited event Cats in the Snow!"
+    },
+    "Dead on Debut": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Event All-Stars Grand Jubilee!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Merciless XP!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_experience_festival_021373e26ae3ec68.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "021373e26ae3ec68bfc64eda3a9cf7e277fcb419e7411552b339deaf11be0a42",
+        "file": "event_experience_festival_021373e26ae3ec68.png"
+      }
+    },
+    "King Wahwah's Revenge": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Cybear's Vengeance": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_cybear_vengeance.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "67639a88fd3964056a6afb786d9eca0629fd4755a8d8b3351b337b48e4657206",
+        "file": "event_cybear_vengeance.png"
+      }
+    },
+    "Deeply Dreaming": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Event All-Stars Super Present DX": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Clionel Dominant": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "River Acheron": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Queen's Condemnation": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Dead by Encore": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "King Wahwah's Return": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "A Deeper Dream": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Blue Impact": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Courts of Torment": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Papuu's Paradise": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Old Queen": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Wanwan's Glory": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Z-Onel Rises!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "First Errand": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Angel & The Demon": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Queen & The Dead": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The King & The Maiden": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Courts of Agony": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Dead & The Bloated": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Queen & The Maiden": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The King & The Angel": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "XP Bonanza!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_experience_festival_021373e26ae3ec68.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "021373e26ae3ec68bfc64eda3a9cf7e277fcb419e7411552b339deaf11be0a42",
+        "file": "event_experience_festival_021373e26ae3ec68.png"
+      }
+    },
+    "NEO Wanwan's Glory": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
     },
     "Night 3: Christmas Eve Redelivery": {
       "image": {
         "sourceUrl": "https://static.wikitide.net/battlecatswiki/a/a8/Eve_l_130_6_en.png",
         "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_130_6_en.png",
-        "sha256": "fe57c842f2b343f53515f77882bfaec11bac3e52dae7c0a4c8ce0509c38d9df3",
-        "file": "event_night_3_christmas_eve_redelivery_fe57c842f2b343f5.png"
+        "sha256": "77ebdf332f3690e963469751b080d688b36d2b63036879e526cee35d3183ec72",
+        "file": "event_night_3_christmas_eve_redelivery_77ebdf332f3690e9.png"
       },
       "description": "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
     },
+    "NEO First Errand": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Mask and the Baby": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Prince and the Revenant": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Queen and the Saint": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Papuu's Paradox": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "The Eldest Queen": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Z-Onel Resurrected!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Ep. 1: Heroes of Justice!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_nyanko_rangers_week_1_96f9e38a11db46a9.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "96f9e38a11db46a9bdbfa1e4939767e3658d5732711e7a96f4e9406db1023622",
+        "file": "event_nyanko_rangers_week_1_96f9e38a11db46a9.png"
+      }
+    },
+    "Ep. 6: An Encroaching Darkness": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Birthday Present!": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Battle for True Peace": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Ep. 4: Secret Training": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_nyanko_rangers_week_2_0038ed4cc38380b7.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "0038ed4cc38380b7bd4c9f74607762296483ed91f180f00efc7fb1d8f4347be7",
+        "file": "event_nyanko_rangers_week_2_0038ed4cc38380b7.png"
+      }
+    },
+    "Ep. 5: The Archrivals' Return": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Finale: Evil's Last Stand": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Azure Annihilation": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Grand XP Harvest (Easy)": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Grand XP Harvest (Normal)": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Grand XP Harvest (Hard)": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Cats Eye Caverns": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Shooting Range": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Grand XP Harvest (Vet.)": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Temptation's Tower": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Arena of Destiny": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_arena_of_destiny.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "5e02a88dbf505d59e232f96bcae3da84f9dff49d85fc51671b4b797a20a1ebd1",
+        "file": "event_arena_of_destiny.png"
+      }
+    },
+    "Arena of Honor": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_arena_of_honor.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "3e335c5095d2bbb869f6838cbfa400c59f712fde465337ecb71e2140054db3d6",
+        "file": "event_arena_of_honor.png"
+      }
+    },
+    "Legend Quest": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_legend_quest.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "313b0c541f356bed7b9b13c915e9785dc7eb2ae4cb13d03a601e322291cd145f",
+        "file": "event_legend_quest.png"
+      }
+    },
     "Wildcat Slots": {
       "image": {
-        "sourceUrl": "https://static.wikitide.net/battlecatswiki/0/08/Slot_13th_img01_en.png",
-        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Slot_13th_img01_en.png",
-        "sha256": "d20602fa60b7644a39dbd0770eb829e03e58b6b55f98c0bc91eafd6a2e00aa5e",
-        "file": "event_wildcat_slots_d20602fa60b7644a.png"
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_wildcat_slots_5a0620a821ab1274.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "5a0620a821ab12748a26b75bf0a207d7dcfacbd5cf30ed51415924adef726176",
+        "file": "event_13_5_wildcat_slots_5a0620a821ab1274.png"
+      }
+    },
+    "Monthly Event All-Stars Grateful Gathering": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_13_5_anniversary_78304e76541f4a8e.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "78304e76541f4a8ed18d7413f9768d00f32f10fe64945b37f466af784fecb052",
+        "file": "event_13_5_anniversary_78304e76541f4a8e.png"
+      }
+    },
+    "Attack of the Omens": {
+      "image": {
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/5/51/Eve_l_136_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_136_en.png",
+        "sha256": "5f9371e16ba5eb5f29ca6b7ec860efd9b387f666f5fc17ac854e55d41dd03784",
+        "file": "event_attack_of_the_omens_5f9371e16ba5eb5f.png"
+      }
+    },
+    "Ep. 2: The Face of Evil": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_nyanko_rangers_week_1_96f9e38a11db46a9.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "96f9e38a11db46a9bdbfa1e4939767e3658d5732711e7a96f4e9406db1023622",
+        "file": "event_nyanko_rangers_week_1_96f9e38a11db46a9.png"
+      }
+    },
+    "Ep. 3: Lady of Darkness": {
+      "image": {
+        "sourceUrl": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/event_nyanko_rangers_week_2_0038ed4cc38380b7.png",
+        "sourcePage": null,
+        "selection": "catalog_override",
+        "sha256": "0038ed4cc38380b7bd4c9f74607762296483ed91f180f00efc7fb1d8f4347be7",
+        "file": "event_nyanko_rangers_week_2_0038ed4cc38380b7.png"
+      }
+    },
+    "The Grand Deep": {
+      "image": {
+        "sourceUrl": "https://static.wikitide.net/battlecatswiki/c/ca/Eve_l_132_1_en.png",
+        "sourcePage": "https://battlecats.miraheze.org/wiki/File:Eve_l_132_1_en.png",
+        "sha256": "d18f40fb1b006552f337ef982d711ed8d68c8b69b36114dda34327a8bb78f120",
+        "file": "event_the_grand_deep_d18f40fb1b006552.png"
       }
     }
   }

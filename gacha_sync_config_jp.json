@@ -11,7 +11,17 @@
     "24": "Iron Legion",
     "28": "Girls & Monsters",
     "6": "Ultra Souls",
-    "2": "Wargods Vajiras"
+    "2": "Wargods Vajiras",
+    "5": "Red Busters",
+    "22": "Air Busters",
+    "32": "Metal Busters",
+    "45": "Wave Busters",
+    "56": "Colossus Busters",
+    "1": "The Dynamites",
+    "7": "Dark Heroes",
+    "27": "Epicfest",
+    "42": "Superfest",
+    "47": "Dynastyfest"
   },
   "wikiNames": {
     "Best of the Best Milestone Edition": "Download Anniversary Gacha",
@@ -29,7 +39,8 @@
     "21": 174,
     "46": 640,
     "47": 582,
-    "0": 962
+    "0": 962,
+    "15": 511
   },
   "publicImageBase": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/",
   "appDrawables": null

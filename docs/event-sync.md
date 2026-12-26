@@ -104,3 +104,21 @@ disponible con `python fetch_bc_events.py --legacy-discord`.
 python -m unittest discover -s tests -p "test_*.py" -v
 python update_cat_animations.py --dry-run
 ```
+
+## Carteles del 13,5 aniversario
+
+En `campaignPosters`, cada campaña declara fechas inclusivas y los nombres
+exactos que comparten cada PNG. Durante ese período tienen prioridad los
+carteles permanentes de `imageOverrides`. Al terminar vuelve a habilitarse
+la consulta normal, conservando el último cartel si falla la descarga.
+
+La [campaña EN](https://battlecats.miraheze.org/wiki/Anniversary/13.5_Year)
+usa los carteles oficiales de Nyanko Rangers de las semanas
+[1](https://battlecats.miraheze.org/wiki/File:Eve_l_198_1_en.png) y
+[2](https://battlecats.miraheze.org/wiki/File:Eve_l_198_2_en.png),
+[Wildcat Slots](https://battlecats.miraheze.org/wiki/File:Eve_l_199_1_en.png)
+y el [cartel de campaña](https://battlecats.miraheze.org/wiki/File:Eve_l_198_0_en.png)
+para fases sin foto individual. Las fases de experiencia comparten el
+[cartel de XP](https://battlecats.miraheze.org/wiki/File:XP_Blitz_Fest.jpg).
+Los IDs de `Mission_designation.csv` se vinculan a sus misiones y se excluyen
+del calendario de mapas.

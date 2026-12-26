@@ -1,9 +1,127 @@
 {
   "sources": {
     "schedule": "PONOS EN gatya.tsv",
-    "pools": "bc.godfat.org (validated against PONOS)"
+    "pools": "BCData EN 16.0.0"
   },
   "changes": [
+    {
+      "name": "Platinum Capsules",
+      "gacha_id": 1087,
+      "created": false,
+      "units": {
+        "ubers": {
+          "added": [
+            877
+          ],
+          "removed": []
+        }
+      },
+      "rates": {}
+    },
+    {
+      "name": "Legend Capsules",
+      "gacha_id": 1088,
+      "created": false,
+      "units": {
+        "ubers": {
+          "added": [
+            877
+          ],
+          "removed": []
+        }
+      },
+      "rates": {}
+    },
+    {
+      "name": "Epicfest",
+      "gacha_id": 1086,
+      "created": false,
+      "units": {
+        "ubers": {
+          "added": [
+            877
+          ],
+          "removed": []
+        }
+      },
+      "rates": {}
+    },
+    {
+      "name": "Best of the Best Gacha",
+      "gacha_id": 1089,
+      "created": false,
+      "units": {
+        "ubers": {
+          "added": [
+            76,
+            84,
+            170,
+            519,
+            569,
+            642,
+            674,
+            698,
+            754,
+            769,
+            824,
+            886
+          ],
+          "removed": [
+            59,
+            86,
+            124,
+            226,
+            306,
+            322,
+            360,
+            502,
+            607,
+            625,
+            723,
+            758
+          ]
+        }
+      },
+      "rates": {}
+    },
+    {
+      "name": "Neo Best of the Best Gacha",
+      "gacha_id": 1090,
+      "created": false,
+      "units": {
+        "ubers": {
+          "added": [
+            138,
+            159,
+            196,
+            257,
+            358,
+            360,
+            417,
+            543,
+            618,
+            712,
+            763,
+            861
+          ],
+          "removed": [
+            83,
+            158,
+            240,
+            351,
+            439,
+            525,
+            594,
+            617,
+            634,
+            655,
+            810,
+            830
+          ]
+        }
+      },
+      "rates": {}
+    },
     {
       "name": "Busterfest",
       "gacha_id": 939,
@@ -12,118 +130,64 @@
       "rates": {}
     }
   ],
-  "pending": [
+  "pending": [],
+  "images": [
     {
-      "gacha_id": 1090,
-      "event_id": "2027-01-08_1090",
-      "text": "Kasli the Bane added! New Heroes appear to celebrate 13.5 Years!",
-      "reason": "unknown_identity",
-      "candidates": []
+      "name": "Platinum Capsules (EN #1071)",
+      "gacha_id": 1071,
+      "file": "banner_en_1071_c2963afc863c70db.png"
     },
     {
-      "gacha_id": 1090,
-      "event_id": "2027-01-11_1090",
-      "text": "Kasli the Bane added! New Heroes appear to celebrate 13.5 Years!",
-      "reason": "unknown_identity",
-      "candidates": []
+      "name": "Legend Capsules (EN #1072)",
+      "gacha_id": 1072,
+      "file": "banner_en_1072_81322acf784f5ebd.png"
     },
     {
-      "name": "Wargods Vajiras",
-      "gacha_id": 1043,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "The Almighties",
-      "gacha_id": 991,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Dragon Emperors",
-      "gacha_id": 1059,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Iron Legion",
-      "gacha_id": 979,
-      "reason": "image_not_found"
+      "name": "Dynastyfest",
+      "gacha_id": 1078,
+      "file": "banner_en_1078_f9e9462a10441de0.png"
     },
     {
       "name": "Luga Families",
       "gacha_id": 986,
-      "reason": "image_not_found"
+      "file": "banner_en_986_2c9a19ffd2036a39.png"
     },
     {
-      "name": "Galaxy Gals",
-      "gacha_id": 1021,
-      "reason": "image_not_found"
+      "name": "Platinum Capsules",
+      "gacha_id": 1087,
+      "file": "banner_en_1087_c2963afc863c70db.png"
     },
     {
-      "name": "Dark Heroes",
-      "gacha_id": 947,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Elemental Pixies",
-      "gacha_id": 1004,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Spooky Cuties",
-      "gacha_id": 1015,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "The Dynamites",
-      "gacha_id": 1067,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Uberfest",
-      "gacha_id": 1085,
-      "reason": "image_not_found"
+      "name": "Legend Capsules",
+      "gacha_id": 1088,
+      "file": "banner_en_1088_81322acf784f5ebd.png"
     },
     {
       "name": "Ultra Souls",
       "gacha_id": 1083,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Xmas Gals",
-      "gacha_id": 940,
-      "reason": "image_not_found"
+      "file": "banner_en_1083_621d6780f5a1a002.png"
     },
     {
       "name": "Epicfest",
       "gacha_id": 1086,
-      "reason": "image_not_found"
+      "file": "banner_en_1086_3abd53f746282815.png"
     },
     {
-      "name": "Best of the Best",
+      "name": "Best of the Best Gacha",
       "gacha_id": 1089,
-      "reason": "image_not_found"
+      "file": "banner_en_1089_e34e62baa83e9ffb.png"
     },
     {
-      "name": "Ultra 4 Selection",
-      "gacha_id": 1091,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Miracle 4 Selection Gacha",
-      "gacha_id": 1092,
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Excellent Selection Gacha",
-      "gacha_id": 1093,
-      "reason": "image_not_found"
+      "name": "Neo Best of the Best Gacha",
+      "gacha_id": 1090,
+      "file": "banner_en_1090_3e2b76928d958c9e.png"
     },
     {
       "name": "Busterfest",
       "gacha_id": 939,
-      "reason": "image_not_found"
+      "file": "banner_en_939_7b13c675e3c32c2a.png"
     }
   ],
-  "images": [],
   "errors": [],
   "region": "en",
   "missingImages": []

@@ -25,9 +25,23 @@
       "caracteristicas": []
     },
     {
-      "id": "best_of_the_best_2026-12-23",
-      "nombre": "Best of the Best",
+      "id": "best_of_the_best_gacha_2026-12-23",
+      "nombre": "Best of the Best Gacha",
       "fecha_inicio": "2026-12-23",
+      "fecha_fin": "2026-12-28",
+      "caracteristicas": []
+    },
+    {
+      "id": "ultra_4_selection_gacha_2026-12-25",
+      "nombre": "Ultra 4 Selection Gacha",
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2026-12-28",
+      "caracteristicas": []
+    },
+    {
+      "id": "best_of_the_best_gacha_2026-12-28",
+      "nombre": "Best of the Best Gacha",
+      "fecha_inicio": "2026-12-28",
       "fecha_fin": "2026-12-31",
       "caracteristicas": [
         "L",
@@ -35,9 +49,9 @@
       ]
     },
     {
-      "id": "ultra_4_selection_2026-12-25",
-      "nombre": "Ultra 4 Selection",
-      "fecha_inicio": "2026-12-25",
+      "id": "ultra_4_selection_gacha_2026-12-28",
+      "nombre": "Ultra 4 Selection Gacha",
+      "fecha_inicio": "2026-12-28",
       "fecha_fin": "2026-12-31",
       "caracteristicas": [
         "L",
@@ -115,10 +129,10 @@
       ]
     },
     {
-      "id": "kasli_the_bane_added_new_heroes_appear_to_celebrate_13_5_years_2027-01-08",
-      "nombre": "Kasli the Bane added! New Heroes appear to celebrate 13.5 Years!",
+      "id": "neo_best_of_the_best_gacha_2027-01-08",
+      "nombre": "Neo Best of the Best Gacha",
       "fecha_inicio": "2027-01-08",
-      "fecha_fin": "2027-01-15",
+      "fecha_fin": "2027-01-11",
       "caracteristicas": [
         "L",
         "Lucky Ticket"
@@ -145,6 +159,13 @@
         "P",
         "Platinum Shard"
       ]
+    },
+    {
+      "id": "neo_best_of_the_best_gacha_2027-01-11",
+      "nombre": "Neo Best of the Best Gacha",
+      "fecha_inicio": "2027-01-11",
+      "fecha_fin": "2027-01-15",
+      "caracteristicas": []
     },
     {
       "id": "excellent_selection_gacha_2027-01-11",
@@ -281,6 +302,42 @@
   ],
   "eventos": [
     {
+      "id": "eoc_itf_cotc_half_energy_cost_2026-12-07",
+      "nombre": "EoC/ItF/CotC Half Energy Cost",
+      "caracteristicas": [
+        "After clearing Korea in Empire of Cats Chapter 1, play story stages in Empire of Cats, Into the Future and Cats of the Cosmos for half the usual energy."
+      ],
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-28"
+    },
+    {
+      "id": "treasure_festival_cosmos_2026-12-07",
+      "nombre": "Treasure Festival (Cosmos)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Cats of the Cosmos on selected days. Check the in-game calendar for the exact dates."
+      ],
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-28"
+    },
+    {
+      "id": "treasure_festival_empire_2026-12-07",
+      "nombre": "Treasure Festival (Empire)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Empire of Cats on even-numbered days."
+      ],
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-28"
+    },
+    {
+      "id": "treasure_festival_future_2026-12-07",
+      "nombre": "Treasure Festival (Future)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Into the Future on odd-numbered days."
+      ],
+      "fecha_inicio": "2026-12-07",
+      "fecha_fin": "2026-12-28"
+    },
+    {
       "id": "night_1_santa_claws_at_work_2026-12-14",
       "nombre": "Night 1: Santa Claws at Work",
       "caracteristicas": [
@@ -308,6 +365,15 @@
       "fecha_fin": "2027-01-02"
     },
     {
+      "id": "birthday_present_2026-12-18",
+      "nombre": "Birthday Present!",
+      "caracteristicas": [
+        "Clear 13.5 Years of Fun! once a day to collect 20 Cat Food. The stage resets at midnight."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-22"
+    },
+    {
       "id": "cybear_s_vengeance_2026-12-18",
       "nombre": "Cybear's Vengeance",
       "caracteristicas": [
@@ -315,6 +381,96 @@
       ],
       "fecha_inicio": "2026-12-18",
       "fecha_fin": "2026-12-31"
+    },
+    {
+      "id": "eoc_itf_cotc_half_energy_cost_2026-12-18",
+      "nombre": "EoC/ItF/CotC Half Energy Cost",
+      "caracteristicas": [
+        "After clearing Korea in Empire of Cats Chapter 1, play story stages in Empire of Cats, Into the Future and Cats of the Cosmos for half the usual energy."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "ep_1_heroes_of_justice_2026-12-18",
+      "nombre": "Ep. 1: Heroes of Justice!",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 10 stages, from A Monstrous Menace to No Quarter For Evil."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "event_all_stars_super_present_dx_2026-12-18",
+      "nombre": "Event All-Stars Super Present DX",
+      "caracteristicas": [
+        "Race the clock in Presents of Mind (Insane) for battle items including Speed Ups, Treasure Radars and Rich Cats."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "grand_xp_harvest_easy_2026-12-18",
+      "nombre": "Grand XP Harvest (Easy)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Easy expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "grand_xp_harvest_hard_2026-12-18",
+      "nombre": "Grand XP Harvest (Hard)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Hard expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "grand_xp_harvest_normal_2026-12-18",
+      "nombre": "Grand XP Harvest (Normal)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Normal expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "grand_xp_harvest_vet_2026-12-18",
+      "nombre": "Grand XP Harvest (Vet.)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Veteran expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "temptation_s_tower_2026-12-18",
+      "nombre": "Temptation's Tower",
+      "caracteristicas": [
+        "Climb 30 floors during the Nyanko Rangers event. Clear the first stage of Episode 1 to unlock the tower and start Episode 5 to open the last ten floors."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "treasure_festival_cosmos_2026-12-18",
+      "nombre": "Treasure Festival (Cosmos)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Cats of the Cosmos on selected days. Check the in-game calendar for the exact dates."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2026-12-30"
+    },
+    {
+      "id": "treasure_festival_empire_2026-12-18",
+      "nombre": "Treasure Festival (Empire)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Empire of Cats on even-numbered days."
+      ],
+      "fecha_inicio": "2026-12-18",
+      "fecha_fin": "2027-01-22"
     },
     {
       "id": "wildcat_slots_2026-12-18",
@@ -326,6 +482,24 @@
       "fecha_fin": "2027-01-05"
     },
     {
+      "id": "treasure_festival_future_2026-12-19",
+      "nombre": "Treasure Festival (Future)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Into the Future on odd-numbered days."
+      ],
+      "fecha_inicio": "2026-12-19",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "ep_2_the_face_of_evil_2026-12-21",
+      "nombre": "Ep. 2: The Face of Evil",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 10 stages, from A Noble Evil Lv. 1 to A Noble Evil Lv. MAX."
+      ],
+      "fecha_inicio": "2026-12-21",
+      "fecha_fin": "2027-01-22"
+    },
+    {
       "id": "night_3_christmas_eve_redelivery_2026-12-21",
       "nombre": "Night 3: Christmas Eve Redelivery",
       "caracteristicas": [
@@ -333,6 +507,213 @@
       ],
       "fecha_inicio": "2026-12-21",
       "fecha_fin": "2026-12-28"
+    },
+    {
+      "id": "shooting_range_2026-12-24",
+      "nombre": "Shooting Range",
+      "caracteristicas": [
+        "Send GAMATOTO to the Shooting Range for a chance to bring back Justice Hearts for the Nyanko Rangers Event Capsules."
+      ],
+      "fecha_inicio": "2026-12-24",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "a_deeper_dream_2026-12-25",
+      "nombre": "A Deeper Dream",
+      "caracteristicas": [
+        "Clear Wrath of the Dreamer (Deadly) to reach Revenge of the Dreamer (Merciless), where you can unlock Tourist Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "clionel_ascendant_2026-12-25",
+      "nombre": "Clionel Ascendant",
+      "caracteristicas": [
+        "Clear No Plan A (Deadly) for a chance to recruit Catway."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "clionel_dominant_2026-12-25",
+      "nombre": "Clionel Dominant",
+      "caracteristicas": [
+        "Clear New Testament (Deadly) to reach A Cat Screaming Love (Merciless), where you can unlock Time Traveller Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "courts_of_agony_2026-12-25",
+      "nombre": "Courts of Agony",
+      "caracteristicas": [
+        "Clear Heaven and Hell (Merciless) to reach Okame's Teahouse (Merciless), where you can unlock Naga Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "courts_of_torment_2026-12-25",
+      "nombre": "Courts of Torment",
+      "caracteristicas": [
+        "Clear The Pure Land (Merciless) for a chance to recruit Medusa Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "deeply_dreaming_2026-12-25",
+      "nombre": "Deeply Dreaming",
+      "caracteristicas": [
+        "Clear Bombergirl (Deadly) for a chance to recruit Lone Cat and Kitten."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "ep_3_lady_of_darkness_2026-12-25",
+      "nombre": "Ep. 3: Lady of Darkness",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 10 stages, from Cruelty's Lash Lv. 1 to Cruelty's Lash Lv. MAX."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "first_errand_2026-12-25",
+      "nombre": "First Errand",
+      "caracteristicas": [
+        "Clear Baby Fake (Merciless) for a chance to recruit Bakery Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "king_wahwah_s_return_2026-12-25",
+      "nombre": "King Wahwah's Return",
+      "caracteristicas": [
+        "Clear Revenge of N-1 (Merciless) to reach Wrath of the Dogelord (Merciless), where you can unlock Macho Crystal Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "king_wahwah_s_revenge_2026-12-25",
+      "nombre": "King Wahwah's Revenge",
+      "caracteristicas": [
+        "Clear N-1 Grand Prix (Deadly) for a chance to recruit Glass Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "neo_first_errand_2026-12-25",
+      "nombre": "NEO First Errand",
+      "caracteristicas": [
+        "Clear Babies First (Merciless) to reach Professional Babbler (Merciless), where you can unlock Fried Chicken Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "neo_wanwan_s_glory_2026-12-25",
+      "nombre": "NEO Wanwan's Glory",
+      "caracteristicas": [
+        "Clear Dogsville Annex (Merciless) to reach Top Dog (Merciless), where you can unlock Gridiron Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "river_acheron_2026-12-25",
+      "nombre": "River Acheron",
+      "caracteristicas": [
+        "Clear Wrath of Carnage (Deadly) to reach Revenge of Carnage (Merciless), where you can unlock Bullet Train Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "river_styx_2026-12-25",
+      "nombre": "River Styx",
+      "caracteristicas": [
+        "Clear Realm of Carnage (Deadly) for a chance to recruit Express Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "the_angel_the_demon_2026-12-25",
+      "nombre": "The Angel & The Demon",
+      "caracteristicas": [
+        "Start with No Plan A (Deadly) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "the_king_the_angel_2026-12-25",
+      "nombre": "The King & The Angel",
+      "caracteristicas": [
+        "Start with N-1 Grand Prix (Deadly) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "the_king_the_maiden_2026-12-25",
+      "nombre": "The King & The Maiden",
+      "caracteristicas": [
+        "Start with N-1 Grand Prix (Deadly) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "the_mask_and_the_baby_2026-12-25",
+      "nombre": "The Mask and the Baby",
+      "caracteristicas": [
+        "Start with The Pure Land (Merciless) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "the_prince_and_the_revenant_2026-12-25",
+      "nombre": "The Prince and the Revenant",
+      "caracteristicas": [
+        "Start with Dogsville (Merciless) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "wanwan_s_glory_2026-12-25",
+      "nombre": "Wanwan's Glory",
+      "caracteristicas": [
+        "Clear Dogsville (Merciless) for a chance to recruit Rugby Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "z_onel_resurrected_2026-12-25",
+      "nombre": "Z-Onel Resurrected!",
+      "caracteristicas": [
+        "Clear The Final Corpse (Merciless) to reach With Sympathy (Merciless), where you can unlock Bubble Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
+    },
+    {
+      "id": "z_onel_rises_2026-12-25",
+      "nombre": "Z-Onel Rises!",
+      "caracteristicas": [
+        "Clear Last of the Dead (Merciless) for a chance to recruit Phantom Cat."
+      ],
+      "fecha_inicio": "2026-12-25",
+      "fecha_fin": "2027-01-01"
     },
     {
       "id": "attack_of_the_omens_2026-12-28",
@@ -344,6 +725,24 @@
       "fecha_fin": "2027-01-04"
     },
     {
+      "id": "cats_in_the_snow_2026-12-28",
+      "nombre": "Cats in the Snow",
+      "caracteristicas": [
+        "Brave the big chill and get ready for the limited event Cats in the Snow!"
+      ],
+      "fecha_inicio": "2026-12-28",
+      "fecha_fin": "2027-01-18"
+    },
+    {
+      "id": "ep_4_secret_training_2026-12-28",
+      "nombre": "Ep. 4: Secret Training",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 5 stages, from Tree Strike Trial to Tough Love Trial."
+      ],
+      "fecha_inicio": "2026-12-28",
+      "fecha_fin": "2027-01-22"
+    },
+    {
       "id": "arena_of_honor_2027-01-01",
       "nombre": "Arena of Honor",
       "caracteristicas": [
@@ -353,10 +752,28 @@
       "fecha_fin": "2027-01-22"
     },
     {
+      "id": "azure_annihilation_2027-01-01",
+      "nombre": "Azure Annihilation",
+      "caracteristicas": [
+        "Clear Pufferfish Pulsar (Merciless) to reach Spiky Supercluster (Merciless), where you can unlock Ironcat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "blue_impact_2027-01-01",
+      "nombre": "Blue Impact",
+      "caracteristicas": [
+        "Clear Puffer Planet (Merciless) for a chance to recruit Mightycat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
       "id": "cats_eye_caverns_2027-01-01",
       "nombre": "Cats Eye Caverns",
       "caracteristicas": [
-        "No info :) this is a Gamatoto expedition area that gives Catseyes as rewards."
+        "Send GAMATOTO on an expedition to collect Catseyes."
       ],
       "fecha_inicio": "2027-01-01",
       "fecha_fin": "2027-01-15"
@@ -371,6 +788,42 @@
       "fecha_fin": "2027-01-14"
     },
     {
+      "id": "dead_by_encore_2027-01-01",
+      "nombre": "Dead by Encore",
+      "caracteristicas": [
+        "Clear Prisoner's Progress (Merciless) to reach March to Death (Merciless), where you can unlock Green Shell Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "dead_on_debut_2027-01-01",
+      "nombre": "Dead on Debut",
+      "caracteristicas": [
+        "Clear Parade of the Dead (Deadly) for a chance to recruit Curling Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "ep_5_the_archrivals_return_2027-01-01",
+      "nombre": "Ep. 5: The Archrivals' Return",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 5 stages, from Two Become One to Climactic Showdown."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "merciless_xp_2027-01-01",
+      "nombre": "Merciless XP!",
+      "caracteristicas": [
+        "Clear Taste of Success (Merciless) for XP. Check the in-game calendar for opening times."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-15"
+    },
+    {
       "id": "otherworld_colosseum_2027-01-01",
       "nombre": "Otherworld Colosseum",
       "caracteristicas": [
@@ -378,6 +831,141 @@
       ],
       "fecha_inicio": "2027-01-01",
       "fecha_fin": "2027-01-15"
+    },
+    {
+      "id": "papuu_s_paradise_2027-01-01",
+      "nombre": "Papuu's Paradise",
+      "caracteristicas": [
+        "Clear Saintly Sister (Merciless) for a chance to recruit Cossack Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "papuu_s_paradox_2027-01-01",
+      "nombre": "Papuu's Paradox",
+      "caracteristicas": [
+        "Clear Divine Daughter (Merciless) to reach Requiem for Angels (Merciless), where you can unlock Royal Guard Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "queen_s_condemnation_2027-01-01",
+      "nombre": "Queen's Condemnation",
+      "caracteristicas": [
+        "Clear Honey Drip (Deadly) to reach Royal Jelly Hell (Merciless), where you can unlock Golfer Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "queen_s_coronation_2027-01-01",
+      "nombre": "Queen's Coronation",
+      "caracteristicas": [
+        "Clear Honey Trap (Deadly) for a chance to recruit Little Leaguer Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "the_dead_the_bloated_2027-01-01",
+      "nombre": "The Dead & The Bloated",
+      "caracteristicas": [
+        "Start with Parade of the Dead (Deadly) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "the_eldest_queen_2027-01-01",
+      "nombre": "The Eldest Queen",
+      "caracteristicas": [
+        "Clear I'll Big Bug (Merciless) to reach Be Bee Queen (Merciless), where you can unlock Jelly Dumpling Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "the_old_queen_2027-01-01",
+      "nombre": "The Old Queen",
+      "caracteristicas": [
+        "Clear I'll Be Bug (Merciless) for a chance to recruit Slime Cat."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "the_queen_the_dead_2027-01-01",
+      "nombre": "The Queen & The Dead",
+      "caracteristicas": [
+        "Start with Honey Trap (Deadly) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "the_queen_the_maiden_2027-01-01",
+      "nombre": "The Queen & The Maiden",
+      "caracteristicas": [
+        "Start with Honey Trap (Deadly) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "the_queen_and_the_saint_2027-01-01",
+      "nombre": "The Queen and the Saint",
+      "caracteristicas": [
+        "Start with I'll Be Bug (Merciless) and take on the paired Advent challenge for a Treasure Radar."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-08"
+    },
+    {
+      "id": "xp_bonanza_2027-01-01",
+      "nombre": "XP Bonanza!",
+      "caracteristicas": [
+        "Earn XP across 3 stages, from Imp's Temptation to Archfiend's Temptation. Check the in-game calendar for opening times."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-15"
+    },
+    {
+      "id": "xp_colosseum_2027-01-01",
+      "nombre": "XP Colosseum",
+      "caracteristicas": [
+        "Clear Tempered in Flame (Deadly) for XP. Check the in-game calendar for opening times."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-15"
+    },
+    {
+      "id": "xp_megablitz_2027-01-01",
+      "nombre": "XP Megablitz!",
+      "caracteristicas": [
+        "Clear Refined Palate (Insane) for XP. Check the in-game calendar for opening times."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-15"
+    },
+    {
+      "id": "xp_stage_2027-01-01",
+      "nombre": "XP Stage",
+      "caracteristicas": [
+        "Earn XP across 6 stages, from Sweet XP (Easy) to Sweet XP (Insane). Check the in-game calendar for opening times."
+      ],
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2027-01-15"
+    },
+    {
+      "id": "treasure_festival_cosmos_2027-01-02",
+      "nombre": "Treasure Festival (Cosmos)",
+      "caracteristicas": [
+        "Treasure drop rates increase in Cats of the Cosmos on selected days. Check the in-game calendar for the exact dates."
+      ],
+      "fecha_inicio": "2027-01-02",
+      "fecha_fin": "2027-01-20"
     },
     {
       "id": "wildcat_slots_2027-01-06",
@@ -389,6 +977,60 @@
       "fecha_fin": "2027-01-22"
     },
     {
+      "id": "battle_for_true_peace_2027-01-08",
+      "nombre": "Battle for True Peace",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 2 stages, from Last Gasp of Evil to Rainbow Justice Incarnate."
+      ],
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "ep_6_an_encroaching_darkness_2027-01-08",
+      "nombre": "Ep. 6: An Encroaching Darkness",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 10 stages, from Villainous Threat to Malice's Last Stand."
+      ],
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "finale_evil_s_last_stand_2027-01-08",
+      "nombre": "Finale: Evil's Last Stand",
+      "caracteristicas": [
+        "This Nyanko Rangers map has 5 stages, from Dawn of Despair to Nyanko Rangers Forever!"
+      ],
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "monthly_event_all_stars_grateful_gathering_2027-01-08",
+      "nombre": "Monthly Event All-Stars Grateful Gathering",
+      "caracteristicas": [
+        "Fight seasonal enemies in ten levels of the Grateful XP gauntlet. Progress resets when the event returns."
+      ],
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "monthly_event_all_stars_special_celebration_2027-01-08",
+      "nombre": "Monthly Event All-Stars Special Celebration!",
+      "caracteristicas": [
+        "Face seasonal enemies in Special Thanks! (Insane) for a chance to earn XP."
+      ],
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-11"
+    },
+    {
+      "id": "the_grand_deep_2027-01-08",
+      "nombre": "The Grand Deep",
+      "caracteristicas": [
+        "The Underground Labyrinth (地底迷宮, Chitē Mēkyū, Underground Labyrinth), or The Grand Deep (グランドアビス Gurando Abisu, Grand Abyss) is a time-limited game mode that was added in Version 12.0. It is unlocked after Into the Future Chapter 3. It consists of 100 levels that the player can randomly challenge, and is one of the few sources of Dark Catseyes. Unlike most events, the Underground Labyrinth is accessed from its own button in the Main Menu, rather than being part of Legend Stages.\n\nUnderground Labyrinth is somewhat similar to Legend Quest, being an event map that appears on an unknown schedule for a period of time and consists of a randomly shuffled assortment of stages. While players may choose any Cat Units they want for each stage, a random selection of the player's cats become \"trapped\" when stages are won or lost, rendering them unusable within the Underground Labryinth for the remainder of the event. Once the event period is over, players will be ranked and receive rewards based on stage progress and units remaining, similar to the Ranking Dojo.\n\nThe player must equip 10 units before attempting any stage in the Underground Labyrinth. The enemy preview will show what enemies are in the stage rather than the usual question marks for new stages. If the player clears the stage, then a certain amount of their units will be \"trapped\", meaning they cannot be used on subsequent stages. There is also a 60% chance upon clearing the stage that a trapped cat unit can be \"rescued\"; the rescued unit can be chosen by the player and will have their trapped status removed.\n\nIf the player loses or exits the stage, then two units used will be trapped. Units trapped in this way cannot be rescued. Since the player must equip 10 units before attempting a stage, they must also swap out the trapped units. Additionally, equipped units become locked in your line-up after a stage is attempted, remaining in this state until they become trapped or the challenger can no longer progress. "
+      ],
+      "fecha_inicio": "2027-01-08",
+      "fecha_fin": "2027-01-29"
+    },
+    {
       "id": "big_peng_z_strikes_2027-01-11",
       "nombre": "Big Peng Z Strikes",
       "caracteristicas": [
@@ -396,6 +1038,15 @@
       ],
       "fecha_inicio": "2027-01-11",
       "fecha_fin": "2027-01-18"
+    },
+    {
+      "id": "monthly_event_all_stars_ultra_celebration_2027-01-11",
+      "nombre": "Monthly Event All-Stars Ultra Celebration!",
+      "caracteristicas": [
+        "Face seasonal enemies in Ultra Stress! (Insane) for a chance to earn XP."
+      ],
+      "fecha_inicio": "2027-01-11",
+      "fecha_fin": "2027-01-14"
     },
     {
       "id": "legend_quest_2027-01-12",
@@ -407,10 +1058,55 @@
       "fecha_fin": "2027-01-29"
     },
     {
+      "id": "monthly_event_all_stars_miracle_celebration_2027-01-14",
+      "nombre": "Monthly Event All-Stars Miracle Celebration!",
+      "caracteristicas": [
+        "Face seasonal enemies in Miracle Tactics! (Insane) for a chance to earn XP."
+      ],
+      "fecha_inicio": "2027-01-14",
+      "fecha_fin": "2027-01-16"
+    },
+    {
       "id": "cybear_s_vengeance_2027-01-15",
       "nombre": "Cybear's Vengeance",
       "caracteristicas": [
         "Forged to Kill (Deadly) is the only stage in Cybear's Vengeance. Upon completion, it will always drop five Cat Tickets. Like Facing Danger, Cybear's Vengeance can only be beaten once per appearance, limiting Cat Ticket farming. This map usually appears during special occasions such as Christmas, New Year, or the game's anniversary. It was added in Version 8.0.\nYou must clear Into the Future Chapter 1 in order to have access to this stage."
+      ],
+      "fecha_inicio": "2027-01-15",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "grand_xp_harvest_easy_2027-01-15",
+      "nombre": "Grand XP Harvest (Easy)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Easy expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2027-01-15",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "grand_xp_harvest_hard_2027-01-15",
+      "nombre": "Grand XP Harvest (Hard)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Hard expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2027-01-15",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "grand_xp_harvest_normal_2027-01-15",
+      "nombre": "Grand XP Harvest (Normal)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Normal expedition to collect extra XP."
+      ],
+      "fecha_inicio": "2027-01-15",
+      "fecha_fin": "2027-01-22"
+    },
+    {
+      "id": "grand_xp_harvest_vet_2027-01-15",
+      "nombre": "Grand XP Harvest (Vet.)",
+      "caracteristicas": [
+        "Send GAMATOTO on the Veteran expedition to collect extra XP."
       ],
       "fecha_inicio": "2027-01-15",
       "fecha_fin": "2027-01-22"
@@ -425,6 +1121,33 @@
       "fecha_fin": "2027-02-02"
     },
     {
+      "id": "monthly_event_all_stars_wonderful_celebration_2027-01-16",
+      "nombre": "Monthly Event All-Stars Wonderful Celebration!",
+      "caracteristicas": [
+        "Face seasonal enemies in Wonderful Conquest (Insane) for a chance to earn XP."
+      ],
+      "fecha_inicio": "2027-01-16",
+      "fecha_fin": "2027-01-18"
+    },
+    {
+      "id": "event_all_stars_excellent_celebration_2027-01-18",
+      "nombre": "Event All-Stars Excellent Celebration!",
+      "caracteristicas": [
+        "Face seasonal enemies in Elite Corps (Insane) for a chance to earn XP."
+      ],
+      "fecha_inicio": "2027-01-18",
+      "fecha_fin": "2027-01-20"
+    },
+    {
+      "id": "event_all_stars_grand_jubilee_2027-01-20",
+      "nombre": "Event All-Stars Grand Jubilee!",
+      "caracteristicas": [
+        "Face seasonal enemies in Megaton Blast (Insane) for a chance to earn XP."
+      ],
+      "fecha_inicio": "2027-01-20",
+      "fecha_fin": "2027-01-22"
+    },
+    {
       "id": "baron_seal_strikes_2027-01-25",
       "nombre": "Baron Seal Strikes",
       "caracteristicas": [
@@ -434,5 +1157,5 @@
       "fecha_fin": "2027-02-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-25T18:48:48Z"
+  "ultima_actualizacion": "2026-12-25T19:44:31Z"
 }

@@ -9,7 +9,11 @@
     "75": "River City Clash Capsules Dark Team",
     "5": "Red Busters",
     "22": "Air Busters",
-    "32": "Metal Busters"
+    "32": "Metal Busters",
+    "35": "Best of the Best Gacha",
+    "39": "Neo Best of the Best Gacha",
+    "27": "Epicfest",
+    "59": "Busterfest"
   },
   "wikiNames": {
     "Best of the Best Milestone Edition": "Download Anniversary Gacha",
@@ -20,7 +24,8 @@
   "seriesBannerIds": {
     "21": 174,
     "46": 640,
-    "47": 582
+    "47": 582,
+    "0": 962
   },
   "publicImageBase": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/gacha/",
   "appDrawables": null

@@ -10,7 +10,9 @@
     "PAC-MAN Appears!": "PAC-MAN Collaboration Event",
     "PAC-MAN & Cat": "PAC-MAN Collaboration Event",
     "Giant PAC-MAN Strikes!": "PAC-MAN Collaboration Event",
-    "Night 2: Christmas Eve Delivery": "Santa Claws at Work!"
+    "Night 2: Christmas Eve Delivery": "Santa Claws at Work!",
+    "Night 3: Christmas Eve Redelivery": "Santa Claws at Work!",
+    "The Grand Deep": "Underground Labyrinth"
   },
   "bannerFiles": {},
   "publicImageBase": "https://raw.githubusercontent.com/deivih84/UpdatedBCData/main/images/events/",
@@ -22,6 +24,95 @@
     "Baron Seal Strikes": "event_seal.png",
     "Big Peng Z Strikes": "event_peng_z.png",
     "Divine Archangel Strikes": "event_archangel.png",
-    "Horrorpotamus": "event_horrorpotamous.png"
-  }
+    "Horrorpotamus": "event_horrorpotamous.png",
+    "Arena of Honor": "event_arena_of_honor.png",
+    "Arena of Destiny": "event_arena_of_destiny.png",
+    "Legend Quest": "event_legend_quest.png",
+    "Cybear's Vengeance": "event_cybear_vengeance.png",
+    "Treasure Festival (Empire)": "event_treasure_festival.png",
+    "Treasure Festival (Future)": "event_treasure_festival.png",
+    "Treasure Festival (Cosmos)": "event_treasure_festival.png",
+    "XP Stage": "event_experience_festival_021373e26ae3ec68.png",
+    "XP Megablitz!": "event_experience_festival_021373e26ae3ec68.png",
+    "XP Colosseum": "event_experience_festival_021373e26ae3ec68.png",
+    "Merciless XP!": "event_experience_festival_021373e26ae3ec68.png",
+    "XP Bonanza!": "event_experience_festival_021373e26ae3ec68.png"
+  },
+  "campaignPosters": [
+    {
+      "start": "2026-12-18",
+      "end": "2027-01-22",
+      "posters": {
+        "event_13_5_anniversary_78304e76541f4a8e.png": [
+          "EoC/ItF/CotC Half Energy Cost",
+          "Birthday Present!",
+          "Temptation's Tower",
+          "Event All-Stars Super Present DX",
+          "Clionel Ascendant",
+          "Clionel Dominant",
+          "River Styx",
+          "River Acheron",
+          "King Wahwah's Revenge",
+          "King Wahwah's Return",
+          "Deeply Dreaming",
+          "A Deeper Dream",
+          "The Angel & The Demon",
+          "The King & The Maiden",
+          "The King & The Angel",
+          "Courts of Torment",
+          "Courts of Agony",
+          "First Errand",
+          "NEO First Errand",
+          "Wanwan's Glory",
+          "NEO Wanwan's Glory",
+          "Z-Onel Rises!",
+          "Z-Onel Resurrected!",
+          "The Mask and the Baby",
+          "The Prince and the Revenant",
+          "Grand XP Harvest (Easy)",
+          "Grand XP Harvest (Normal)",
+          "Grand XP Harvest (Hard)",
+          "Grand XP Harvest (Vet.)",
+          "Shooting Range",
+          "Ep. 5: The Archrivals' Return",
+          "Ep. 6: An Encroaching Darkness",
+          "Finale: Evil's Last Stand",
+          "Battle for True Peace",
+          "Queen's Coronation",
+          "Queen's Condemnation",
+          "Dead on Debut",
+          "Dead by Encore",
+          "Blue Impact",
+          "Azure Annihilation",
+          "The Queen & The Dead",
+          "The Dead & The Bloated",
+          "The Queen & The Maiden",
+          "The Old Queen",
+          "The Eldest Queen",
+          "Papuu's Paradise",
+          "Papuu's Paradox",
+          "The Queen and the Saint",
+          "Monthly Event All-Stars Special Celebration!",
+          "Monthly Event All-Stars Ultra Celebration!",
+          "Monthly Event All-Stars Miracle Celebration!",
+          "Monthly Event All-Stars Wonderful Celebration!",
+          "Event All-Stars Excellent Celebration!",
+          "Event All-Stars Grand Jubilee!",
+          "Monthly Event All-Stars Grateful Gathering",
+          "Cats Eye Caverns"
+        ],
+        "event_13_5_wildcat_slots_5a0620a821ab1274.png": [
+          "Wildcat Slots"
+        ],
+        "event_nyanko_rangers_week_1_96f9e38a11db46a9.png": [
+          "Ep. 1: Heroes of Justice!",
+          "Ep. 2: The Face of Evil"
+        ],
+        "event_nyanko_rangers_week_2_0038ed4cc38380b7.png": [
+          "Ep. 3: Lady of Darkness",
+          "Ep. 4: Secret Training"
+        ]
+      }
+    }
+  ]
 }
