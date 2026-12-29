@@ -302,60 +302,6 @@
   ],
   "eventos": [
     {
-      "id": "eoc_itf_cotc_half_energy_cost_2026-12-07",
-      "nombre": "EoC/ItF/CotC Half Energy Cost",
-      "caracteristicas": [
-        "After clearing Korea in Empire of Cats Chapter 1, play story stages in Empire of Cats, Into the Future and Cats of the Cosmos for half the usual energy."
-      ],
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-28"
-    },
-    {
-      "id": "treasure_festival_cosmos_2026-12-07",
-      "nombre": "Treasure Festival (Cosmos)",
-      "caracteristicas": [
-        "Treasure drop rates increase in Cats of the Cosmos on selected days. Check the in-game calendar for the exact dates."
-      ],
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-28"
-    },
-    {
-      "id": "treasure_festival_empire_2026-12-07",
-      "nombre": "Treasure Festival (Empire)",
-      "caracteristicas": [
-        "Treasure drop rates increase in Empire of Cats on even-numbered days."
-      ],
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-28"
-    },
-    {
-      "id": "treasure_festival_future_2026-12-07",
-      "nombre": "Treasure Festival (Future)",
-      "caracteristicas": [
-        "Treasure drop rates increase in Into the Future on odd-numbered days."
-      ],
-      "fecha_inicio": "2026-12-07",
-      "fecha_fin": "2026-12-28"
-    },
-    {
-      "id": "night_1_santa_claws_at_work_2026-12-14",
-      "nombre": "Night 1: Santa Claws at Work",
-      "caracteristicas": [
-        "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
-      ],
-      "fecha_inicio": "2026-12-14",
-      "fecha_fin": "2026-12-28"
-    },
-    {
-      "id": "night_2_christmas_eve_delivery_2026-12-14",
-      "nombre": "Night 2: Christmas Eve Delivery",
-      "caracteristicas": [
-        "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
-      ],
-      "fecha_inicio": "2026-12-14",
-      "fecha_fin": "2026-12-28"
-    },
-    {
       "id": "arena_of_destiny_2026-12-16",
       "nombre": "Arena of Destiny",
       "caracteristicas": [
@@ -498,15 +444,6 @@
       ],
       "fecha_inicio": "2026-12-21",
       "fecha_fin": "2027-01-22"
-    },
-    {
-      "id": "night_3_christmas_eve_redelivery_2026-12-21",
-      "nombre": "Night 3: Christmas Eve Redelivery",
-      "caracteristicas": [
-        "Xmas is back in the Empire of Cats! Let's celebrate the holidays with seasonal Ubers and special stages!"
-      ],
-      "fecha_inicio": "2026-12-21",
-      "fecha_fin": "2026-12-28"
     },
     {
       "id": "shooting_range_2026-12-24",
@@ -1157,5 +1094,5 @@
       "fecha_fin": "2027-02-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-25T19:44:31Z"
+  "ultima_actualizacion": "2026-12-29T20:06:57Z"
 }

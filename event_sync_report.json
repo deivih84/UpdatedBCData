@@ -86,18 +86,6 @@
       "reason": "image_not_found"
     },
     {
-      "name": "Night 1: Santa Claws at Work",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Night 3: Christmas Eve Redelivery",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Night 2: Christmas Eve Delivery",
-      "reason": "image_not_found"
-    },
-    {
       "name": "Attack of the Omens",
       "reason": "image_not_found"
     },
@@ -120,9 +108,6 @@
   ],
   "warnings": [
     "Cats in the Snow: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Night 1: Santa Claws at Work: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Night 3: Christmas Eve Redelivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Night 2: Christmas Eve Delivery: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Attack of the Omens: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "The Grand Deep: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "Otherworld Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
@@ -140,7 +125,7 @@
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 95,
+  "calendarEvents": 88,
   "missingImages": [
     "Cats Eye Cave",
     "Festival Cats: Lunar New Year's"
