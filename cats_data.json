@@ -1,7 +1,7 @@
 {
     "metadata": {
         "version": "16.1.0",
-        "last_update": "2026-12-15 10:38:14",
+        "last_update": "2026-12-30 12:44:55",
         "total_units": 892
     },
     "units": {
@@ -8802,7 +8802,7 @@
             "info": {
                 "rarity": "LR",
                 "name_basic": "Ushiwakamaru",
-                "names_evolved": "Colossal Benkei / 巨大神機ビッグバンベンケイ",
+                "names_evolved": "Colossal Benkei / Colossal Big Bang Benkei",
                 "obtain_method": "Rare Cat Capsule - Ancient Heroes ULTRA SOULS",
                 "evolution": {
                     "true_form": {
@@ -15947,9 +15947,9 @@
         "888": {
             "info": {
                 "rarity": "UR",
-                "name_basic": "幼獣アル",
-                "names_evolved": "神獣アルミス",
-                "obtain_method": "?"
+                "name_basic": "Baby Al",
+                "names_evolved": "Divine Beast Almis",
+                "obtain_method": "Rare Cat Capsule - UBERFEST"
             },
             "stats": [
                 [910,4,15,265,0,250,560,280,0,320,1,0,1,30,0,9,0,1,0,0,1,0,0,0,0,0,0,25,50,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,100,300,0,0,0,0,0,0,0,0,0,-1,0,-1,0,0,0,0,0,1,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,1,0,50,3,25,0],
@@ -15960,9 +15960,9 @@
         "889": {
             "info": {
                 "rarity": "UR",
-                "name_basic": "恋慕の狐娘ヒメユリ",
-                "names_evolved": "恋煩いの狐姫ヒメユリ",
-                "obtain_method": "?"
+                "name_basic": "Smitten Himeyuri",
+                "names_evolved": "Lovesick Princess Himeyuri",
+                "obtain_method": "Rare Cat Capsule - Valentine Gals"
             },
             "stats": [
                 [2775,5,11,900,77,455,3160,1850,0,320,0,0,1,60,0,9,0,0,0,0,0,0,1,0,0,0,0,50,180,0,0,0,0,0,0,0,0,50,180,50,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-1,0,-1,0,900,900,78,96,1,1,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0],
@@ -15973,9 +15973,9 @@
         "890": {
             "info": {
                 "rarity": "EX",
-                "name_basic": "チョコボックスネコ",
-                "names_evolved": "チョコボックス金ネコ",
-                "obtain_method": "?"
+                "name_basic": "Choco Box Cat",
+                "names_evolved": "Golden Choco Box Cat",
+                "obtain_method": "Special Sale"
             },
             "stats": [
                 [1000,1,10,250,0,100,380,700,0,320,0,0,0,8,0,9,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,100,150,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,-1,0,0,0,0,0,1,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,100,400,0,0,0,0,0,-1,0,0],
@@ -15986,9 +15986,9 @@
         "891": {
             "info": {
                 "rarity": "EX",
-                "name_basic": "ネコ大根",
-                "names_evolved": "ネコ大根餅",
-                "obtain_method": "?"
+                "name_basic": "Daikon Cat",
+                "names_evolved": "Daikon Mochi Cat",
+                "obtain_method": "Event Cat Capsule - Lunar New Year"
             },
             "stats": [
                 [400,1,8,2,30,110,140,170,0,320,0,0,1,8,0,9,0,0,1,0,0,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,-1,0,0,0,0,0,1,0,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,60,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,-1,0,0],

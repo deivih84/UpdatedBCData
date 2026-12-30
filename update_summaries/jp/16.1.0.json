@@ -3,14 +3,14 @@
   "gameVersion": "16.1.0",
   "region": "jp",
   "status": "published",
-  "revision": 1,
-  "generatedAt": "2026-12-15 10:42:51",
+  "revision": 2,
+  "generatedAt": "2026-12-30 12:44:55",
   "needsHumanReview": true,
   "sourceHashes": {
-    "cats_data.json": "sha256:50995ad0870fdd3b2a7f2747ee3ce947d5e2670b0f858760f3ffd7bd0443729d",
+    "cats_data.json": "sha256:71bd325179a4f227837f187f17401620459b39eb0960731cb85402da26db12a8",
     "stages_data.json": "sha256:6c67e44c9453f763717ed4ddce646f5992fb3d49d4c675e9c833c0438330b9f4",
     "enemies_data.json": "sha256:44b77dfd5ccc7e996d86c535fe460ad0d279a6942feb2aa4753d8c6c1dc6a469",
-    "data_version.json": "sha256:6f71458f5176430d30f0982bedef0ea376df45f1ecfe3c44a362058ddb6f1afd",
+    "data_version.json": "sha256:734c26730ddbb29df8e7958f506934594070a9cbb57a620fb3ebf1efdc58a47b",
     "16-1-0.xapk": "sha256:66a6f8f15b51105b3cbd8e00b7a8d0922afd34402d6c74f0af516fbc9d87fd23"
   },
   "sections": [
@@ -20,34 +20,34 @@
       "items": [
         {
           "catId": 888,
-          "name": "幼獣アル",
+          "name": "Baby Al",
           "rarity": "Uber Rare",
           "forms": [
-            "神獣アルミス"
+            "Divine Beast Almis"
           ]
         },
         {
           "catId": 889,
-          "name": "恋慕の狐娘ヒメユリ",
+          "name": "Smitten Himeyuri",
           "rarity": "Uber Rare",
           "forms": [
-            "恋煩いの狐姫ヒメユリ"
+            "Lovesick Princess Himeyuri"
           ]
         },
         {
           "catId": 890,
-          "name": "チョコボックスネコ",
+          "name": "Choco Box Cat",
           "rarity": "Special",
           "forms": [
-            "チョコボックス金ネコ"
+            "Golden Choco Box Cat"
           ]
         },
         {
           "catId": 891,
-          "name": "ネコ大根",
+          "name": "Daikon Cat",
           "rarity": "Special",
           "forms": [
-            "ネコ大根餅"
+            "Daikon Mochi Cat"
           ]
         }
       ]
@@ -58,7 +58,7 @@
       "items": [
         {
           "catId": 451,
-          "name": "巨大神機ビッグバンベンケイ",
+          "name": "Colossal Big Bang Benkei",
           "rarity": "Legend Rare",
           "forms": [
             "True Form"
@@ -255,7 +255,7 @@
     }
   ],
   "reviewNotes": [
-    "New Japanese names use the official JP localization. Enemy 803 (ダミー) is an internal placeholder included in the data catalogue.",
+    "New cat names and Benkei’s True Form use provisional English translations from JP. Enemy 803 (ダミー) is an internal placeholder included in the data catalogue.",
     "The release facts and linked portraits were checked against the JP 16.1 source and the published data. The AI copy marker is retained."
   ],
   "copy": {

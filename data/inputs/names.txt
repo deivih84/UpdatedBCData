@@ -449,7 +449,7 @@
 448 	LR 	Musashi Miyamoto 	Wargod Miyamoto / Immortal Miyamoto 	Rare Cat Capsule - Sengoku Wargods Vajiras
 449 	LR 	Jeanne 	Jeanne, type ψ / Divine Jeanne ψ 	Rare Cat Capsule - Cyber Academy Galaxy Gals
 450 	LR 	High Lord Babel 	Babel the Darkflame / God-Emperor Babel 	Rare Cat Capsule - Lords of Destruction DRAGON EMPERORS
-451 	LR 	Ushiwakamaru 	Colossal Benkei / 巨大神機ビッグバンベンケイ 	Rare Cat Capsule - Ancient Heroes ULTRA SOULS
+451 	LR 	Ushiwakamaru 	Colossal Benkei / Colossal Big Bang Benkei 	Rare Cat Capsule - Ancient Heroes ULTRA SOULS
 452 	RR 	Primordial Cat 	Modern Cat / Future Cat 	Drop - Typhoon Nemo
 453 	EX 	Kitarou 	GeGeGe no Kitarou 	External App - Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration
 454 	EX 	Medama-Oyaji 	Bathing Oyaji 	External App- Yuru-i GeGeGe no Kitarou: Youkai Dotabata Daisensou Collaboration
@@ -886,7 +886,7 @@
 885 	EX 	Prison Li’l Cat 	Jailbreak Li’l Cat Armor 	?
 886 	UR 	Eternis the Voyager 	Eternis the Truthseeker 	Rare Cat Capsule - Best of the Best
 887 	UR 	Spirit of Eternis 	N/A 	?
-888 	UR 	幼獣アル 	神獣アルミス 	?
-889 	UR 	恋慕の狐娘ヒメユリ 	恋煩いの狐姫ヒメユリ 	?
-890 	EX 	チョコボックスネコ 	チョコボックス金ネコ 	?
-891 	EX 	ネコ大根 	ネコ大根餅 	?
+888 	UR 	Baby Al 	Divine Beast Almis 	Rare Cat Capsule - UBERFEST
+889 	UR 	Smitten Himeyuri 	Lovesick Princess Himeyuri 	Rare Cat Capsule - Valentine Gals
+890 	EX 	Choco Box Cat 	Golden Choco Box Cat 	Special Sale
+891 	EX 	Daikon Cat 	Daikon Mochi Cat 	Event Cat Capsule - Lunar New Year
