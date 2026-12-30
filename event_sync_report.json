@@ -117,7 +117,7 @@
   ],
   "sources": {
     "schedule": {
-      "url": "PONOS EN sale.tsv",
+      "url": "https://bc-seek.godfat.org/seek/en/sale.tsv",
       "sha256": "fdf0e526eaf0cd336115c491c9d523e387fff6d7ae3b54221852f539cc67d65a"
     },
     "names": {
