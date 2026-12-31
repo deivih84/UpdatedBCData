@@ -401,15 +401,6 @@
       "fecha_fin": "2027-01-22"
     },
     {
-      "id": "treasure_festival_cosmos_2026-12-18",
-      "nombre": "Treasure Festival (Cosmos)",
-      "caracteristicas": [
-        "Treasure drop rates increase in Cats of the Cosmos on selected days. Check the in-game calendar for the exact dates."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2026-12-30"
-    },
-    {
       "id": "treasure_festival_empire_2026-12-18",
       "nombre": "Treasure Festival (Empire)",
       "caracteristicas": [
@@ -1094,5 +1085,5 @@
       "fecha_fin": "2027-02-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-29T20:06:57Z"
+  "ultima_actualizacion": "2026-12-31T19:58:23Z"
 }
