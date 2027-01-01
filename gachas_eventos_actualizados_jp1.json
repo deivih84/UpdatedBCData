@@ -272,31 +272,17 @@
       ]
     },
     {
-      "id": "platinum_capsules_jp_1097_2027-01-01",
-      "nombre": "Platinum Capsules (JP #1097)",
-      "fecha_inicio": "2027-01-01",
-      "fecha_fin": "2029-12-31",
-      "caracteristicas": []
-    },
-    {
-      "id": "platinum_capsules_2026-11-08",
+      "id": "platinum_capsules_2027-01-01",
       "nombre": "Platinum Capsules",
-      "fecha_inicio": "2026-11-08",
-      "fecha_fin": "2026-12-31",
-      "caracteristicas": []
-    },
-    {
-      "id": "legend_capsules_jp_1096_2027-01-01",
-      "nombre": "Legend Capsules (JP #1096)",
       "fecha_inicio": "2027-01-01",
       "fecha_fin": "2029-12-31",
       "caracteristicas": []
     },
     {
-      "id": "legend_capsules_2026-11-08",
+      "id": "legend_capsules_2027-01-01",
       "nombre": "Legend Capsules",
-      "fecha_inicio": "2026-11-08",
-      "fecha_fin": "2026-12-31",
+      "fecha_inicio": "2027-01-01",
+      "fecha_fin": "2029-12-31",
       "caracteristicas": []
     }
   ],
@@ -473,5 +459,5 @@
       "fecha_fin": "2026-05-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-25T19:39:47Z"
+  "ultima_actualizacion": "2027-01-01T07:12:13Z"
 }

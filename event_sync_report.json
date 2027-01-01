@@ -82,22 +82,6 @@
   ],
   "pending": [
     {
-      "name": "Cats in the Snow",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Attack of the Omens",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "The Grand Deep",
-      "reason": "image_not_found"
-    },
-    {
-      "name": "Otherworld Colosseum",
-      "reason": "image_not_found"
-    },
-    {
       "name": "Cats Eye Cave",
       "reason": "image_not_found"
     },
@@ -107,12 +91,6 @@
     }
   ],
   "warnings": [
-    "Cats in the Snow: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Attack of the Omens: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "The Grand Deep: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Otherworld Colosseum: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Cats Eye Cave: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
-    "Festival Cats: Lunar New Year's: wiki_unavailable: https://battlecats.miraheze.org/w/api.php",
     "remote_name_index_older_than_saved: 14.7.0"
   ],
   "sources": {
@@ -125,7 +103,7 @@
       "source": "BCData EN resources"
     }
   },
-  "calendarEvents": 87,
+  "calendarEvents": 86,
   "missingImages": [
     "Cats Eye Cave",
     "Festival Cats: Lunar New Year's"

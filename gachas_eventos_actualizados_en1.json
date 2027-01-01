@@ -320,15 +320,6 @@
       "fecha_fin": "2027-01-22"
     },
     {
-      "id": "cybear_s_vengeance_2026-12-18",
-      "nombre": "Cybear's Vengeance",
-      "caracteristicas": [
-        "Forged to Kill (Deadly) is the only stage in Cybear's Vengeance. Upon completion, it will always drop five Cat Tickets. Like Facing Danger, Cybear's Vengeance can only be beaten once per appearance, limiting Cat Ticket farming. This map usually appears during special occasions such as Christmas, New Year, or the game's anniversary. It was added in Version 8.0.\nYou must clear Into the Future Chapter 1 in order to have access to this stage."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2026-12-31"
-    },
-    {
       "id": "eoc_itf_cotc_half_energy_cost_2026-12-18",
       "nombre": "EoC/ItF/CotC Half Energy Cost",
       "caracteristicas": [
@@ -1085,5 +1076,5 @@
       "fecha_fin": "2027-02-01"
     }
   ],
-  "ultima_actualizacion": "2026-12-31T19:58:23Z"
+  "ultima_actualizacion": "2027-01-01T07:10:54Z"
 }
