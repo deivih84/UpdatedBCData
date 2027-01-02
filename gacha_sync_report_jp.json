@@ -3,386 +3,7 @@
     "schedule": "PONOS JP gatya.tsv",
     "pools": "bc.godfat.org (validated against PONOS)"
   },
-  "changes": [
-    {
-      "name": "Platinum Capsules",
-      "gacha_id": 1097,
-      "created": false,
-      "units": {
-        "ubers": {
-          "added": [
-            888
-          ],
-          "removed": []
-        }
-      },
-      "rates": {}
-    },
-    {
-      "name": "Platinum Capsules (JP #1087)",
-      "gacha_id": 1087,
-      "created": true,
-      "units": {
-        "ubers": {
-          "added": [
-            34,
-            42,
-            43,
-            44,
-            57,
-            59,
-            71,
-            72,
-            73,
-            75,
-            76,
-            83,
-            84,
-            85,
-            86,
-            87,
-            105,
-            106,
-            107,
-            124,
-            125,
-            134,
-            135,
-            136,
-            137,
-            138,
-            143,
-            158,
-            159,
-            168,
-            169,
-            170,
-            171,
-            177,
-            194,
-            195,
-            196,
-            203,
-            212,
-            226,
-            240,
-            257,
-            258,
-            259,
-            261,
-            269,
-            271,
-            272,
-            283,
-            286,
-            304,
-            305,
-            306,
-            316,
-            318,
-            322,
-            333,
-            338,
-            351,
-            355,
-            359,
-            360,
-            361,
-            378,
-            380,
-            396,
-            397,
-            401,
-            417,
-            427,
-            431,
-            436,
-            439,
-            441,
-            496,
-            502,
-            505,
-            519,
-            525,
-            529,
-            533,
-            534,
-            543,
-            546,
-            559,
-            569,
-            585,
-            594,
-            609,
-            612,
-            617,
-            618,
-            619,
-            620,
-            625,
-            631,
-            632,
-            633,
-            634,
-            641,
-            642,
-            647,
-            649,
-            655,
-            657,
-            660,
-            668,
-            674,
-            686,
-            690,
-            692,
-            698,
-            705,
-            712,
-            715,
-            719,
-            723,
-            733,
-            754,
-            760,
-            763,
-            769,
-            774,
-            779,
-            781,
-            787,
-            799,
-            811,
-            817,
-            830,
-            837,
-            850,
-            859,
-            861,
-            869,
-            877
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 0
-        },
-        "supaChance": {
-          "old": null,
-          "new": 0
-        },
-        "uberChance": {
-          "old": null,
-          "new": 10000
-        },
-        "legendChance": {
-          "old": null,
-          "new": 0
-        }
-      }
-    },
-    {
-      "name": "Legend Capsules",
-      "gacha_id": 1096,
-      "created": false,
-      "units": {
-        "ubers": {
-          "added": [
-            888
-          ],
-          "removed": []
-        }
-      },
-      "rates": {}
-    },
-    {
-      "name": "Legend Capsules (JP #1088)",
-      "gacha_id": 1088,
-      "created": true,
-      "units": {
-        "ubers": {
-          "added": [
-            34,
-            42,
-            43,
-            44,
-            57,
-            59,
-            71,
-            72,
-            73,
-            75,
-            76,
-            83,
-            84,
-            85,
-            86,
-            87,
-            105,
-            106,
-            107,
-            124,
-            125,
-            134,
-            135,
-            136,
-            137,
-            138,
-            143,
-            158,
-            159,
-            168,
-            169,
-            170,
-            171,
-            177,
-            194,
-            195,
-            196,
-            203,
-            212,
-            226,
-            240,
-            257,
-            258,
-            259,
-            261,
-            269,
-            271,
-            272,
-            283,
-            286,
-            304,
-            305,
-            306,
-            316,
-            318,
-            322,
-            333,
-            338,
-            351,
-            355,
-            359,
-            360,
-            361,
-            378,
-            380,
-            396,
-            397,
-            401,
-            417,
-            427,
-            431,
-            436,
-            439,
-            441,
-            496,
-            502,
-            505,
-            519,
-            525,
-            529,
-            533,
-            534,
-            543,
-            546,
-            559,
-            569,
-            585,
-            594,
-            609,
-            612,
-            617,
-            618,
-            619,
-            620,
-            625,
-            631,
-            632,
-            633,
-            634,
-            641,
-            642,
-            647,
-            649,
-            655,
-            657,
-            660,
-            668,
-            674,
-            686,
-            690,
-            692,
-            698,
-            705,
-            712,
-            715,
-            719,
-            723,
-            733,
-            754,
-            760,
-            763,
-            769,
-            774,
-            779,
-            781,
-            787,
-            799,
-            811,
-            817,
-            830,
-            837,
-            850,
-            859,
-            861,
-            869,
-            877
-          ],
-          "removed": []
-        },
-        "legends": {
-          "added": [
-            448,
-            449,
-            450,
-            451,
-            455,
-            461,
-            463,
-            478,
-            481,
-            493,
-            586,
-            731,
-            738
-          ],
-          "removed": []
-        }
-      },
-      "rates": {
-        "rareChance": {
-          "old": null,
-          "new": 0
-        },
-        "supaChance": {
-          "old": null,
-          "new": 0
-        },
-        "uberChance": {
-          "old": null,
-          "new": 9500
-        },
-        "legendChance": {
-          "old": null,
-          "new": 500
-        }
-      }
-    }
-  ],
+  "changes": [],
   "pending": [
     {
       "gacha_id": 23,
@@ -391,138 +12,173 @@
     {
       "gacha_id": 33,
       "reason": "starter_pool_not_available_online"
+    },
+    {
+      "name": "Dragon Emperors (JP #1059)",
+      "gacha_id": 1059,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Elemental Pixies",
+      "gacha_id": 1004,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Wargods Vajiras",
+      "gacha_id": 1043,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Girls & Monsters",
+      "gacha_id": 1015,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Ultra Souls",
+      "gacha_id": 1083,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "The Dynamites",
+      "gacha_id": 1067,
+      "reason": "image_not_found"
+    },
+    {
+      "name": "Dark Heroes",
+      "gacha_id": 947,
+      "reason": "image_not_found"
     }
   ],
   "images": [
     {
       "name": "Shoumetsu Toshi Collab Gacha",
       "gacha_id": 23,
-      "file": "banner_jp_23_62d10c91e28ea33e.png"
+      "file": "banner_jp_23_12ec6aacb62d1c05.png"
     },
     {
       "name": "Dragon Emperors",
       "gacha_id": 33,
-      "file": "banner_jp_33_b988100308f82a7b.png"
+      "file": "banner_jp_33_54eb3268af033765.png"
     },
     {
       "name": "Platinum Capsules (JP #1071)",
       "gacha_id": 1071,
-      "file": "banner_jp_1071_e683f73bf2b01a88.png"
+      "file": "banner_jp_1071_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1008)",
       "gacha_id": 1008,
-      "file": "banner_jp_1008_e683f73bf2b01a88.png"
+      "file": "banner_jp_1008_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1024)",
       "gacha_id": 1024,
-      "file": "banner_jp_1024_e683f73bf2b01a88.png"
+      "file": "banner_jp_1024_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1036)",
       "gacha_id": 1036,
-      "file": "banner_jp_1036_e683f73bf2b01a88.png"
+      "file": "banner_jp_1036_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1047)",
       "gacha_id": 1047,
-      "file": "banner_jp_1047_e683f73bf2b01a88.png"
+      "file": "banner_jp_1047_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1057)",
       "gacha_id": 1057,
-      "file": "banner_jp_1057_e683f73bf2b01a88.png"
+      "file": "banner_jp_1057_3852e5fdc99f34b5.png"
     },
     {
       "name": "Platinum Capsules (JP #1063)",
       "gacha_id": 1063,
-      "file": "banner_jp_1063_e683f73bf2b01a88.png"
+      "file": "banner_jp_1063_3852e5fdc99f34b5.png"
     },
     {
       "name": "Legend Capsules (JP #1072)",
       "gacha_id": 1072,
-      "file": "banner_jp_1072_56852a33c791480e.png"
+      "file": "banner_jp_1072_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1009)",
       "gacha_id": 1009,
-      "file": "banner_jp_1009_56852a33c791480e.png"
+      "file": "banner_jp_1009_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1025)",
       "gacha_id": 1025,
-      "file": "banner_jp_1025_56852a33c791480e.png"
+      "file": "banner_jp_1025_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1035)",
       "gacha_id": 1035,
-      "file": "banner_jp_1035_56852a33c791480e.png"
+      "file": "banner_jp_1035_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1048)",
       "gacha_id": 1048,
-      "file": "banner_jp_1048_56852a33c791480e.png"
+      "file": "banner_jp_1048_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1058)",
       "gacha_id": 1058,
-      "file": "banner_jp_1058_56852a33c791480e.png"
+      "file": "banner_jp_1058_393feda4d3cc1339.png"
     },
     {
       "name": "Legend Capsules (JP #1064)",
       "gacha_id": 1064,
-      "file": "banner_jp_1064_56852a33c791480e.png"
+      "file": "banner_jp_1064_393feda4d3cc1339.png"
     },
     {
       "name": "RoyalFest",
       "gacha_id": 861,
-      "file": "banner_jp_861_6015cc8b2ff49d3a.png"
+      "file": "banner_jp_861_672efdcd43439bab.png"
     },
     {
       "name": "Platinum Capsules (JP #1087)",
       "gacha_id": 1087,
-      "file": "banner_jp_1087_e683f73bf2b01a88.png"
+      "file": "banner_jp_1087_3852e5fdc99f34b5.png"
     },
     {
       "name": "Legend Capsules (JP #1088)",
       "gacha_id": 1088,
-      "file": "banner_jp_1088_56852a33c791480e.png"
+      "file": "banner_jp_1088_393feda4d3cc1339.png"
     },
     {
       "name": "Platinum Capsules",
       "gacha_id": 1097,
-      "file": "banner_jp_1097_e683f73bf2b01a88.png"
+      "file": "banner_jp_1097_3852e5fdc99f34b5.png"
     },
     {
       "name": "Legend Capsules",
       "gacha_id": 1096,
-      "file": "banner_jp_1096_56852a33c791480e.png"
+      "file": "banner_jp_1096_393feda4d3cc1339.png"
     },
     {
       "name": "Metal Busters",
       "gacha_id": 906,
-      "file": "banner_jp_906_aeab7001a8f06e89.png"
+      "file": "banner_jp_906_1069b66116c52eec.png"
     },
     {
       "name": "Superfest",
       "gacha_id": 1095,
-      "file": "banner_jp_1095_325b1e8840bc976f.png"
+      "file": "banner_jp_1095_a49c51b9b117f44b.png"
     },
     {
       "name": "Wave Busters",
       "gacha_id": 523,
-      "file": "banner_jp_523_24988cf6a64c4cba.png"
+      "file": "banner_jp_523_de69c044cfa62a27.png"
     },
     {
       "name": "Colossus Busters",
       "gacha_id": 772,
-      "file": "banner_jp_772_4bae609f726c558b.png"
+      "file": "banner_jp_772_c02acdfac57bae70.png"
     },
     {
       "name": "Welcome to 2027",
       "gacha_id": 1098,
-      "file": "banner_jp_1098_5af7e18da39d9961.png"
+      "file": "banner_jp_1098_452c75bf54d5da5b.png"
     }
   ],
   "errors": [],

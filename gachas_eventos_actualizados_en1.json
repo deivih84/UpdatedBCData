@@ -338,51 +338,6 @@
       "fecha_fin": "2027-01-22"
     },
     {
-      "id": "event_all_stars_super_present_dx_2026-12-18",
-      "nombre": "Event All-Stars Super Present DX",
-      "caracteristicas": [
-        "Race the clock in Presents of Mind (Insane) for battle items including Speed Ups, Treasure Radars and Rich Cats."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "grand_xp_harvest_easy_2026-12-18",
-      "nombre": "Grand XP Harvest (Easy)",
-      "caracteristicas": [
-        "Send GAMATOTO on the Easy expedition to collect extra XP."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "grand_xp_harvest_hard_2026-12-18",
-      "nombre": "Grand XP Harvest (Hard)",
-      "caracteristicas": [
-        "Send GAMATOTO on the Hard expedition to collect extra XP."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "grand_xp_harvest_normal_2026-12-18",
-      "nombre": "Grand XP Harvest (Normal)",
-      "caracteristicas": [
-        "Send GAMATOTO on the Normal expedition to collect extra XP."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "grand_xp_harvest_vet_2026-12-18",
-      "nombre": "Grand XP Harvest (Vet.)",
-      "caracteristicas": [
-        "Send GAMATOTO on the Veteran expedition to collect extra XP."
-      ],
-      "fecha_inicio": "2026-12-18",
-      "fecha_fin": "2027-01-01"
-    },
-    {
       "id": "temptation_s_tower_2026-12-18",
       "nombre": "Temptation's Tower",
       "caracteristicas": [
@@ -437,60 +392,6 @@
       "fecha_fin": "2027-01-22"
     },
     {
-      "id": "a_deeper_dream_2026-12-25",
-      "nombre": "A Deeper Dream",
-      "caracteristicas": [
-        "Clear Wrath of the Dreamer (Deadly) to reach Revenge of the Dreamer (Merciless), where you can unlock Tourist Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "clionel_ascendant_2026-12-25",
-      "nombre": "Clionel Ascendant",
-      "caracteristicas": [
-        "Clear No Plan A (Deadly) for a chance to recruit Catway."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "clionel_dominant_2026-12-25",
-      "nombre": "Clionel Dominant",
-      "caracteristicas": [
-        "Clear New Testament (Deadly) to reach A Cat Screaming Love (Merciless), where you can unlock Time Traveller Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "courts_of_agony_2026-12-25",
-      "nombre": "Courts of Agony",
-      "caracteristicas": [
-        "Clear Heaven and Hell (Merciless) to reach Okame's Teahouse (Merciless), where you can unlock Naga Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "courts_of_torment_2026-12-25",
-      "nombre": "Courts of Torment",
-      "caracteristicas": [
-        "Clear The Pure Land (Merciless) for a chance to recruit Medusa Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "deeply_dreaming_2026-12-25",
-      "nombre": "Deeply Dreaming",
-      "caracteristicas": [
-        "Clear Bombergirl (Deadly) for a chance to recruit Lone Cat and Kitten."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
       "id": "ep_3_lady_of_darkness_2026-12-25",
       "nombre": "Ep. 3: Lady of Darkness",
       "caracteristicas": [
@@ -498,141 +399,6 @@
       ],
       "fecha_inicio": "2026-12-25",
       "fecha_fin": "2027-01-22"
-    },
-    {
-      "id": "first_errand_2026-12-25",
-      "nombre": "First Errand",
-      "caracteristicas": [
-        "Clear Baby Fake (Merciless) for a chance to recruit Bakery Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "king_wahwah_s_return_2026-12-25",
-      "nombre": "King Wahwah's Return",
-      "caracteristicas": [
-        "Clear Revenge of N-1 (Merciless) to reach Wrath of the Dogelord (Merciless), where you can unlock Macho Crystal Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "king_wahwah_s_revenge_2026-12-25",
-      "nombre": "King Wahwah's Revenge",
-      "caracteristicas": [
-        "Clear N-1 Grand Prix (Deadly) for a chance to recruit Glass Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "neo_first_errand_2026-12-25",
-      "nombre": "NEO First Errand",
-      "caracteristicas": [
-        "Clear Babies First (Merciless) to reach Professional Babbler (Merciless), where you can unlock Fried Chicken Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "neo_wanwan_s_glory_2026-12-25",
-      "nombre": "NEO Wanwan's Glory",
-      "caracteristicas": [
-        "Clear Dogsville Annex (Merciless) to reach Top Dog (Merciless), where you can unlock Gridiron Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "river_acheron_2026-12-25",
-      "nombre": "River Acheron",
-      "caracteristicas": [
-        "Clear Wrath of Carnage (Deadly) to reach Revenge of Carnage (Merciless), where you can unlock Bullet Train Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "river_styx_2026-12-25",
-      "nombre": "River Styx",
-      "caracteristicas": [
-        "Clear Realm of Carnage (Deadly) for a chance to recruit Express Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "the_angel_the_demon_2026-12-25",
-      "nombre": "The Angel & The Demon",
-      "caracteristicas": [
-        "Start with No Plan A (Deadly) and take on the paired Advent challenge for a Treasure Radar."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "the_king_the_angel_2026-12-25",
-      "nombre": "The King & The Angel",
-      "caracteristicas": [
-        "Start with N-1 Grand Prix (Deadly) and take on the paired Advent challenge for a Treasure Radar."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "the_king_the_maiden_2026-12-25",
-      "nombre": "The King & The Maiden",
-      "caracteristicas": [
-        "Start with N-1 Grand Prix (Deadly) and take on the paired Advent challenge for a Treasure Radar."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "the_mask_and_the_baby_2026-12-25",
-      "nombre": "The Mask and the Baby",
-      "caracteristicas": [
-        "Start with The Pure Land (Merciless) and take on the paired Advent challenge for a Treasure Radar."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "the_prince_and_the_revenant_2026-12-25",
-      "nombre": "The Prince and the Revenant",
-      "caracteristicas": [
-        "Start with Dogsville (Merciless) and take on the paired Advent challenge for a Treasure Radar."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "wanwan_s_glory_2026-12-25",
-      "nombre": "Wanwan's Glory",
-      "caracteristicas": [
-        "Clear Dogsville (Merciless) for a chance to recruit Rugby Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "z_onel_resurrected_2026-12-25",
-      "nombre": "Z-Onel Resurrected!",
-      "caracteristicas": [
-        "Clear The Final Corpse (Merciless) to reach With Sympathy (Merciless), where you can unlock Bubble Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
-    },
-    {
-      "id": "z_onel_rises_2026-12-25",
-      "nombre": "Z-Onel Rises!",
-      "caracteristicas": [
-        "Clear Last of the Dead (Merciless) for a chance to recruit Phantom Cat."
-      ],
-      "fecha_inicio": "2026-12-25",
-      "fecha_fin": "2027-01-01"
     },
     {
       "id": "attack_of_the_omens_2026-12-28",
@@ -1076,5 +842,5 @@
       "fecha_fin": "2027-02-01"
     }
   ],
-  "ultima_actualizacion": "2027-01-01T07:10:54Z"
+  "ultima_actualizacion": "2027-01-02T06:41:24Z"
 }
